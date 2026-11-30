@@ -38,6 +38,8 @@ class SourceCacheFilterTests(unittest.TestCase):
         })
         env.start()
         self.addCleanup(env.stop)
+        for name in subprocess.check_output(["git", "rev-parse", "--local-env-vars"], text=True).splitlines():
+            os.environ.pop(name, None)
 
     def git(self, *args: str, cwd: pathlib.Path | None = None) -> str:
         return subprocess.run(
@@ -46,7 +48,6 @@ class SourceCacheFilterTests(unittest.TestCase):
         ).stdout
 
     def configure_filter(self) -> None:
-        # Include the driver from a separate file, as user Git configs may do.
         included = self.root / "filters.gitconfig"
         self.git("config", "--global", "include.path", str(included))
         for key, value in (
@@ -149,10 +150,21 @@ class SourceCacheFilterTests(unittest.TestCase):
             source_cache.hydrate(source.repository, latest=True)
         return source
 
+    def test_hydration_preserves_callers_git_index(self) -> None:
+        self.configure_filter()
+        upstream = self.upstream("payload.data", b"WORKTREE:original\n", "marker")
+        index = self.root / "caller-index"
+        shutil.copyfile(upstream / ".git/index", index)
+        before = index.read_bytes()
+        with mock.patch.dict(os.environ, {"GIT_INDEX_FILE": str(index)}):
+            source = self.hydrate(upstream)
+            source_cache.ensure_clean(source)
+        self.assertEqual(index.read_bytes(), before)
+        self.assertEqual((source.root / "payload.data").read_bytes(), b"WORKTREE:original\n")
+
     def test_hydration_and_clean_check_share_filters_without_url_rewrites(self) -> None:
         self.configure_filter()
         upstream = self.upstream("payload.data", b"WORKTREE:original\n", "marker")
-        # Ambient Git would redirect the canonical URL to a nonexistent repository.
         self.git("config", "--global", f"url.{(self.root / 'missing').as_uri()}.insteadOf", upstream.as_uri())
         with self.assertRaises(subprocess.CalledProcessError):
             self.git("ls-remote", upstream.as_uri(), "HEAD")
@@ -162,7 +174,6 @@ class SourceCacheFilterTests(unittest.TestCase):
         self.invalidate_stat(payload)
         source_cache.ensure_clean(source)
 
-        # Existing hydration must likewise fetch and check out with the filter.
         (upstream / "payload.data").write_bytes(b"WORKTREE:next revision\n")
         self.git("commit", "-am", "next", cwd=upstream)
         source_cache.checkout_revision(source, None, latest=True)
@@ -199,8 +210,6 @@ class SourceCacheFilterTests(unittest.TestCase):
         revision = self.git("rev-parse", "HEAD", cwd=checkout).strip()
         catalogue = {source.repository: {"source_revision": revision}}
         sources = {source.repository: source}
-        # Supply the persisted catalogue and published shard inventory without
-        # touching the actual remote index. The Git checks and deletion are real.
         with (
             mock.patch.object(source_cache, "source_map", return_value=sources),
             mock.patch.object(source_cache, "campaign_source_map", return_value=sources),
