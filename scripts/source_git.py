@@ -21,22 +21,27 @@ from typing import Iterator
 def source_git_environment(
     args: list[str], *, cwd: pathlib.Path | None = None
 ) -> Iterator[dict[str, str]]:
-    # Source commands use an optional leading -C checkout. Resolve conditional
-    # global includes in the same repository context as the actual command.
+    """Isolate repository-local Git variables while retaining content filters.
+
+    Resolve conditional includes in the target repository, honoring XDG and
+    home global precedence. Serialize only the global filter settings with Git
+    itself; local definitions still win and unrelated URL rewrites cannot leak.
+    """
     prefix = args[:2] if args[:1] == ["-C"] else []
-    # Unlike --global, a scoped query reads both the XDG and home global
-    # files, in Git's normal precedence order, including conditional includes.
     query_env = dict(os.environ)
-    query_env.pop("GIT_CONFIG", None)  # Only affects the git config subcommand.
+    local_vars = subprocess.check_output(
+        ["git", "rev-parse", "--local-env-vars"], text=True
+    ).splitlines()
+    for name in local_vars:
+        query_env.pop(name, None)
     query = subprocess.run(
         ["git", *prefix, "config", "--includes", "--null", "--show-scope",
          "--get-regexp", r"^filter\."],
         cwd=cwd, env=query_env, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
     )
-    # --get-regexp returns 1 with no diagnostics when no keys match.
     if query.returncode != 0 and (query.returncode != 1 or query.stderr):
         query.check_returncode()
-    env = {**os.environ, "GIT_CONFIG_GLOBAL": os.devnull}
+    env = {**query_env, "GIT_CONFIG_GLOBAL": os.devnull}
     fields = query.stdout.split(b"\0")[:-1]
     entries = [
         entry for scope, entry in zip(fields[::2], fields[1::2], strict=True)
@@ -46,9 +51,6 @@ def source_git_environment(
         yield env
         return
 
-    # A separate global file preserves the original config precedence and
-    # excludes unrelated settings (especially url.*.insteadOf). Git itself
-    # serializes the values, including whitespace and quoting in filter commands.
     with tempfile.TemporaryDirectory(prefix="source-git-config-") as directory:
         config = pathlib.Path(directory) / "config"
         for entry in entries:
@@ -56,14 +58,13 @@ def source_git_environment(
             subprocess.run(
                 ["git", "config", "--file", str(config), "--add",
                  os.fsdecode(key), os.fsdecode(value) if separator else "true"],
-                check=True,
+                check=True, env=query_env,
             )
         env["GIT_CONFIG_GLOBAL"] = str(config)
         yield env
 
 
 def main() -> int:
-    # A shell timeout should also unwind the temporary config context.
     def terminate(signum: int, _frame: object) -> None:
         raise SystemExit(128 + signum)
 
