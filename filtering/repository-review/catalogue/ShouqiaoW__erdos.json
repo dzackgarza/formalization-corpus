@@ -4,22 +4,42 @@
   "proof_assistant": "lean",
   "repository": "ShouqiaoW__erdos",
   "schema_version": 1,
-  "source_revision": "d28713ac8245ca86a686b8c67370a8d19d81b242",
-  "source_snapshot_sha256": "0ec3439d969897b396c44c9b4bc6cc8cc110a0325c46407ae1c560f536c84382",
+  "source_revision": "b43def81f902a087cc0f27cd8a270986a84aa0f5",
+  "source_snapshot_sha256": "68f0a9517b6a8406e7a6baa37cd5ef30b240fd3e9b96bc4e258b77084246e3bc",
   "sync_group": "routine",
   "totals": {
     "auxiliary_only": 1,
     "baseline_primary_retained": 5492,
-    "bytes": 33057325,
-    "current_primary_excluded": 0,
-    "current_primary_retained": 5492,
-    "files": 5493,
+    "bytes": 33058331,
+    "current_primary_excluded": 2,
+    "current_primary_retained": 5490,
+    "files": 5494,
     "formal_source_files": 5492,
-    "unindexed_nonformal": 0
+    "unindexed_nonformal": 1
   },
   "transport": "git",
   "url": "https://github.com/ShouqiaoW/erdos",
   "work_units": [
+    {
+      "files_manifest": "filtering/repository-review/files/ShouqiaoW__erdos/RRU-cf5473e6941e.jsonl",
+      "scope": {
+        "kind": "file-bucket",
+        "root_count": 2,
+        "value": "./@files/all"
+      },
+      "snapshot_sha256": "a42c28ed2044586ab278511be2f075e34da28fd2d218893457c7f871d5b6de23",
+      "stats": {
+        "auxiliary_only": 1,
+        "baseline_primary_retained": 0,
+        "bytes": 1214,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 0,
+        "files": 2,
+        "formal_source_files": 0,
+        "unindexed_nonformal": 1
+      },
+      "unit_id": "RRU-cf5473e6941e"
+    },
     {
       "files_manifest": "filtering/repository-review/files/ShouqiaoW__erdos/RRU-4e191796b95a.jsonl",
       "scope": {
@@ -132,8 +152,8 @@
         "auxiliary_only": 0,
         "baseline_primary_retained": 195,
         "bytes": 365325,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 195,
+        "current_primary_excluded": 1,
+        "current_primary_retained": 194,
         "files": 195,
         "formal_source_files": 195,
         "unindexed_nonformal": 0
@@ -352,8 +372,8 @@
         "auxiliary_only": 0,
         "baseline_primary_retained": 190,
         "bytes": 482524,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 190,
+        "current_primary_excluded": 1,
+        "current_primary_retained": 189,
         "files": 190,
         "formal_source_files": 190,
         "unindexed_nonformal": 0
@@ -439,26 +459,6 @@
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-9e4f18ab9287"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/ShouqiaoW__erdos/RRU-cf878bd496ca.jsonl",
-      "scope": {
-        "kind": "direct-files",
-        "root_count": 1,
-        "value": "README.md"
-      },
-      "snapshot_sha256": "d2526994c209032b7d3295d1a34b768c6d7182d54857edbcedbe9f158793122e",
-      "stats": {
-        "auxiliary_only": 1,
-        "baseline_primary_retained": 0,
-        "bytes": 208,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 0,
-        "files": 1,
-        "formal_source_files": 0,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-cf878bd496ca"
     }
   ]
 }
