@@ -40,7 +40,7 @@ INDEX_DIR = ROOT / ".zoekt"
 FORMAL_FILES = r"\.(lean|v|agda|lagda(\.(md|rst|tex))?|thy|ml|hl|sml|sig|miz|mm|mm0|mm1|lisp|lsp|acl2|pvs|prf|elf)$"
 K_VALUES = (1, 5, 10, 20, 50, 100, 200)
 DEFAULT_API_URL = "https://formalization-corpus.dzackgarza.com/api/search"
-FILTER_STATE = ROOT / "filtering/current.jsonl"
+FILTER_STATE = ROOT / "filtering/current"
 
 
 def load_gold(path: pathlib.Path) -> dict[str, Any]:
@@ -349,15 +349,18 @@ def file_role_index():
         sys.path.insert(0, server_root)
     from formalization_api.roles import FileRoleIndex
 
-    return FileRoleIndex.from_path(FILTER_STATE)
+    scripts_root = str(ROOT / "scripts")
+    if scripts_root not in sys.path:
+        sys.path.insert(0, scripts_root)
+    from filtering_lib import filter_state_paths
+
+    return FileRoleIndex.from_paths(filter_state_paths(FILTER_STATE))
 
 
 def apply_result_roles(
     results: list[dict[str, Any]], *, variant: str, provider: str
 ) -> list[dict[str, Any]]:
-    # The API applies the same transform server-side.  Only the local provider
-    # needs to reproduce it here.  Keep normalized_path_content_v1 as the raw
-    # Zoekt control even though it compiles the same lexical query as v2.
+    """Apply the API role ordering locally for v2, leaving the raw v1 Zoekt control unchanged."""
     if provider == "local" and variant == "frontend_lexical_v2":
         return file_role_index().rerank_files(results)
     return results

@@ -6,15 +6,15 @@ from __future__ import annotations
 import collections
 import json
 import sys
-from typing import Any
+from typing import Any, Iterable
 
 from filtering_lib import (
     CURRENT,
     DUPLICATES,
     SNAPSHOT,
-    load_filter_ledger,
+    iter_filter_ledger,
     load_catalog,
-    load_jsonl,
+    load_filter_state,
     source_revision,
     sources,
 )
@@ -53,7 +53,7 @@ def stable_payload(row: dict[str, Any]) -> dict[str, Any]:
 def validate_state(
     *,
     catalog: dict[str, dict[str, Any]],
-    ledger: list[dict[str, Any]],
+    ledger: Iterable[dict[str, Any]],
     current: list[dict[str, Any]],
     duplicates: dict[str, Any],
     snapshot: dict[str, Any],
@@ -139,7 +139,7 @@ def validate_state(
 
     counts = dict(collections.Counter(row["decision_id"] for row in current))
     if snapshot.get("decision_counts") != counts:
-        errors.append("snapshot decision_counts does not match current.jsonl")
+        errors.append("snapshot decision_counts does not match the current filtering snapshot")
     if snapshot.get("sources_with_no_primary_documents"):
         errors.append(
             "snapshot records registered sources with no primary documents: "
@@ -219,8 +219,8 @@ def validate_state(
 
 def main() -> int:
     catalog = load_catalog()
-    ledger = load_filter_ledger()
-    current = load_jsonl(CURRENT)
+    ledger = iter_filter_ledger()
+    current = load_filter_state(CURRENT)
     duplicates = json.loads(DUPLICATES.read_text())
     snapshot = json.loads(SNAPSHOT.read_text())
     source_rows = sources()

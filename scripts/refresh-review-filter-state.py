@@ -4,7 +4,10 @@
 This is the normal long-horizon filtering path.  Repository-review manifests already
 pin every imported file by path/size/SHA-256, so new FD-018 decisions can be derived
 from those committed manifests.  Exact-duplicate result groups are recomputed from the
-same manifests.  No unrelated source checkout is needed.
+same manifests.  No unrelated source checkout is needed. A frozen batch may include a retired source;
+its file decisions are removed, with its source-level FD-012 event remaining durable.
+Unrelated decisions stay verbatim, FD-006 is recomputed globally, and FD-018 is
+replaced for active selected repositories.
 """
 
 from __future__ import annotations
@@ -23,9 +26,9 @@ from filtering_lib import (
     ROOT,
     SNAPSHOT,
     append_filter_ledger,
-    dump_jsonl,
+    dump_filter_state,
     load_catalog,
-    load_jsonl,
+    load_filter_state,
     sources,
 )
 from repository_review_lib import (
@@ -110,9 +113,6 @@ def selected_repositories(values: list[str], batch: str | None, all_active: bool
         raise SystemExit(f"unknown campaign repositories: {unknown}")
     if not requested:
         raise SystemExit("at least one --repository, --batch, or --all is required")
-    # Batch history is immutable, so a reviewed batch may contain a source that was
-    # retired after its source-level review.  Keep accepting that frozen identity;
-    # the caller will remove its old file decisions instead of trying to rematerialize it.
     return requested
 
 
@@ -144,7 +144,7 @@ def main() -> int:
     if review_errors:
         raise SystemExit("repository review state is invalid:\n  " + "\n  ".join(review_errors[:50]))
 
-    old_rows = load_jsonl(CURRENT)
+    old_rows = load_filter_state(CURRENT)
     old = {decision_key(row): row for row in old_rows}
     now = utc_now()
     commit = corpus_commit()
@@ -152,12 +152,6 @@ def main() -> int:
     active_selected = selected & active_repositories
     retired_selected = selected - active_repositories
 
-    # Preserve every unrelated decision verbatim. FD-006 is global result-role
-    # metadata and is recomputed below from committed file hashes. FD-018 for active
-    # selected repositories is replaced from latest accepted review records. A source
-    # retired during this batch loses *all* file-level decisions: the source-level
-    # FD-012 ledger event is now its durable disposition and the old file rows must not
-    # survive as apparently active state for an unregistered repository.
     current: list[dict[str, Any]] = [
         row
         for row in old_rows
@@ -323,7 +317,7 @@ def main() -> int:
 
     FILTER_ROOT.mkdir(parents=True, exist_ok=True)
     append_filter_ledger(events)
-    dump_jsonl(CURRENT, current)
+    dump_filter_state(CURRENT, current)
     DUPLICATES.write_text(
         json.dumps(
             {
