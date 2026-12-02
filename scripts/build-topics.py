@@ -5,17 +5,19 @@ from __future__ import annotations
 
 import json
 import html
+import os
 import re
 from collections import OrderedDict, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+SITE_DIR = Path(os.environ.get("FORMALIZATION_SITE_DIR", ROOT / "site"))
 TAXONOMY = ROOT / "topic-taxonomy.tsv"
 MEMBERSHIPS = ROOT / "source-topics.tsv"
-CORPUS = ROOT / "site" / "corpus.json"
-OUT = ROOT / "site" / "topics.json"
-PAGE = ROOT / "site" / "topics.html"
-LEGACY_PAGE = ROOT / "site" / "subjects.html"
+CORPUS = SITE_DIR / "corpus.json"
+OUT = SITE_DIR / "topics.json"
+PAGE = SITE_DIR / "topics.html"
+LEGACY_PAGE = SITE_DIR / "subjects.html"
 
 
 def taxonomy_rows() -> list[tuple[str, str, str]]:

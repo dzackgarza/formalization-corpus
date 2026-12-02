@@ -306,7 +306,19 @@ search-lablog:
     python evaluation/search/lablog.py show
 
 [private]
-test-push: test-commit preview
+test-push: test-commit
+    #!/usr/bin/env bash
+    set -euo pipefail
+    temporary_site="$(mktemp -d)"
+    trap 'trash "$temporary_site"' EXIT
+    cp -a site/. "$temporary_site/"
+    export FORMALIZATION_SITE_DIR="$temporary_site"
+    just metrics site
+    for data in corpus.json topics.json metrics.json; do
+        jq empty "$temporary_site/$data"
+    done
+    test -s "$temporary_site/topics.html"
+    test -s "$temporary_site/subjects.html"
 
 [private]
 source-sweep:
