@@ -8,11 +8,13 @@ corpus can be browsed without a query.
 """
 
 import json
+import os
 import pathlib
 from urllib.parse import urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / "site" / "corpus.json"
+SITE_DIR = pathlib.Path(os.environ.get("FORMALIZATION_SITE_DIR", ROOT / "site"))
+OUT = SITE_DIR / "corpus.json"
 
 SOURCE_TABLE = ROOT / "sources.tsv"
 
@@ -76,8 +78,6 @@ def main() -> None:
         url = row["url"].rstrip("/")
         directory = row["directory"]
         transport = row["transport"]
-        # The index identifier follows the checkout name because Zoekt uses it
-        # in raw search responses. It is search metadata, not public identity.
         index_id = pathlib.PurePosixPath(directory).name
         source = {
             "index_id": index_id,

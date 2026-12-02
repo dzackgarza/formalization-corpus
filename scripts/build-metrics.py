@@ -9,6 +9,7 @@ membership requires both; discrepancies are errors rather than public stats.
 from __future__ import annotations
 
 import json
+import os
 import pathlib
 import re
 import time
@@ -17,7 +18,8 @@ from collections import Counter
 from filtering_lib import lapsed, sources
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / "site" / "metrics.json"
+SITE_DIR = pathlib.Path(os.environ.get("FORMALIZATION_SITE_DIR", ROOT / "site"))
+OUT = SITE_DIR / "metrics.json"
 
 SOURCE_TABLE = ROOT / "sources.tsv"
 SOURCES = {source.repository: source for source in sources()}
