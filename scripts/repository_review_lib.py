@@ -11,7 +11,7 @@ import subprocess
 from dataclasses import dataclass
 from typing import Any, Iterable
 
-from filtering_lib import CURRENT, FILTER_ROOT, ROOT, is_formal_file, iter_files, load_jsonl, sha256_file
+from filtering_lib import CURRENT, FILTER_ROOT, ROOT, is_formal_file, iter_files, load_filter_state, load_jsonl, sha256_file
 
 REVIEW_ROOT = FILTER_ROOT / "repository-review"
 CATALOGUE_ROOT = REVIEW_ROOT / "catalogue"
@@ -115,7 +115,7 @@ def material_snapshot_sha256(records: Iterable[FileRecord]) -> str:
 
 def active_decisions_by_file() -> dict[tuple[str, str], list[dict[str, Any]]]:
     out: dict[tuple[str, str], list[dict[str, Any]]] = collections.defaultdict(list)
-    for row in load_jsonl(CURRENT):
+    for row in load_filter_state(CURRENT):
         out[(str(row["repository"]), str(row["file"]))].append(row)
     for rows in out.values():
         rows.sort(key=lambda row: str(row["decision_id"]))
@@ -204,6 +204,7 @@ def _stable_bucket_units(
     Existing items stay in the same hash bucket when a sibling is added.  Only
     the affected bucket may need to split further, so unrelated completed reviews
     do not become stale merely because lexical ordering changed elsewhere.
+    A full-digest collision fails closed rather than splitting by unstable order.
     """
     if not items:
         return []
@@ -220,9 +221,6 @@ def _stable_bucket_units(
         digest = hashlib.sha256(key.encode()).hexdigest()
         buckets[digest[depth]].append((key, rows))
 
-    # Hash collisions cannot recurse forever in practice, but fail closed if all
-    # keys have the same full digest prefix instead of manufacturing an unstable
-    # order-based split.
     if depth >= 63 and len(buckets) == 1:
         raise ValueError(f"cannot stably partition oversized review bucket {parent_identity}/{hash_prefix}")
 
@@ -471,7 +469,7 @@ def carried_review_exclusions(
 ) -> dict[tuple[str, str], dict[str, Any]]:
     """Keep the lapsed-review rules whose materialized files are all unchanged.
 
-    The FD-018 rows in `current.jsonl` record the path and SHA-256 of every file a rule
+    The FD-018 rows in the current filtering snapshot record the path and SHA-256 of every file a rule
     excluded when it was last materialized.  A rule stays active while each of those
     files still exists with the same SHA-256 and is otherwise primary-retained, and it
     then covers exactly those files: a new file under a prefix selector stays
@@ -482,7 +480,7 @@ def carried_review_exclusions(
     """
     active = {str(unit["repository"]) for unit in units.values()}
     rules: dict[tuple[str, str, str], list[dict[str, Any]]] = collections.defaultdict(list)
-    for row in load_jsonl(CURRENT):
+    for row in load_filter_state(CURRENT):
         if row.get("decision_id") != "FD-018" or row["repository"] not in active:
             continue
         evidence = row["evidence"]

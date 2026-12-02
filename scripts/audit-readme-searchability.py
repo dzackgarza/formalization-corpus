@@ -18,7 +18,7 @@ import re
 import subprocess
 import tempfile
 
-from filtering_lib import CURRENT, ROOT, load_jsonl, sha256_file, sources
+from filtering_lib import CURRENT, ROOT, filter_state_sha256, load_filter_state, sources
 
 
 TOKEN_RE = re.compile(r"[A-Za-z][A-Za-z0-9_-]{9,}")
@@ -70,7 +70,7 @@ def main() -> int:
         raise SystemExit(f"missing primary view: {args.primary}")
 
     source_roots = {source.repository: source.root for source in sources()}
-    rows = [row for row in load_jsonl(CURRENT) if row.get("decision_id") == "FD-002"]
+    rows = [row for row in load_filter_state(CURRENT) if row.get("decision_id") == "FD-002"]
     document_frequency: collections.Counter[str] = collections.Counter()
     first_occurrence: dict[str, tuple[str, str]] = {}
 
@@ -126,7 +126,7 @@ def main() -> int:
         "audit": "fd002-readme-primary-searchability-v1",
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
         "corpus_git_commit": corpus_commit(),
-        "filter_state_sha256": sha256_file(CURRENT),
+        "filter_state_sha256": filter_state_sha256(CURRENT),
         "counts": {
             "fd002_documents": len(rows),
             "rare_readable_singleton_terms": len(singleton_terms),

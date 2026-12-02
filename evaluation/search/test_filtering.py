@@ -1,16 +1,18 @@
 from __future__ import annotations
 
 import pathlib
+import hashlib
 import subprocess
 import sys
 import unittest
 import importlib.util
 import tempfile
+from unittest.mock import patch
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import filtering_lib  # noqa: E402
+import filtering_lib
 
 
 def load_validator():
@@ -97,6 +99,50 @@ class FilteringTests(unittest.TestCase):
         self.assertFalse(filtering_lib.is_whitespace_only_formal_source(b"/- useful docs -/\n"))
         self.assertFalse(filtering_lib.is_whitespace_only_formal_source(b"theorem t : True := by trivial\n"))
         self.assertTrue(filtering_lib.is_nonformal_readme("lean", pathlib.Path("README.md")))
+
+    def test_current_snapshot_shards_round_trip_and_remove_stale_shards(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            rows = [{"n": n, "payload": "α" * 10} for n in range(4)]
+            legacy = root / "legacy.jsonl"
+            filtering_lib.dump_jsonl(legacy, rows)
+            current = root / "current"
+            with patch.object(filtering_lib, "CURRENT_SHARD_MAX_BYTES", 100):
+                filtering_lib.dump_filter_state(current, rows)
+                paths = filtering_lib.filter_state_paths(current)
+                self.assertGreater(len(paths), 1)
+                self.assertTrue(all(path.stat().st_size <= 100 for path in paths))
+                self.assertEqual(filtering_lib.load_filter_state(current), rows)
+                self.assertEqual(b"".join(filtering_lib.filter_state_bytes(current)), legacy.read_bytes())
+                self.assertEqual(filtering_lib.filter_state_sha256(current), hashlib.sha256(legacy.read_bytes()).hexdigest())
+                filtering_lib.dump_filter_state(current, rows[:1])
+                self.assertEqual(len(filtering_lib.filter_state_paths(current)), 1)
+                self.assertEqual(filtering_lib.load_filter_state(current), rows[:1])
+                with self.assertRaises(ValueError):
+                    filtering_lib.dump_filter_state(current, [{"payload": "x" * 200}])
+                self.assertEqual(filtering_lib.load_filter_state(current), rows[:1])
+                filtering_lib.dump_filter_state(current, [])
+                self.assertEqual(filtering_lib.load_filter_state(current), [])
+
+    def test_current_snapshot_rejects_incomplete_or_oversized_shards(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = pathlib.Path(directory) / "current"
+            with self.assertRaises(ValueError):
+                filtering_lib.load_filter_state(path)
+            path.mkdir()
+            first = path / "000001.jsonl"
+            first.write_text('{"n":1}\n')
+            third = path / "000003.jsonl"
+            third.write_text('{"n":3}\n')
+            with self.assertRaises(ValueError):
+                filtering_lib.load_filter_state(path)
+            third.unlink()
+            with patch.object(filtering_lib, "CURRENT_SHARD_MAX_BYTES", 4):
+                with self.assertRaises(ValueError):
+                    filtering_lib.load_filter_state(path)
+            first.write_text('{"n":1}')
+            with self.assertRaises(ValueError):
+                list(filtering_lib.filter_state_bytes(path))
 
     def test_filter_ledger_shards_preserve_append_order_and_roll_over(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

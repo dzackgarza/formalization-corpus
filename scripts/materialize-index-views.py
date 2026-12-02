@@ -14,7 +14,7 @@ from filtering_lib import (
     is_lean_build_metadata,
     is_readme,
     iter_files,
-    load_jsonl,
+    load_filter_state,
     sources,
 )
 
@@ -34,7 +34,7 @@ def main() -> int:
     parser.add_argument("--repository", action="append", default=[], help="materialize only this repository; may be repeated")
     args = parser.parse_args()
 
-    decisions = load_jsonl(CURRENT)
+    decisions = load_filter_state(CURRENT)
     excluded_primary = {
         (row["repository"], row["file"])
         for row in decisions

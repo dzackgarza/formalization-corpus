@@ -176,3 +176,21 @@ ls -1`, `command cp -f`, `/usr/bin/tr`.
   repository inspection shows that the source itself violates `COPY-005`, record
   a whole-source `FD-012` retirement. The campaign catalogue and checkout remain
   frozen for audit even after the live inventory row is removed.
+
+
+## Source cache and API deployment
+
+For large sparse imports such as ACL2, expanding all untracked files in `git status`
+is pathologically slow. Check tracked/index state and probe for the first untracked
+entry separately; both checks fail closed. Reapply the sparse specification after
+checkout. Complete the classification preflight before deleting any source so the
+operator observes a stable boundary even with unsafe in-flight sources. An unanswered
+upstream is a failure: do not hydrate it or remove its existing shard.
+
+The API service runs as `zack` with `Restart=always`, so terminating uvicorn restarts
+it without sudo. The legacy root-owned Zoekt service retains its ExecStart path,
+which becomes a supervisor for stock Zoekt (6071) and FastAPI (6070). On the first
+migration, SIGKILL of the old stock binary triggers `Restart=on-failure`. On subsequent
+deployments, terminate the supervisor normally so its trap reaps both children before
+exiting nonzero. SIGKILL of the supervisor leaves uvicorn behind in the service cgroup
+and can wedge the unit in deactivating state.
