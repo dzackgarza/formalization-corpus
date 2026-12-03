@@ -16,7 +16,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCE_TABLE = ROOT / "sources.tsv"
 FILTER_ROOT = ROOT / "filtering"
 CATALOG = FILTER_ROOT / "decision-catalog.json"
-CURRENT = FILTER_ROOT / "current.jsonl"
+CURRENT = FILTER_ROOT / "current"
+CURRENT_SHARD_MAX_BYTES = 40 * 1024 * 1024
 LEDGER_DIR = FILTER_ROOT / "ledger"
 LEGACY_LEDGER = FILTER_ROOT / "ledger.jsonl"
 LEDGER_SHARD_MAX_BYTES = 40 * 1024 * 1024
@@ -136,11 +137,8 @@ def is_nonformal_readme(kind: str, path: pathlib.Path) -> bool:
 
 
 def is_lean_build_metadata(path: pathlib.Path) -> bool:
+    """Exclude only non-formal package metadata, never Lean programs such as lakefile.lean."""
     low = path.name.casefold()
-    # Keep formal Lean source such as lakefile.lean in the primary corpus.  Lake
-    # files are ordinary Lean programs and may contain definitions, structures,
-    # examples, axioms, or other reusable formal content.  Only the non-formal
-    # package metadata formats are safe filename-level exclusions.
     return low in {"lean-toolchain", "lake-manifest.json", "lakefile.toml"}
 
 
@@ -205,6 +203,77 @@ def load_jsonl(path: pathlib.Path) -> list[dict[str, Any]]:
     return [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
 
 
+def filter_state_paths(path: pathlib.Path) -> list[pathlib.Path]:
+    """Return the snapshot shards in order, or an explicitly supplied JSONL file."""
+    if path.is_file():
+        return [path]
+    shards = sorted(path.glob("*.jsonl"))
+    if not shards:
+        raise ValueError(f"missing current filtering snapshot: {path}")
+    for number, shard in enumerate(shards, start=1):
+        if shard.name != f"{number:06d}.jsonl" or not shard.is_file():
+            raise ValueError(f"invalid current filtering shard sequence: {shard}")
+        size = shard.stat().st_size
+        if size > CURRENT_SHARD_MAX_BYTES:
+            raise ValueError(f"current filtering shard exceeds the size limit: {shard}")
+        if size:
+            with shard.open("rb") as handle:
+                handle.seek(-1, os.SEEK_END)
+                if handle.read(1) != b"\n":
+                    raise ValueError(f"unterminated current filtering shard: {shard}")
+        elif len(shards) != 1:
+            raise ValueError(f"empty current filtering shard: {shard}")
+    return shards
+
+
+def load_filter_state(path: pathlib.Path) -> list[dict[str, Any]]:
+    return [row for shard in filter_state_paths(path) for row in load_jsonl(shard)]
+
+
+def filter_state_bytes(path: pathlib.Path) -> Iterable[bytes]:
+    for shard in filter_state_paths(path):
+        with shard.open("rb") as handle:
+            yield from iter(lambda: handle.read(1024 * 1024), b"")
+
+
+def filter_state_sha256(path: pathlib.Path) -> str:
+    digest = hashlib.sha256()
+    for block in filter_state_bytes(path):
+        digest.update(block)
+    return digest.hexdigest()
+
+
+def dump_filter_state(path: pathlib.Path, rows: Iterable[dict[str, Any]]) -> None:
+    """Replace the current snapshot with bounded, consecutive JSONL shards."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=path.parent) as staging:
+        stage = pathlib.Path(staging)
+        number = 1
+        size = 0
+        handle = (stage / f"{number:06d}.jsonl").open("wb")
+        try:
+            for row in rows:
+                line = (json.dumps(row, sort_keys=True, separators=(",", ":")) + "\n").encode()
+                if len(line) > CURRENT_SHARD_MAX_BYTES:
+                    raise ValueError("one current filtering decision exceeds the shard-size limit")
+                if size and size + len(line) > CURRENT_SHARD_MAX_BYTES:
+                    handle.close()
+                    number += 1
+                    handle = (stage / f"{number:06d}.jsonl").open("wb")
+                    size = 0
+                handle.write(line)
+                size += len(line)
+        finally:
+            handle.close()
+        path.mkdir(exist_ok=True)
+        retained = {shard.name for shard in stage.iterdir()}
+        for name in sorted(retained):
+            os.replace(stage / name, path / name)
+        for shard in path.glob("*.jsonl"):
+            if shard.name not in retained:
+                shard.unlink()
+
+
 def filter_ledger_paths() -> list[pathlib.Path]:
     """Return filtering-ledger shards in replay order.
 
@@ -220,11 +289,13 @@ def filter_ledger_paths() -> list[pathlib.Path]:
     return []
 
 
-def load_filter_ledger() -> list[dict[str, Any]]:
-    rows: list[dict[str, Any]] = []
+def iter_filter_ledger() -> Iterable[dict[str, Any]]:
     for path in filter_ledger_paths():
-        rows.extend(load_jsonl(path))
-    return rows
+        yield from load_jsonl(path)
+
+
+def load_filter_ledger() -> list[dict[str, Any]]:
+    return list(iter_filter_ledger())
 
 
 def append_filter_ledger(events: Iterable[dict[str, Any]]) -> None:

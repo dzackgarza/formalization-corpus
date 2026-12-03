@@ -4,7 +4,7 @@ import collections
 import hashlib
 import json
 import pathlib
-from typing import Any
+from typing import Any, Iterable
 
 
 IMPORT_NAVIGATION_ROLE = "navigation-import-only"
@@ -36,25 +36,30 @@ class FileRoleIndex:
     def from_path(cls, path: pathlib.Path | None) -> "FileRoleIndex":
         if path is None or not path.is_file():
             return cls.empty()
+        return cls.from_paths([path])
+
+    @classmethod
+    def from_paths(cls, paths: Iterable[pathlib.Path]) -> "FileRoleIndex":
         roles: dict[tuple[str, str], str] = {}
-        with path.open() as handle:
-            for number, line in enumerate(handle, start=1):
-                if not line.strip():
-                    continue
-                row = json.loads(line)
-                decision_id = str(row.get("decision_id", ""))
-                role = ROLE_BY_DECISION_ID.get(decision_id)
-                if role is None:
-                    continue
-                if row.get("primary") != "retain":
-                    raise ValueError(
-                        f"search role at {path}:{number} is not primary-retained"
-                    )
-                key = (str(row["repository"]), str(row["file"]))
-                previous = roles.get(key)
-                if previous is not None and previous != role:
-                    raise ValueError(f"file has conflicting search roles at {path}:{number}: {key}")
-                roles[key] = role
+        for path in paths:
+            with path.open() as handle:
+                for number, line in enumerate(handle, start=1):
+                    if not line.strip():
+                        continue
+                    row = json.loads(line)
+                    decision_id = str(row.get("decision_id", ""))
+                    role = ROLE_BY_DECISION_ID.get(decision_id)
+                    if role is None:
+                        continue
+                    if row.get("primary") != "retain":
+                        raise ValueError(
+                            f"search role at {path}:{number} is not primary-retained"
+                        )
+                    key = (str(row["repository"]), str(row["file"]))
+                    previous = roles.get(key)
+                    if previous is not None and previous != role:
+                        raise ValueError(f"file has conflicting search roles at {path}:{number}: {key}")
+                    roles[key] = role
         return cls(roles)
 
     @property

@@ -26,7 +26,7 @@ from concurrent.futures import ThreadPoolExecutor
 from typing import Any, Iterable
 from functools import lru_cache
 
-from filtering_lib import CURRENT, ROOT, Source, iter_files, load_jsonl, sha256_file, sources, upstream_head
+from filtering_lib import CURRENT, ROOT, Source, iter_files, load_filter_state, sha256_file, sources, upstream_head
 from repository_review_lib import BATCHES, load_catalogue_index, load_review_history, load_unit_file_records, load_units, unit_state
 from source_git import source_git_environment
 
@@ -134,10 +134,6 @@ def run_git(args: list[str], *, cwd: pathlib.Path | None = None, check: bool = T
 
 
 def ensure_clean(source: Source) -> None:
-    # `git status --untracked-files=all` is pathologically slow in very large
-    # sparse imports such as ACL2. Check tracked/index state without expanding
-    # untracked paths, then probe untracked material separately and stop at the
-    # first entry. Both checks are fail-closed, but scale with sparse caches.
     tracked = run_git(
         ["-C", str(source.root), "status", "--porcelain=v1", "--untracked-files=no"]
     ).stdout
@@ -193,7 +189,6 @@ def checkout_revision(source: Source, revision: str | None, *, latest: bool) -> 
     if current != revision:
         run_git(["-C", str(source.root), "fetch", "--depth", "1", "origin", revision])
         run_git(["-C", str(source.root), "checkout", "--detach", "-q", revision])
-    # Reapply the sparse spec after checkout so only formal-source intake material is resident.
     configure_sparse(source)
 
 
@@ -319,7 +314,6 @@ def preflight_dehydrate(repository: str) -> None:
 
 def dehydrate_all() -> None:
     names = sorted(source_map())
-    # Complete preflight before deleting anything.
     for repository in names:
         preflight_dehydrate(repository)
     for repository in names:
@@ -339,8 +333,6 @@ def gc_source_cache() -> None:
         else:
             if source_map()[repository].root.exists():
                 safe.append(repository)
-    # Only delete after the full classification pass, so the operator sees a
-    # stable preflight boundary even though unsafe in-flight sources are allowed.
     for repository in safe:
         dehydrate(repository)
     for repository, reason in kept:
@@ -386,7 +378,7 @@ def remote_shard_names(repository: str) -> list[str]:
 @lru_cache(maxsize=1)
 def filter_rows_by_repository() -> dict[str, list[dict[str, Any]]]:
     out: dict[str, list[dict[str, Any]]] = {}
-    for row in load_jsonl(CURRENT):
+    for row in load_filter_state(CURRENT):
         out.setdefault(str(row["repository"]), []).append(row)
     return out
 
@@ -741,7 +733,6 @@ def refresh(*, stop_after: float | None, commit: bool) -> int:
         if not remote_shard_names(repository)
         or recorded.get(repository, {}).get("index_key") != index_key(repository)
     }
-    # An unanswered upstream cannot be hydrated; it is a failure and keeps its shard.
     unreviewed = unreviewed_repositories()
     work = sorted((stale | set(moved) | unreviewed) - set(lapsed) - set(unanswered))
     print(

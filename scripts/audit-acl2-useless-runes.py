@@ -2,14 +2,13 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import pathlib
 import re
 import subprocess
 from collections import Counter
 
-from filtering_lib import CURRENT, ROOT, is_formal_file, iter_files, load_jsonl, source_revision, sources
+from filtering_lib import CURRENT, ROOT, filter_state_sha256, is_formal_file, iter_files, load_filter_state, source_revision, sources
 
 
 TOP_LEVEL_SYMBOL = re.compile(rb"(?m)^\(([^()\s]+)")
@@ -36,15 +35,8 @@ def corresponding_book(source_root: pathlib.Path, report: pathlib.Path) -> pathl
     return None
 
 
-def sha256_file(path: pathlib.Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for block in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(block)
-    return digest.hexdigest()
-
-
 def main() -> int:
+    """Audit symbols after stripping common Lisp reader prefixes, retaining other punctuation."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=pathlib.Path)
     parser.add_argument("--examples", type=int, default=100)
@@ -55,7 +47,7 @@ def main() -> int:
         raise SystemExit(f"expected one ACL2 source, found {len(acl2_sources)}")
     source = acl2_sources[0]
 
-    decisions = load_jsonl(CURRENT)
+    decisions = load_filter_state(CURRENT)
     report_rows = [
         row
         for row in decisions
@@ -95,8 +87,6 @@ def main() -> int:
         raw = path.read_bytes().upper()
         present: set[bytes] = set()
         for token in LISP_TOKEN.findall(raw):
-            # Match the original audit: remove common Lisp reader prefixes but
-            # otherwise retain punctuation as part of the symbol token.
             token = token.lstrip(b"'`,")
             if token in remaining:
                 present.add(token)
@@ -115,7 +105,7 @@ def main() -> int:
         "corpus_git_commit": corpus_commit,
         "repository": source.repository,
         "source_revision": source_revision(source),
-        "filter_state_sha256": sha256_file(CURRENT),
+        "filter_state_sha256": filter_state_sha256(CURRENT),
         "method": {
             "report_symbol_extraction": "uppercased first non-parenthesis/non-whitespace token of each top-level list beginning in column 1",
             "corresponding_book_test": "retain only report symbols absent as raw byte substrings from the corresponding .lisp/.lsp/.acl2 source book",
