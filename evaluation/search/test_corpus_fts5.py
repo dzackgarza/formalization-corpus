@@ -11,8 +11,8 @@ import hashlib
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-import corpus_fts5  # noqa: E402
-import evaluate_corpus_fts5  # noqa: E402
+import corpus_fts5
+import evaluate_corpus_fts5
 
 
 class CorpusFts5Tests(unittest.TestCase):
@@ -64,8 +64,12 @@ class CorpusFts5Tests(unittest.TestCase):
                 '{"repository":"example","proof_assistant":"lean","source_revision":"rev",'
                 '"catalogue_file":"filtering/repository-review/catalogue-example.json"}\n'
             )
-            filter_state = root / "filtering/current.jsonl"
-            filter_state.write_text(
+            filter_state = root / "filtering/current"
+            filter_state.mkdir()
+            (filter_state / "000001.jsonl").write_text(
+                '{"repository":"example","file":"Keep.lean","primary":"retain"}\n'
+            )
+            (filter_state / "000002.jsonl").write_text(
                 '{"repository":"example","file":"LaterExcluded.lean","primary":"exclude"}\n'
             )
             rows = list(

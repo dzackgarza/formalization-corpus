@@ -12,33 +12,55 @@ from unittest import mock
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import evaluate  # noqa: E402
-import evaluate_repeated  # noqa: E402
-from evaluate_fielded_lexical import (  # noqa: E402
+import evaluate
+import evaluate_repeated
+from evaluate_fielded_lexical import (
     compile_field_queries,
     retrieve_fielded,
     weighted_rrf_fuse,
 )
-from evaluate_fielded_fts5 import (  # noqa: E402
+from evaluate_fielded_fts5 import (
     fts5_match_query,
     fts5_rerank,
     lean_declaration_signature_texts,
     query_matched_lines,
     query_matched_windows,
 )
-from evaluate_multiquery import retrieve_multiquery, rrf_fuse  # noqa: E402
-from evaluate_rerank import bounded_excerpt, humanize_path  # noqa: E402
-from evaluate_union_fts5 import (  # noqa: E402
+from evaluate_multiquery import retrieve_multiquery, rrf_fuse
+from evaluate_rerank import bounded_excerpt, humanize_path
+from evaluate_union_fts5 import (
     CoalescingApiSearch,
     add_first_stage_rank_evidence,
     compressed_multiquery_or,
     balanced_union,
     retrieve_batched_first_stages,
 )
-from diagnose_chunk_transport import compare_rankings, unique_first_stage_queries  # noqa: E402
+from diagnose_chunk_transport import compare_rankings, unique_first_stage_queries
 
 
 class SearchEvaluationTests(unittest.TestCase):
+
+    def test_file_roles_load_across_current_snapshot_shards(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = pathlib.Path(directory) / "current"
+            path.mkdir()
+            for number, (decision, file) in enumerate((("FD-016", "Imports.lean"), ("FD-017", "Metadata.lsp")), 1):
+                (path / f"{number:06d}.jsonl").write_text(json.dumps({
+                    "repository": "r", "file": file, "decision_id": decision, "primary": "retain",
+                }) + "\n")
+            evaluate.file_role_index.cache_clear()
+            try:
+                with mock.patch.object(evaluate, "FILTER_STATE", path):
+                    result = evaluate.file_role_index().rerank_files([
+                        {"Repository": "r", "FileName": "Metadata.lsp"},
+                        {"Repository": "r", "FileName": "Imports.lean"},
+                        {"Repository": "r", "FileName": "Theorem.lean"},
+                    ])
+                self.assertEqual([row["FileName"] for row in result], ["Theorem.lean", "Imports.lean", "Metadata.lsp"])
+                self.assertEqual(result[1]["FileRole"], "navigation-import-only")
+                self.assertEqual(result[2]["FileRole"], "proof-metadata-useless-runes")
+            finally:
+                evaluate.file_role_index.cache_clear()
 
     def test_gold_validation_accepts_catalogued_file_when_source_cache_is_ghosted(self) -> None:
         gold = {
@@ -1098,6 +1120,7 @@ process.stdout.write(JSON.stringify(queries.map(text => q.normalizedQueryTerms(t
         self.assertAlmostEqual(evaluate_repeated.pass_at_r(4, 2, 2), 5 / 6)
 
     def test_repeated_evaluation_separates_rank_cutoff_from_trial_count(self) -> None:
+        """For 2/4 and 1/4 successes, Pass@2 is 5/6 and 1/2 respectively."""
         def report(owner_hits: list[int]) -> dict:
             cases = []
             for i, owner_hit in enumerate(owner_hits):
@@ -1130,8 +1153,6 @@ process.stdout.write(JSON.stringify(queries.map(text => q.normalizedQueryTerms(t
         self.assertEqual(result["rank_cutoff"], 10)
         self.assertEqual(result["runs"], 4)
         self.assertAlmostEqual(result["summary"]["single_run_owner_success"]["mean"], 3 / 8)
-        # q0 succeeds in 2/4 runs, so Pass@2 is 5/6; q1 succeeds in 1/4,
-        # so Pass@2 is 1/2.  Aggregate over the two information needs.
         self.assertAlmostEqual(
             result["summary"]["pass_at_r"]["2"]["owner_success"]["mean"],
             (5 / 6 + 1 / 2) / 2,

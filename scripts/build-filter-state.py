@@ -15,6 +15,7 @@ from filtering_lib import (
     ROOT,
     SNAPSHOT,
     append_filter_ledger,
+    dump_filter_state,
     is_formal_file,
     is_acl2_useless_runes_report,
     is_lean_build_metadata,
@@ -23,7 +24,7 @@ from filtering_lib import (
     iter_files,
     lean_import_only_candidate,
     load_catalog,
-    load_jsonl,
+    load_filter_state,
     sha256_file,
     source_revision,
     sources,
@@ -39,8 +40,6 @@ def corpus_commit() -> str:
     return subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
 
 
-# Decisions that refresh-review-filter-state.py derives from the committed review
-# manifests: FD-018 from review rules, FD-006 from content hashes across all sources.
 REVIEW_DERIVED = {"FD-006", "FD-018"}
 
 
@@ -120,7 +119,7 @@ def main() -> int:
     catalog = load_catalog()
     now = utc_now()
     commit = corpus_commit()
-    old_rows = load_jsonl(CURRENT)
+    old_rows = load_filter_state(CURRENT)
     current: list[dict[str, Any]] = [
         row
         for row in old_rows
@@ -180,9 +179,6 @@ def main() -> int:
                 )
                 continue
 
-            # This is intentionally narrower than "contains no declaration" or
-            # "comment-only".  Comments and prose are useful search evidence;
-            # a nonempty file consisting solely of whitespace has none.
             raw_for_whitespace = path.read_bytes()
             if is_whitespace_only_formal_source(raw_for_whitespace):
                 current.append(
@@ -284,12 +280,6 @@ def main() -> int:
             }
         )
 
-    # Do not rewrite provenance fields on decisions whose substantive payload is
-    # unchanged.  The top-level snapshot records the latest scan commit/time; an
-    # unchanged per-file row should keep the provenance of the decision actually
-    # represented by that row.  This also keeps repository-review batches
-    # auditable instead of producing whole-corpus timestamp churn for a handful
-    # of changed decisions.
     current = [
         old.get(decision_key(row), row)
         if old.get(decision_key(row)) is not None
@@ -300,8 +290,7 @@ def main() -> int:
 
     FILTER_ROOT.mkdir(parents=True, exist_ok=True)
     append_filter_ledger(events)
-    from filtering_lib import dump_jsonl
-    dump_jsonl(CURRENT, current)
+    dump_filter_state(CURRENT, current)
     snapshot = json.loads(SNAPSHOT.read_text())
     snapshot["source_revisions"] = {**snapshot["source_revisions"], **source_revisions}
     SNAPSHOT.write_text(json.dumps(snapshot, indent=2, sort_keys=True) + "\n")

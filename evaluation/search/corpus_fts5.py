@@ -43,7 +43,7 @@ from typing import Any, Iterable, Iterator
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DEFAULT_CATALOGUE = ROOT / "filtering" / "repository-review" / "catalogue.jsonl"
-DEFAULT_FILTER_STATE = ROOT / "filtering" / "current.jsonl"
+DEFAULT_FILTER_STATE = ROOT / "filtering" / "current"
 SCHEMA_VERSION = 2
 TOKENIZER = "unicode61"
 ZOEKT_NONCONTENT_SENTINELS = frozenset(
@@ -123,9 +123,15 @@ def iter_manifest_files(
     source files in the pinned catalogue and apply the current filter state.
     """
 
+    scripts_root = str(ROOT / "scripts")
+    if scripts_root not in sys.path:
+        sys.path.insert(0, scripts_root)
+    from filtering_lib import filter_state_paths
+
     primary_excluded = {
         (str(row["repository"]), str(row["file"]))
-        for row in _jsonl(filter_state)
+        for shard in filter_state_paths(filter_state)
+        for row in _jsonl(shard)
         if row.get("primary") == "exclude"
     }
     seen: set[tuple[str, str]] = set()
@@ -158,16 +164,16 @@ def iter_manifest_files(
 
 
 def write_manifest(output: pathlib.Path) -> dict[str, Any]:
+    """Write the canonical repository/path ordering required by the remote builder.
+
+    Hash-partitioned catalogue work units need not be in path order.
+    """
     output.parent.mkdir(parents=True, exist_ok=True)
     count = 0
     size_bytes = 0
     repositories: set[str] = set()
     digest = hashlib.sha256()
     with output.open("wb") as handle:
-        # Large repository-review catalogues may be hash-partitioned into work
-        # units, so catalogue traversal order is not necessarily path order.
-        # Persist one canonical ordering because the remote builder groups a
-        # streaming manifest by repository and validates monotone paths.
         for item in sorted(
             iter_manifest_files(), key=lambda row: (row.repository, row.path)
         ):
@@ -371,6 +377,9 @@ def fetch_repository(
 
 
 def create_schema(db: sqlite3.Connection) -> None:
+    """Create or migrate the index. Schema v1 inserted only hash-verified source
+    content, stopping at the first Zoekt sentinel, so its old rows are source content.
+    """
     db.execute("PRAGMA journal_mode=WAL")
     db.execute("PRAGMA synchronous=NORMAL")
     db.execute("PRAGMA temp_store=MEMORY")
@@ -389,9 +398,6 @@ def create_schema(db: sqlite3.Connection) -> None:
         db.execute("ALTER TABLE docs_meta ADD COLUMN indexed_sha256 TEXT")
     if "representation" not in columns:
         db.execute("ALTER TABLE docs_meta ADD COLUMN representation TEXT")
-    # Schema-v1 databases could only have reached this point after exact source
-    # hash verification, because they stopped at the first Zoekt sentinel.  It
-    # is therefore safe to mark their already-inserted rows as source content.
     db.execute(
         "UPDATE docs_meta SET indexed_sha256=sha256, representation='source-content' "
         "WHERE indexed_sha256 IS NULL OR representation IS NULL"
@@ -680,6 +686,7 @@ def query_index(
     mode: str,
     rrf_constant: int = 60,
 ) -> list[dict[str, Any]]:
+    """Query the index; RRF retrieves deeper per field to avoid clipping the fused top-k."""
     if top <= 0:
         raise ValueError("top must be positive")
     if rrf_constant <= 0:
@@ -712,8 +719,6 @@ def query_index(
 
     scores: dict[int, float] = {}
     ranks: dict[int, dict[str, int]] = {}
-    # Retrieve deeper in each independent field so the fused top-k is not
-    # artificially clipped by a field-local top-k boundary.
     channel_depth = max(top, min(1000, top * 3))
     for field in ("source", "path", "content"):
         rows = _rank_channel(db, terms=terms, field=field, top=channel_depth)
