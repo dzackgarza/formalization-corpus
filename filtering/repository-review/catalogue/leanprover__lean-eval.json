@@ -4,17 +4,17 @@
   "proof_assistant": "lean",
   "repository": "leanprover__lean-eval",
   "schema_version": 1,
-  "source_revision": "800441abfa4fe5799d6a72db5cc19275aff61250",
-  "source_snapshot_sha256": "17345ba1398cba8690972e52011dcbf40ab83048b1456ee0df599f614929c005",
+  "source_revision": "063acb7e9c63ae1c1a6b40fcecd58c5406796994",
+  "source_snapshot_sha256": "b711768e9ffcfa1bd5b370616f50d60d16c10b73283130f02b91d70187f0b032",
   "sync_group": "bulk",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 2164,
-    "bytes": 3478239,
+    "baseline_primary_retained": 2463,
+    "bytes": 3976747,
     "current_primary_excluded": 4,
-    "current_primary_retained": 2163,
-    "files": 2175,
-    "formal_source_files": 2164,
+    "current_primary_retained": 2462,
+    "files": 2474,
+    "formal_source_files": 2463,
     "unindexed_nonformal": 7
   },
   "transport": "git",
@@ -41,124 +41,344 @@
       "unit_id": "RRU-b0f30848eb99"
     },
     {
-      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-f71c52f0cd5c.jsonl",
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-6da2090fe4a3.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/1"
+        "root_count": 5,
+        "value": "./@subtrees/all"
       },
-      "snapshot_sha256": "1d7a8597dbbabd7da7476d088038995a5a455fd9cf043aee9ff1c8d07ec7f812",
+      "snapshot_sha256": "1c6c73738d697c1764bae129fda427e7632b465d74eb48fca150847314112d19",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 316,
-        "bytes": 824149,
+        "baseline_primary_retained": 388,
+        "bytes": 1152237,
         "current_primary_excluded": 0,
-        "current_primary_retained": 316,
-        "files": 316,
-        "formal_source_files": 316,
+        "current_primary_retained": 388,
+        "files": 388,
+        "formal_source_files": 388,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-f71c52f0cd5c"
+      "unit_id": "RRU-6da2090fe4a3"
     },
     {
-      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-e7b788f0152b.jsonl",
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-35bd09571104.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/4"
+        "root_count": 16,
+        "value": "generated/@subtrees/0"
       },
-      "snapshot_sha256": "d6d806e536ee9167978c6748c2e4dc3d8e309ed96ca5662cc2c15295581b5633",
+      "snapshot_sha256": "c02014dfed7a675861a20de15cc3591cd324645b0a046c09298b475a34d9b394",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 19,
-        "bytes": 75916,
+        "baseline_primary_retained": 89,
+        "bytes": 128231,
         "current_primary_excluded": 0,
-        "current_primary_retained": 19,
-        "files": 19,
-        "formal_source_files": 19,
+        "current_primary_retained": 89,
+        "files": 89,
+        "formal_source_files": 89,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-e7b788f0152b"
+      "unit_id": "RRU-35bd09571104"
     },
     {
-      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-f2baac143a0b.jsonl",
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-52b3143094db.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/5"
+        "root_count": 21,
+        "value": "generated/@subtrees/1"
       },
-      "snapshot_sha256": "afa3531a46fb74eb61acc74ece672d6c3b8ad52e9c8fad9ff130a26f6c5b7e01",
+      "snapshot_sha256": "216c0c6ed21c3859bbcb8c46dba6e1eea3b3749e60addb1f4b07a5122e04171f",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 5,
-        "bytes": 93995,
+        "baseline_primary_retained": 124,
+        "bytes": 208015,
         "current_primary_excluded": 0,
-        "current_primary_retained": 5,
-        "files": 5,
-        "formal_source_files": 5,
+        "current_primary_retained": 124,
+        "files": 124,
+        "formal_source_files": 124,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-f2baac143a0b"
+      "unit_id": "RRU-52b3143094db"
     },
     {
-      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-06ad76dee5aa.jsonl",
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-dc774e696595.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/8"
+        "root_count": 21,
+        "value": "generated/@subtrees/2"
       },
-      "snapshot_sha256": "a7be3e8c7fdb5821a564a9833ac944de9fb94661aadc478f5106c27b77c524b8",
+      "snapshot_sha256": "7d7574f375e9cbd83b0b0d176b7714036de1aeb9d3964d6aed4b5af153bd4071",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1,
-        "bytes": 1183,
+        "baseline_primary_retained": 113,
+        "bytes": 154646,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1,
-        "files": 1,
-        "formal_source_files": 1,
+        "current_primary_retained": 113,
+        "files": 113,
+        "formal_source_files": 113,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-06ad76dee5aa"
+      "unit_id": "RRU-dc774e696595"
     },
     {
-      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-0e6c29c7ae8a.jsonl",
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-493db97c02bf.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/9"
+        "root_count": 31,
+        "value": "generated/@subtrees/3"
       },
-      "snapshot_sha256": "72cc57d120ea7c698a711d88fa7f6a6fec0005d15951b64adacee9ce736d8c5d",
+      "snapshot_sha256": "035ec5d3b440950058d3342ae6961ed0f62856449cecc5d0d30f0d365f762b61",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1,
-        "bytes": 3410,
+        "baseline_primary_retained": 180,
+        "bytes": 258464,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1,
-        "files": 1,
-        "formal_source_files": 1,
+        "current_primary_retained": 180,
+        "files": 180,
+        "formal_source_files": 180,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-0e6c29c7ae8a"
+      "unit_id": "RRU-493db97c02bf"
     },
     {
-      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-3048d24cf621.jsonl",
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-cef800a91906.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/e"
+        "root_count": 21,
+        "value": "generated/@subtrees/4"
       },
-      "snapshot_sha256": "dd6e595f40e133c05dc321aebaa33b3fb4dc77414a3b41c95753ab0778c4d2c6",
+      "snapshot_sha256": "5efadb46361d521d1052e5657b8f71cc9d7dd993e980925765b7ed2c280044b7",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1820,
-        "bytes": 2390836,
+        "baseline_primary_retained": 118,
+        "bytes": 127737,
         "current_primary_excluded": 1,
-        "current_primary_retained": 1819,
-        "files": 1820,
-        "formal_source_files": 1820,
+        "current_primary_retained": 117,
+        "files": 118,
+        "formal_source_files": 118,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-3048d24cf621"
+      "unit_id": "RRU-cef800a91906"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-6e6f8ee1d945.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 31,
+        "value": "generated/@subtrees/5"
+      },
+      "snapshot_sha256": "25b3561854eb44347b87608f6c5e27de76b1cb3a1bdca6ec36599b49681a8e32",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 172,
+        "bytes": 223748,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 172,
+        "files": 172,
+        "formal_source_files": 172,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-6e6f8ee1d945"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-0cac538326c2.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 18,
+        "value": "generated/@subtrees/6"
+      },
+      "snapshot_sha256": "b0ca945efaf70635c2e3b455a171d1d9170e378e5b7014b06c1d7085bb79f5e0",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 101,
+        "bytes": 118426,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 101,
+        "files": 101,
+        "formal_source_files": 101,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-0cac538326c2"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-1201290a390d.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 23,
+        "value": "generated/@subtrees/7"
+      },
+      "snapshot_sha256": "217441cce727df8dde0cbd51ba9fcdc7d3a78516d9317ab3529548bfc819c358",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 130,
+        "bytes": 172752,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 130,
+        "files": 130,
+        "formal_source_files": 130,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-1201290a390d"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-00e71d8e2ceb.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 19,
+        "value": "generated/@subtrees/8"
+      },
+      "snapshot_sha256": "bd0d1d9656aed00f7125f6269d02960056f943384315d2f0d5a2f278a4b48a6d",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 107,
+        "bytes": 166965,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 107,
+        "files": 107,
+        "formal_source_files": 107,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-00e71d8e2ceb"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-048b4421328f.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 27,
+        "value": "generated/@subtrees/9"
+      },
+      "snapshot_sha256": "17d44fb3eea0be6d0b8ddbbe21248064d47c63c86bd061a96018b0b1020ee278",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 154,
+        "bytes": 214249,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 154,
+        "files": 154,
+        "formal_source_files": 154,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-048b4421328f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-bd4515b10f1f.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 24,
+        "value": "generated/@subtrees/a"
+      },
+      "snapshot_sha256": "52db4388e89ce062072a74f45fa85c521abb57738cdbae7df0f4a276b1c07268",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 136,
+        "bytes": 172077,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 136,
+        "files": 136,
+        "formal_source_files": 136,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-bd4515b10f1f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-b2eb51af8322.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 33,
+        "value": "generated/@subtrees/b"
+      },
+      "snapshot_sha256": "273b5a2fd05451dfac027b364381f665fc10a40eded4a7eff7e2e3a9b1d09b24",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 188,
+        "bytes": 266518,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 188,
+        "files": 188,
+        "formal_source_files": 188,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-b2eb51af8322"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-d0e1392361c8.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 18,
+        "value": "generated/@subtrees/c"
+      },
+      "snapshot_sha256": "f15a5b73132d9bf1d7266c8f9e0e49aca57f6f1255b5363cadadd971179454dd",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 102,
+        "bytes": 123667,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 102,
+        "files": 102,
+        "formal_source_files": 102,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-d0e1392361c8"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-4cdcd406bf46.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 22,
+        "value": "generated/@subtrees/d"
+      },
+      "snapshot_sha256": "a7de6e6aad5abe917a72cd7e10a4726af99c7ec57fb021389dc43cd59a1a5ed1",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 124,
+        "bytes": 148421,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 124,
+        "files": 124,
+        "formal_source_files": 124,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-4cdcd406bf46"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-d876104abb5e.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 25,
+        "value": "generated/@subtrees/e"
+      },
+      "snapshot_sha256": "4d0c186cdcc4ee0233501c7d648d330a2bd732694a1fb47681f9de35f3139b7c",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 137,
+        "bytes": 146322,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 137,
+        "files": 137,
+        "formal_source_files": 137,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-d876104abb5e"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover__lean-eval/RRU-0c289bc6f434.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 17,
+        "value": "generated/@subtrees/f"
+      },
+      "snapshot_sha256": "1f50f5bfb132bb4c8686f6fcc8c9cc776494166ee502b0d3c1c734f2ae24e349",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 98,
+        "bytes": 105522,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 98,
+        "files": 98,
+        "formal_source_files": 98,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-0c289bc6f434"
     }
   ]
 }
