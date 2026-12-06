@@ -4,41 +4,101 @@
   "proof_assistant": "lean",
   "repository": "spitters__CatCrypt-core",
   "schema_version": 1,
-  "source_revision": "841d82dcccd1c7e59983d1404f5fe6eb4104b766",
-  "source_snapshot_sha256": "2a060dd4af9a30a89859ed4dc433c1fb03a51bacd5e2906a99ec737f40f53206",
+  "source_revision": "b6aac094e5008c0fd8a3598b20f16e7a50a91862",
+  "source_snapshot_sha256": "c0120c2c8f0878f95089a657e9450f8e2b2f9278c9492e74c605d5043c8cb801",
   "sync_group": "bulk",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 1608,
-    "bytes": 28424460,
+    "baseline_primary_retained": 2044,
+    "bytes": 40374947,
     "current_primary_excluded": 2,
-    "current_primary_retained": 1608,
-    "files": 1621,
-    "formal_source_files": 1608,
+    "current_primary_retained": 2044,
+    "files": 2057,
+    "formal_source_files": 2044,
     "unindexed_nonformal": 10
   },
   "transport": "git",
   "url": "https://github.com/spitters/CatCrypt-core",
   "work_units": [
     {
-      "files_manifest": "filtering/repository-review/files/spitters__CatCrypt-core/RRU-d96cb1fcfa8a.jsonl",
+      "files_manifest": "filtering/repository-review/files/spitters__CatCrypt-core/RRU-21fca9ef78d6.jsonl",
       "scope": {
-        "kind": "repository",
-        "root_count": 0,
-        "value": "."
+        "kind": "file-bucket",
+        "root_count": 15,
+        "value": "./@files/all"
       },
-      "snapshot_sha256": "2a060dd4af9a30a89859ed4dc433c1fb03a51bacd5e2906a99ec737f40f53206",
+      "snapshot_sha256": "f7e7438165d9c641e46466f84b020c7c99cf029f577310b3bb5a27d5be2092eb",
       "stats": {
         "auxiliary_only": 1,
-        "baseline_primary_retained": 1608,
-        "bytes": 28424460,
+        "baseline_primary_retained": 2,
+        "bytes": 181883,
         "current_primary_excluded": 2,
-        "current_primary_retained": 1608,
-        "files": 1621,
-        "formal_source_files": 1608,
+        "current_primary_retained": 2,
+        "files": 15,
+        "formal_source_files": 2,
         "unindexed_nonformal": 10
       },
-      "unit_id": "RRU-d96cb1fcfa8a"
+      "unit_id": "RRU-21fca9ef78d6"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/spitters__CatCrypt-core/RRU-652dd535853e.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/4"
+      },
+      "snapshot_sha256": "7082225068e684020669ea28bf8e75de48ad8223f3b769878304db20806df277",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 3,
+        "bytes": 28736,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 3,
+        "files": 3,
+        "formal_source_files": 3,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-652dd535853e"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/spitters__CatCrypt-core/RRU-87445fb51bd4.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/e"
+      },
+      "snapshot_sha256": "975fb9ee0cac322ac846cbf567d1e6494011b25f05d98f978e1b12e040d2360d",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 149,
+        "bytes": 963795,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 149,
+        "files": 149,
+        "formal_source_files": 149,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-87445fb51bd4"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/spitters__CatCrypt-core/RRU-c6a1345ac890.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/f"
+      },
+      "snapshot_sha256": "7c706454cf448a3b15940381a0ac5ae15f9f64736680c915423de9e41ff270b9",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1890,
+        "bytes": 39200533,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1890,
+        "files": 1890,
+        "formal_source_files": 1890,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-c6a1345ac890"
     }
   ]
 }
