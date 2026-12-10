@@ -4,17 +4,17 @@
   "proof_assistant": "lean",
   "repository": "google-deepmind__formal-conjectures",
   "schema_version": 1,
-  "source_revision": "b9c9557d03957709c437771c2605a23e8d6198f1",
-  "source_snapshot_sha256": "d890747d9a6d1a8763d4a02669d519268135d0b0a35b3e8cb570317eb7e6e7ad",
+  "source_revision": "e45e0484418a66ec3bf9a9abcf36a5aa40fd7268",
+  "source_snapshot_sha256": "d1537a401c75b2663ae0093c8d9b9fd4829f29198bc63832524dd6b6cbad286d",
   "sync_group": "routine",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 2230,
-    "bytes": 9021036,
+    "baseline_primary_retained": 2318,
+    "bytes": 9582925,
     "current_primary_excluded": 5,
-    "current_primary_retained": 2228,
-    "files": 2244,
-    "formal_source_files": 2230,
+    "current_primary_retained": 2316,
+    "files": 2332,
+    "formal_source_files": 2318,
     "unindexed_nonformal": 10
   },
   "transport": "git",
@@ -27,11 +27,11 @@
         "root_count": 16,
         "value": "./@files/all"
       },
-      "snapshot_sha256": "40f9d74585887020b0df5a6f538282cf90339ed75e97ea3f6b1e004b5e0febfd",
+      "snapshot_sha256": "2ece1ce2c5fa0f37463eea5b6195290b876050fccd1ffb40851842b3189844bd",
       "stats": {
         "auxiliary_only": 1,
         "baseline_primary_retained": 2,
-        "bytes": 77869,
+        "bytes": 78954,
         "current_primary_excluded": 3,
         "current_primary_retained": 2,
         "files": 16,
@@ -41,104 +41,244 @@
       "unit_id": "RRU-3c6049241443"
     },
     {
-      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-1685e66a9878.jsonl",
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-a53098ad8c3d.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/0"
+        "root_count": 4,
+        "value": "./@subtrees/all"
       },
-      "snapshot_sha256": "84fe7f868aa9978527fc2a25dcd90899c63b0084f5488d95ac76bdbd4a1952f7",
+      "snapshot_sha256": "b3bfac508930048d5c435d6d67cbfec403148faac64a9bed15cfbcc5c43703de",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 266,
-        "bytes": 1008467,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 266,
-        "files": 266,
-        "formal_source_files": 266,
+        "baseline_primary_retained": 299,
+        "bytes": 1196643,
+        "current_primary_excluded": 2,
+        "current_primary_retained": 297,
+        "files": 299,
+        "formal_source_files": 299,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-1685e66a9878"
+      "unit_id": "RRU-a53098ad8c3d"
     },
     {
-      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-03b4d4021a69.jsonl",
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-9945bb6b502f.jsonl",
       "scope": {
         "kind": "subtree-bucket",
         "root_count": 1,
-        "value": "./@subtrees/4"
+        "value": "FormalConjectures/@subtrees/0"
       },
-      "snapshot_sha256": "77084d65c58914cf93ab741ad8542139d3889341a2791383d5ba51aef91e4cb5",
+      "snapshot_sha256": "da6a268a1957a047ea8c00c07fd1c5380a39b722dff37696569258e7fdbb91fb",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1932,
-        "bytes": 7766239,
+        "baseline_primary_retained": 13,
+        "bytes": 69843,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1932,
-        "files": 1932,
-        "formal_source_files": 1932,
+        "current_primary_retained": 13,
+        "files": 13,
+        "formal_source_files": 13,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-03b4d4021a69"
+      "unit_id": "RRU-9945bb6b502f"
     },
     {
-      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-7e79daf84884.jsonl",
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-c8840a282d34.jsonl",
       "scope": {
         "kind": "subtree-bucket",
         "root_count": 1,
-        "value": "./@subtrees/8"
+        "value": "FormalConjectures/@subtrees/1"
       },
-      "snapshot_sha256": "3513e423eba0e3bbeb21fcce5c5153f2752a07b6f08e2fe06c87cc25ad9efed5",
+      "snapshot_sha256": "745d94118acfbe21fceef508dbeb4809f7a7e555ca456f01d2cb7a9357727bd8",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 369,
+        "bytes": 1216484,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 369,
+        "files": 369,
+        "formal_source_files": 369,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-c8840a282d34"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-be56df56d701.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "FormalConjectures/@subtrees/3"
+      },
+      "snapshot_sha256": "de82210eb9a96193d3bdf93165517e38d837b59eebe22611f7668cd65d311680",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 15,
+        "bytes": 88698,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 15,
+        "files": 15,
+        "formal_source_files": 15,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-be56df56d701"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-53a07f86fc32.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "FormalConjectures/@subtrees/4"
+      },
+      "snapshot_sha256": "dccdfebd81ffba6d056e7328eb150a82d4b791ceb8909c57a425642058aedca4",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 234,
+        "bytes": 1165987,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 234,
+        "files": 234,
+        "formal_source_files": 234,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-53a07f86fc32"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-b0601ce6ec52.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "FormalConjectures/@subtrees/5"
+      },
+      "snapshot_sha256": "8c9ed53d9f830da6eca5408f4495c3cdff11244d0ff28a3c32b8a1256f1dc769",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 5,
+        "bytes": 54784,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 5,
+        "files": 5,
+        "formal_source_files": 5,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-b0601ce6ec52"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-563eb273f3dd.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "FormalConjectures/@subtrees/7"
+      },
+      "snapshot_sha256": "15ae0b85e699a235bf37131cf01028e7ba8b12f4d5f906057a925be7710e60cd",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 1,
-        "bytes": 15019,
+        "bytes": 6398,
         "current_primary_excluded": 0,
         "current_primary_retained": 1,
         "files": 1,
         "formal_source_files": 1,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-7e79daf84884"
+      "unit_id": "RRU-563eb273f3dd"
     },
     {
-      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-1b1c3d8a5a4b.jsonl",
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-d21cc307db30.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "FormalConjectures/@subtrees/a"
+      },
+      "snapshot_sha256": "c8c2913b4a72934aa25d4dc3fde9e32df674d5f3430840eab9be816b768c42dc",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1174,
+        "bytes": 4691216,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1174,
+        "files": 1174,
+        "formal_source_files": 1174,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-d21cc307db30"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-8e85a4ca29b0.jsonl",
       "scope": {
         "kind": "subtree-bucket",
         "root_count": 1,
-        "value": "./@subtrees/9"
+        "value": "FormalConjectures/@subtrees/b"
       },
-      "snapshot_sha256": "31551bb8e03c7dc3523f1201c3b9d1180dabf63cfb595a7c7730b70fe1661203",
+      "snapshot_sha256": "9fa60db312a86ffebc80ce18f881c25364fa7326c864562bc89852c60e478088",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 18,
-        "bytes": 102779,
-        "current_primary_excluded": 1,
-        "current_primary_retained": 17,
-        "files": 18,
-        "formal_source_files": 18,
+        "baseline_primary_retained": 16,
+        "bytes": 73150,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 16,
+        "files": 16,
+        "formal_source_files": 16,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-1b1c3d8a5a4b"
+      "unit_id": "RRU-8e85a4ca29b0"
     },
     {
-      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-245a9bf87d90.jsonl",
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-99f7a65a9210.jsonl",
       "scope": {
         "kind": "subtree-bucket",
         "root_count": 1,
-        "value": "./@subtrees/d"
+        "value": "FormalConjectures/@subtrees/c"
       },
-      "snapshot_sha256": "ef53488630c46cd3cd8fbf71d9466007e0a7ababe1e76b7e4ae179df1497e19d",
+      "snapshot_sha256": "f50c2ce7e448bc15c22778a06487eb61eb6d271f813828d0ce0e0d4effb49f10",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 11,
-        "bytes": 50663,
-        "current_primary_excluded": 1,
-        "current_primary_retained": 10,
-        "files": 11,
-        "formal_source_files": 11,
+        "baseline_primary_retained": 2,
+        "bytes": 11984,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 2,
+        "files": 2,
+        "formal_source_files": 2,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-245a9bf87d90"
+      "unit_id": "RRU-99f7a65a9210"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-d2dd3ee7b3c9.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "FormalConjectures/@subtrees/d"
+      },
+      "snapshot_sha256": "4e7b3ce7627d9097078ca7e732d539cbc00247c03f34257d958a33c0f6298b30",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 12,
+        "bytes": 212285,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 12,
+        "files": 12,
+        "formal_source_files": 12,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-d2dd3ee7b3c9"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/google-deepmind__formal-conjectures/RRU-34846213a791.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "FormalConjectures/@subtrees/e"
+      },
+      "snapshot_sha256": "4898338da7821a5d4e47736d2568cd21b03372ee97989f69bfca3f9aeec05f6a",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 176,
+        "bytes": 716499,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 176,
+        "files": 176,
+        "formal_source_files": 176,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-34846213a791"
     }
   ]
 }
