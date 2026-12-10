@@ -61,10 +61,23 @@ def terms(end, provider, revision):
     ):
         for identity in values(value):
             yield "work", identity
+    for author in citation.get("author", []):
+        if isinstance(author, dict) and author.get("family"):
+            yield "work", author["family"]
+    arxiv = re.fullmatch(
+        r"https?://arxiv\.org/(?:abs|pdf)/([^?#]+?)(v[1-9][0-9]*)(?:\.pdf)?", uri
+    )
+    if arxiv:
+        yield "work", arxiv[1]
+        yield "version", arxiv[2]
     for value in (end.get("title"), loc):
         for label in values(value):
             yield "locator", label
-    for version in (end.get("version"), citation.get("edition")):
+    for version in (
+        end.get("version"),
+        citation.get("edition"),
+        citation.get("version"),
+    ):
         if version:
             yield "version", version
     for field in ("declaration", "qualifiedName", "qualified_name", "symbol", "module"):
@@ -177,7 +190,9 @@ def main():
             ):
                 raise ValueError(f"Invalid provider coordinates: {repo}@{rev}")
             fingerprint = hashlib.sha256(
-                json.dumps(spec, sort_keys=True).encode()
+                json.dumps(
+                    {"index_format": 2, "provider": spec}, sort_keys=True
+                ).encode()
             ).hexdigest()
             if db.execute(
                 "SELECT 1 FROM snapshot WHERE provider=? AND fingerprint=?",
