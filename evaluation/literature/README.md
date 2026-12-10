@@ -1,0 +1,5 @@
+# Source-result retrieval
+
+Run `python evaluation/literature/evaluate.py` against the published API. The ten frozen questions identify four Stacks tags, two DOI-and-lemma pairs from PaperLib and four numbered passages in different versions of arXiv papers. Each judgment gives a pinned provider record, the cited declaration, its source file and target revision. The judgments measure recovery of the provider's attribution. Mathematical equivalence and proof checking require separate evidence.
+
+Each code query uses the source identifier and locator, or the tag by itself when the tag identifies the result. The first ten code files are scored against the cited owner files. The first ten annotation records are scored against the cited qualified declarations and repositories. A record can lead to several declarations. The code baseline gets credit for the entire owner file. The comparison measures end-to-end coverage as well as retrieval: the corpus currently lists Mathlib as a formal-code source, whereas the PaperLib and GDM period repositories occur in the annotation providers. Report the Mathlib subset separately when comparing retrieval over common material.
