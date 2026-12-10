@@ -32,6 +32,7 @@ def normalize(value):
         "",
         text,
     )
+    text = text.removeprefix("urn:isbn:")
     if re.fullmatch(r"(?:isbn(?:-1[03])?[: ]*)?[\dXx\s-]{10,20}", text):
         return re.sub(r"[\s-]", "", re.sub(r"^isbn(?:-1[03])?[: ]*", "", text))
     return text.removesuffix(".git").rstrip("/")
@@ -94,6 +95,13 @@ def resolve_endpoints(ends, provider, revision, path):
                 source_url = f"https://github.com/{repo[1]}/blob/{version}/{file}"
                 if isinstance(location.get("lines"), list) and location["lines"]:
                     source_url += "#L" + str(location["lines"][0])
+            recorded_source = end.get("extensions", {}).get(
+                "org.dzackgarza.research.source"
+            )
+            if isinstance(recorded_source, str) and recorded_source.startswith(
+                f"https://github.com/{repo[1]}/blob/{version}/"
+            ):
+                source_url = recorded_source
             overlay = end.get("extensions", {}).get(
                 "org.mathlib-initiative.formal-companion.overlay", {}
             )
