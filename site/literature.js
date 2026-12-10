@@ -27,9 +27,28 @@
         item.append(element('h3', annotation.id || annotation.kind || 'Correspondence'));
         for (const side of ['subject', 'object']) {
           const list = element('ul', '');
-          for (const end of annotation[side] || []) {
+          for (const [index, end] of (annotation[side] || []).entries()) {
             const row = element('li', [end.title || end.citation?.title, end.location?.declaration,
               end.uri, end.version, end.role].filter(Boolean).join(' · '));
+            const target = hit.endpoints?.[side]?.[index];
+            if (target?.source_url?.startsWith('https://')) {
+              const link = element('a', 'Open pinned source');
+              link.href = target.source_url;
+              row.append(' ', link);
+            }
+            const declaration = end.location?.declaration;
+            if (declaration) {
+              const reverse = element('button', 'Find passages for this declaration');
+              reverse.type = 'button';
+              reverse.onclick = () => {
+                form.reset();
+                form.elements.declaration.value = declaration;
+                form.elements.repository.value = end.uri || '';
+                form.elements.revision.value = end.version || '';
+                form.requestSubmit();
+              };
+              row.append(' ', reverse);
+            }
             list.append(row);
           }
           if (list.children.length) item.append(element('strong', side), list);

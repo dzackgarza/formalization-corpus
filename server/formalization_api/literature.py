@@ -1,12 +1,15 @@
 """Indexed lookup of complete Literature Links assertions."""
+
 import json
 import os
 import re
 import sqlite3
+import zlib
 import unicodedata
 from contextlib import closing
 from pathlib import Path
 from typing import Any
+from urllib.parse import urljoin
 
 from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel
@@ -15,15 +18,66 @@ router = APIRouter(tags=["Literature"])
 
 
 def database():
-    return Path(os.environ.get("LITERATURE_DB", Path.home() / "lean-corpus/literature.sqlite"))
+    return Path(
+        os.environ.get("LITERATURE_DB", Path.home() / "lean-corpus/literature.sqlite")
+    )
 
 
 def normalize(value):
-    text = " ".join(unicodedata.normalize("NFKC", str(value)).casefold().split()).strip()
-    text = re.sub(r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*|https?://arxiv\.org/(?:abs|pdf)/|arxiv:\s*)", "", text)
+    text = " ".join(
+        unicodedata.normalize("NFKC", str(value)).casefold().split()
+    ).strip()
+    text = re.sub(
+        r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*|https?://arxiv\.org/(?:abs|pdf)/|arxiv:\s*)",
+        "",
+        text,
+    )
     if re.fullmatch(r"(?:isbn(?:-1[03])?[: ]*)?[\dXx\s-]{10,20}", text):
         return re.sub(r"[\s-]", "", re.sub(r"^isbn(?:-1[03])?[: ]*", "", text))
     return text.removesuffix(".git").rstrip("/")
+
+
+class ResolvedEndpoint(BaseModel):
+    uri: str
+    version: str | None
+    source_url: str | None
+
+
+def resolve_endpoints(ends, provider, revision, path):
+    resolved = []
+    for end in ends:
+        uri = end["uri"]
+        relative = not re.match(r"^(?:[A-Za-z][A-Za-z0-9+.\-]*:|//)", uri)
+        version = end.get("version")
+        if relative:
+            uri = urljoin(
+                f"https://raw.githubusercontent.com/{provider}/{revision}/{path}", uri
+            )
+            version = version or revision
+        elif normalize(uri) == normalize(f"https://github.com/{provider}"):
+            version = version or revision
+        source_url = None
+        location = end.get("location", {})
+        repo = re.fullmatch(r"https://github.com/([\w.-]+/[\w.-]+?)(?:\.git)?/?", uri)
+        if version and repo and re.fullmatch(r"[A-Za-z0-9_.-]+", version):
+            module = location.get("module", "")
+            file = location.get("path")
+            if end["type"] == "lean" and isinstance(module, str) and module:
+                file = module.replace(".", "/") + ".lean"
+            if (
+                isinstance(file, str)
+                and file
+                and not any(part in ("..", "") for part in file.split("/"))
+            ):
+                source_url = f"https://github.com/{repo[1]}/blob/{version}/{file}"
+                if isinstance(location.get("lines"), list) and location["lines"]:
+                    source_url += "#L" + str(location["lines"][0])
+        elif relative:
+            source_url = uri
+        resolved.append(
+            ResolvedEndpoint(uri=uri, version=version, source_url=source_url)
+        )
+    return resolved
 
 
 class Assertion(BaseModel):
@@ -33,6 +87,7 @@ class Assertion(BaseModel):
     line: int | None
     verification: str = "not_independently_verified"
     origin: str
+    endpoints: dict[str, list[ResolvedEndpoint]]
     defaults: list[str]
     annotation: dict[str, Any]
 
@@ -43,13 +98,25 @@ class Matches(BaseModel):
 
 
 @router.get("/api/literature", response_model=Matches, operation_id="lookupLiterature")
-def lookup(work: str = "", locator: str = "", version: str = "", repository: str = "",
-           revision: str = "", declaration: str = "", relation: str = "", provider: str = "",
-           limit: int = Query(50, ge=1, le=200), offset: int = Query(0, ge=0)):
+def lookup(
+    work: str = "",
+    locator: str = "",
+    version: str = "",
+    repository: str = "",
+    revision: str = "",
+    declaration: str = "",
+    relation: str = "",
+    provider: str = "",
+    limit: int = Query(50, ge=1, le=200),
+    offset: int = Query(0, ge=0),
+):
     """Find a passage or declaration. Each result preserves the entire provider assertion."""
     fields = locals().copy()
     conditions, params = [], []
-    for group in (("work", "locator", "version"), ("repository", "revision", "declaration")):
+    for group in (
+        ("work", "locator", "version"),
+        ("repository", "revision", "declaration"),
+    ):
         filters = [(key, normalize(fields[key])) for key in group if fields[key]]
         if not filters:
             continue
@@ -57,24 +124,55 @@ def lookup(work: str = "", locator: str = "", version: str = "", repository: str
         predicates = ["seed.field=? AND seed.value=?"]
         params.extend(seed)
         for field, value in remaining:
-            predicates.append("EXISTS (SELECT 1 FROM term t WHERE t.endpoint=e.id AND t.field=? AND t.value=?)")
+            predicates.append(
+                "EXISTS (SELECT 1 FROM term t WHERE t.endpoint=e.id AND t.field=? AND t.value=?)"
+            )
             params.extend((field, value))
-        conditions.append("r.id IN (SELECT e.record FROM term seed JOIN endpoint e ON e.id=seed.endpoint WHERE "
-                          + " AND ".join(predicates) + ")")
+        conditions.append(
+            "r.id IN (SELECT e.record FROM term seed JOIN endpoint e ON e.id=seed.endpoint WHERE "
+            + " AND ".join(predicates)
+            + ")"
+        )
     if not conditions:
-        raise HTTPException(422, "Supply a work, locator, version, repository, revision or declaration.")
+        raise HTTPException(
+            422, "Supply a work, locator, version, repository, revision or declaration."
+        )
     for field in ("provider", "relation"):
         if fields[field]:
             conditions.append(f"r.{field}=?")
             params.append(fields[field])
     if not database().is_file():
         raise HTTPException(503, "Literature index has not been published.")
-    with closing(sqlite3.connect(database().resolve().as_uri() + "?mode=ro", uri=True)) as db:
+    with closing(
+        sqlite3.connect(database().resolve().as_uri() + "?mode=ro", uri=True)
+    ) as db:
         records = db.execute(
             "SELECT provider,revision,path,line,defaults,annotation,origin FROM record r WHERE "
-            + " AND ".join(conditions) + " ORDER BY provider,path,line LIMIT ? OFFSET ?",
-            [*params, limit + 1, offset]).fetchall()
-    return Matches(results=[Assertion(provider=p, revision=v, path=f, line=n,
-                                      origin=origin, defaults=json.loads(d), annotation=json.loads(a))
-                            for p,v,f,n,d,a,origin in records[:limit]],
-                   next_offset=offset + limit if len(records) > limit else None)
+            + " AND ".join(conditions)
+            + " ORDER BY provider,path,line LIMIT ? OFFSET ?",
+            [*params, limit + 1, offset],
+        ).fetchall()
+    results = []
+    for provider_id, pin, path, line, defaults, payload, origin in records[:limit]:
+        annotation = json.loads(
+            zlib.decompress(payload) if isinstance(payload, bytes) else payload
+        )
+        endpoints = {
+            side: resolve_endpoints(annotation.get(side, []), provider_id, pin, path)
+            for side in ("subject", "object")
+        }
+        results.append(
+            Assertion(
+                provider=provider_id,
+                revision=pin,
+                path=path,
+                line=line,
+                origin=origin,
+                defaults=json.loads(defaults),
+                endpoints=endpoints,
+                annotation=annotation,
+            )
+        )
+    return Matches(
+        results=results, next_offset=offset + limit if len(records) > limit else None
+    )
