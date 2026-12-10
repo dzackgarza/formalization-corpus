@@ -65,7 +65,14 @@ def resolve_endpoints(ends, provider, revision, path):
         if arxiv:
             version = version or arxiv[2]
             source_url = uri
-        if version and repo and re.fullmatch(r"[A-Za-z0-9_.-]+", version):
+        if (
+            version
+            and repo
+            and re.fullmatch(
+                r"(?:[0-9a-fA-F]{40}|v?[0-9]+(?:[.][0-9]+)+(?:[-+][A-Za-z0-9.-]+)?)",
+                version,
+            )
+        ):
             module = location.get("module", "")
             file = location.get("path")
             root_modules = {
