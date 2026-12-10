@@ -14,7 +14,7 @@ HOST = "https://formalization-corpus.dzackgarza.com"
 
 def fetch(url, body=None):
     data = None if body is None else json.dumps(body).encode()
-    request = Request(url, data=data, headers={"Content-Type": "application/json"})
+    request = Request(url, data=data, headers={"Content-Type": "application/json", "User-Agent": "formalization-corpus-evaluation/1.0"})
     with urlopen(request, timeout=90) as response:
         return json.load(response)
 
