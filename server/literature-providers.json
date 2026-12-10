@@ -1,0 +1,33 @@
+[
+  {
+    "repository": "mathlib-initiative/literature-links",
+    "revision": "330833d6e53fcc9a67e69549fce9b9db908deaf6",
+    "artifact": "provider-artifacts/mathlib-citations.zip",
+    "origin": "https://github.com/mathlib-initiative/literature-links/actions/runs/48368117181",
+    "sha256": "39f64028cd7167ad9d57a35eb2f2d4f12f24511a575c1500a7ce5c9c82ffc6a4",
+    "include": [
+      "citations.jsonl"
+    ]
+  },
+  {
+    "repository": "Deicyde/gdm-formal-papers-companion",
+    "revision": "a0832b476de2dd00439840d8b1a31ceaa88d75c3",
+    "include": [
+      "*/annotations/*.json"
+    ],
+    "sparse": [
+      "**/annotations/**/*.json",
+      "**/_defaults.json"
+    ]
+  },
+  {
+    "repository": "google-deepmind/formal-papers",
+    "revision": "7308d778fb017668cbed66cd6ebb2cd693f6d181",
+    "include": [
+      "annotations/*.jsonl"
+    ],
+    "sparse": [
+      "/annotations/"
+    ]
+  }
+]

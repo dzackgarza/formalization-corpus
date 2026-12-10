@@ -35,6 +35,7 @@ rsync -a "$root/deploy/"*.service "$host:$remote_root/systemd/"
 ssh "$host" "systemctl --user disable --now zoekt-metadata-webserver.service >/dev/null 2>&1 || true; rm -f ~/.config/systemd/user/zoekt-metadata-webserver.service; rm -rf '$remote_root/metadata-index'; rm -f '$remote_root/systemd/zoekt-metadata-webserver.service'"
 
 ssh "$host" "cd '$remote_root/api' && ~/.local/bin/uv sync --frozen --no-dev"
+ssh "$host" "cd '$remote_root/api' && .venv/bin/python -m formalization_api.literature_refresh literature-providers.json"
 
 if ssh "$host" 'systemctl is-active --quiet formalization-corpus-api.service'; then
   ssh "$host" "pkill -TERM -u zack -f '$remote_root/api/.venv/bin/uvicorn formalization_api.app:app' || true"

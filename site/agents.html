@@ -45,6 +45,8 @@ Resources:
 
 The API is public, read-only, and requires no authentication. Inspect the OpenAPI document when you need exact request or response fields rather than loading all documentation into context.
 
+For a source statement, use GET /api/literature with work and locator. For a declaration, use repository, revision and declaration. Supply provider or relation to narrow the evidence. Follow next_offset for pagination. Inspect both complete endpoint bundles, origin revision, line, defaults and evidence before using a match. An empty result means the index returned no annotation. A provider assertion of checked absence carries its own scope and version.
+
 Minimal search:
 curl -s https://formalization-corpus.dzackgarza.com/api/search \
   -H 'Content-Type: application/json' \
