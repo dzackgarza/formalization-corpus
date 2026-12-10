@@ -4,18 +4,18 @@
   "proof_assistant": "lean",
   "repository": "facebookresearch__atlas-lean",
   "schema_version": 1,
-  "source_revision": "93a63289d84ab09def676712a05959ee40aec4a1",
-  "source_snapshot_sha256": "f72d3cee8b50aca9c3a2a1d6efdfa34c6a8af869d719bddde62b418a7edec307",
+  "source_revision": "73d76fdde48557b24726706096efd94486c63e90",
+  "source_snapshot_sha256": "402ee10530088c6a7859e2bf2b039ea251fb821c595eccb497c0eafdf94b908a",
   "sync_group": "routine",
   "totals": {
-    "auxiliary_only": 2,
-    "baseline_primary_retained": 54607,
-    "bytes": 533529236,
+    "auxiliary_only": 1,
+    "baseline_primary_retained": 53032,
+    "bytes": 519015036,
     "current_primary_excluded": 3,
-    "current_primary_retained": 54606,
-    "files": 54620,
-    "formal_source_files": 54607,
-    "unindexed_nonformal": 9
+    "current_primary_retained": 53032,
+    "files": 53044,
+    "formal_source_files": 53032,
+    "unindexed_nonformal": 8
   },
   "transport": "git",
   "url": "https://github.com/facebookresearch/atlas-lean",
@@ -24,61 +24,21 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-3c1f4e59fb79.jsonl",
       "scope": {
         "kind": "file-bucket",
-        "root_count": 13,
+        "root_count": 12,
         "value": "./@files/all"
       },
-      "snapshot_sha256": "7ee0c6c3ef0bf68370819bd8a67d3e3f3a0a36468f1cfb7e9afb9ca59ce23dd1",
+      "snapshot_sha256": "3dd3c425bdeb5b694a6d63ef7bab5214ef71a8ecdb69ad19a5348c2460d89947",
       "stats": {
         "auxiliary_only": 1,
         "baseline_primary_retained": 0,
-        "bytes": 81808,
+        "bytes": 84929,
         "current_primary_excluded": 3,
         "current_primary_retained": 0,
-        "files": 13,
+        "files": 12,
         "formal_source_files": 0,
-        "unindexed_nonformal": 9
+        "unindexed_nonformal": 8
       },
       "unit_id": "RRU-3c1f4e59fb79"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-953cbfa6828b.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/2"
-      },
-      "snapshot_sha256": "9c9b0436f7170572605dc8672879314990284ddaa7b0d98df348b1eee8e5cfdd",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 1672,
-        "bytes": 12824107,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 1672,
-        "files": 1672,
-        "formal_source_files": 1672,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-953cbfa6828b"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-3e9132333260.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/4"
-      },
-      "snapshot_sha256": "22e0b4775dc8cceb6bf935535c47b8850245d2603a2dba4ba7e0f2d6f9adec37",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 45,
-        "bytes": 467793,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 45,
-        "files": 45,
-        "formal_source_files": 45,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-3e9132333260"
     },
     {
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-df89bcd18752.jsonl",
@@ -87,15 +47,15 @@
         "root_count": 2,
         "value": "./@subtrees/8"
       },
-      "snapshot_sha256": "eaba466812484d7a3cdf3f80bde00852a44026501516a23219f077c30064125f",
+      "snapshot_sha256": "ed6805fac38522f7cb2f7564e6d35fc9edce0ab920bb2a3f051ab5328f7fbb13",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1172,
-        "bytes": 5234872,
+        "baseline_primary_retained": 1197,
+        "bytes": 5403822,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1172,
-        "files": 1172,
-        "formal_source_files": 1172,
+        "current_primary_retained": 1197,
+        "files": 1197,
+        "formal_source_files": 1197,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-df89bcd18752"
@@ -104,58 +64,38 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-d8ed71d5980e.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 2,
+        "root_count": 1,
         "value": "./@subtrees/9"
       },
-      "snapshot_sha256": "56a63333718e69016146501bc9b31fd99133c95a712dfa64b207e6c6fe7a59b9",
+      "snapshot_sha256": "e24489988e3c994047d07b7ee35ecf30e504096c9f06048313102ef78feb798e",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1639,
-        "bytes": 29072733,
+        "baseline_primary_retained": 1532,
+        "bytes": 25434745,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1639,
-        "files": 1639,
-        "formal_source_files": 1639,
+        "current_primary_retained": 1532,
+        "files": 1532,
+        "formal_source_files": 1532,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-d8ed71d5980e"
     },
     {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-0db6acdcdc43.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "./@subtrees/c"
-      },
-      "snapshot_sha256": "3be9cdad8a8c676d9847ef54b518368e41e1b2822dbfe870413d92c4e622527a",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 1704,
-        "bytes": 41257041,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 1704,
-        "files": 1704,
-        "formal_source_files": 1704,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-0db6acdcdc43"
-    },
-    {
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-edef4419b479.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
+        "root_count": 2,
         "value": "CSLibExt/@subtrees/0"
       },
-      "snapshot_sha256": "37ec836bd500e2e2f73fdc5f53b7159102676131ce44d8d9fa6bf1a87ea3cac1",
+      "snapshot_sha256": "ec0488fdf95239347380c26b8142350006822a704794357403af939b90305398",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 167,
-        "bytes": 5277354,
+        "baseline_primary_retained": 179,
+        "bytes": 5541997,
         "current_primary_excluded": 0,
-        "current_primary_retained": 167,
-        "files": 167,
-        "formal_source_files": 167,
+        "current_primary_retained": 179,
+        "files": 179,
+        "formal_source_files": 179,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-edef4419b479"
@@ -164,18 +104,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-b5c3857c9ce0.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 7,
+        "root_count": 8,
         "value": "CSLibExt/@subtrees/1"
       },
-      "snapshot_sha256": "80eb6ce0d5e800527b85cea8f08bc40c9f5130482ca169e2a3da7237f7fe9e20",
+      "snapshot_sha256": "f4daab5858451e721aba7acd8922f27025f3e9e21861becb476f460158ec11b5",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1326,
-        "bytes": 25023945,
+        "baseline_primary_retained": 1549,
+        "bytes": 31097837,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1326,
-        "files": 1326,
-        "formal_source_files": 1326,
+        "current_primary_retained": 1549,
+        "files": 1549,
+        "formal_source_files": 1549,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-b5c3857c9ce0"
@@ -187,15 +127,15 @@
         "root_count": 2,
         "value": "CSLibExt/@subtrees/2"
       },
-      "snapshot_sha256": "ad5412d8f88bd054d7cfe9ed1cb8501df6aff6622f6aaa7d96967139e9560f29",
+      "snapshot_sha256": "53bcc85976bb46604799f27a2f452aa69f28d446521919e963ed75bdb00977cf",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 231,
-        "bytes": 3396811,
+        "baseline_primary_retained": 281,
+        "bytes": 4027118,
         "current_primary_excluded": 0,
-        "current_primary_retained": 231,
-        "files": 231,
-        "formal_source_files": 231,
+        "current_primary_retained": 281,
+        "files": 281,
+        "formal_source_files": 281,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-84029544be2e"
@@ -227,15 +167,15 @@
         "root_count": 1,
         "value": "CSLibExt/@subtrees/4"
       },
-      "snapshot_sha256": "f1fb1b7d115a11a0dd1613ea18720df85f2611db812a3537e2081a34e4a7ce81",
+      "snapshot_sha256": "cb797673a4bbbb75fb684fa3190a1667c18612ef4d0efb57ea12d8719181983a",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 15,
-        "bytes": 269054,
+        "baseline_primary_retained": 19,
+        "bytes": 334726,
         "current_primary_excluded": 0,
-        "current_primary_retained": 15,
-        "files": 15,
-        "formal_source_files": 15,
+        "current_primary_retained": 19,
+        "files": 19,
+        "formal_source_files": 19,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-69734aaed695"
@@ -247,15 +187,15 @@
         "root_count": 2,
         "value": "CSLibExt/@subtrees/5"
       },
-      "snapshot_sha256": "b58e9a369cca6b4915080f29fa630d8f31bbf632cb34e24be519e96e50a735ba",
+      "snapshot_sha256": "c6ff0c8fb7a26941393a2ce757296ca1175a0efd7199ccdd8cffb770cd8130ff",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 2,
-        "bytes": 31669,
+        "baseline_primary_retained": 7,
+        "bytes": 62269,
         "current_primary_excluded": 0,
-        "current_primary_retained": 2,
-        "files": 2,
-        "formal_source_files": 2,
+        "current_primary_retained": 7,
+        "files": 7,
+        "formal_source_files": 7,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-cf886a241380"
@@ -307,15 +247,15 @@
         "root_count": 5,
         "value": "CSLibExt/@subtrees/a"
       },
-      "snapshot_sha256": "d9f180442bd7baa5e1c0213bf0507d671665386ee32b92e133653f4d60184f9f",
+      "snapshot_sha256": "a46c083ee45d3e3d32bfe7575337e461c7c53af30a5c385967859c96f6a13985",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1570,
-        "bytes": 12471313,
+        "baseline_primary_retained": 1796,
+        "bytes": 13877530,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1570,
-        "files": 1570,
-        "formal_source_files": 1570,
+        "current_primary_retained": 1796,
+        "files": 1796,
+        "formal_source_files": 1796,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-06c86246d1e3"
@@ -327,15 +267,15 @@
         "root_count": 3,
         "value": "CSLibExt/@subtrees/b"
       },
-      "snapshot_sha256": "d4fe22434190ffe7d09dde609421f03dc54397c25d021df70af93c1ffb050795",
+      "snapshot_sha256": "e18e582e2f30b338db998fd5be96f5055e3011e92efb28de43bb467a8d8ef732",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 39,
-        "bytes": 499776,
+        "baseline_primary_retained": 43,
+        "bytes": 568225,
         "current_primary_excluded": 0,
-        "current_primary_retained": 39,
-        "files": 39,
-        "formal_source_files": 39,
+        "current_primary_retained": 43,
+        "files": 43,
+        "formal_source_files": 43,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-7a517f2d6a51"
@@ -347,15 +287,15 @@
         "root_count": 3,
         "value": "CSLibExt/@subtrees/c"
       },
-      "snapshot_sha256": "a732f11e3fd9790b3a3b5bb73150535a2e846b23f2e8c7e8a1d24963cee28e4e",
+      "snapshot_sha256": "d14ed3a3fd407002f0d324b557bf2b5a7b9564cafdf6efe377035c39d503e20f",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 65,
-        "bytes": 759027,
+        "baseline_primary_retained": 72,
+        "bytes": 952246,
         "current_primary_excluded": 0,
-        "current_primary_retained": 65,
-        "files": 65,
-        "formal_source_files": 65,
+        "current_primary_retained": 72,
+        "files": 72,
+        "formal_source_files": 72,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-39b0cea652c3"
@@ -364,18 +304,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-dfa1a34a268b.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 2,
+        "root_count": 3,
         "value": "CSLibExt/@subtrees/d"
       },
-      "snapshot_sha256": "bb65185b96e3f52554e8eeec532a6bb6878a75e66431d4654063711be1c08aff",
+      "snapshot_sha256": "d14f7059769b502c42763a987531d78b7d7f2c7d2865041f2f2de62d925c5e0a",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 605,
-        "bytes": 11579005,
+        "baseline_primary_retained": 659,
+        "bytes": 12964832,
         "current_primary_excluded": 0,
-        "current_primary_retained": 605,
-        "files": 605,
-        "formal_source_files": 605,
+        "current_primary_retained": 659,
+        "files": 659,
+        "formal_source_files": 659,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-dfa1a34a268b"
@@ -387,15 +327,15 @@
         "root_count": 2,
         "value": "CSLibExt/@subtrees/f"
       },
-      "snapshot_sha256": "da7365eb8471e8e1b9177bcba6351317b3141fc08943952a22a12ebe2f40c4a4",
+      "snapshot_sha256": "814c8600f85f24fea5cbdb2446c1ad071f3ffab18f4e6dc10432584848b40abb",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 63,
-        "bytes": 1039596,
+        "baseline_primary_retained": 68,
+        "bytes": 1085676,
         "current_primary_excluded": 0,
-        "current_primary_retained": 63,
-        "files": 63,
-        "formal_source_files": 63,
+        "current_primary_retained": 68,
+        "files": 68,
+        "formal_source_files": 68,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-d95e3c9ce064"
@@ -407,18 +347,38 @@
         "root_count": 2,
         "value": "CSLibExtTest/@subtrees/0"
       },
-      "snapshot_sha256": "dcd01d41c86ea02bedf66eb2185b8a1daac2a57bf92cc3898a1531814b73a4f5",
+      "snapshot_sha256": "c55778a020beec4ba476abbaf7bfb68512e87956fa40570477859b3221ecdd30",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 69,
-        "bytes": 471681,
+        "baseline_primary_retained": 74,
+        "bytes": 484653,
         "current_primary_excluded": 0,
-        "current_primary_retained": 69,
-        "files": 69,
-        "formal_source_files": 69,
+        "current_primary_retained": 74,
+        "files": 74,
+        "formal_source_files": 74,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-37231d47eba0"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-3ac993a0bcf3.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "CSLibExtTest/@subtrees/1"
+      },
+      "snapshot_sha256": "fbd8bc0b49dd43278e7c692545b522ccab4088cfa703988697027bf36d5448bb",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 2,
+        "bytes": 18110,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 2,
+        "files": 2,
+        "formal_source_files": 2,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-3ac993a0bcf3"
     },
     {
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-54e0c2976df2.jsonl",
@@ -427,15 +387,15 @@
         "root_count": 3,
         "value": "CSLibExtTest/@subtrees/2"
       },
-      "snapshot_sha256": "42ce8456b54c2802fe4ab3e17cdd66d0fb2007b8c4a48f0b2b83e181e3145f16",
+      "snapshot_sha256": "71b76390d65aaabd27ac82e5117ef84962d0309c602978d28784efb3849b89fd",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 466,
-        "bytes": 2201423,
+        "baseline_primary_retained": 502,
+        "bytes": 2387610,
         "current_primary_excluded": 0,
-        "current_primary_retained": 466,
-        "files": 466,
-        "formal_source_files": 466,
+        "current_primary_retained": 502,
+        "files": 502,
+        "formal_source_files": 502,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-54e0c2976df2"
@@ -447,15 +407,15 @@
         "root_count": 4,
         "value": "CSLibExtTest/@subtrees/4"
       },
-      "snapshot_sha256": "ceefbd3a07e9da0b9ea25c75fc6c7a2e0977924cb7668c53e3379b4708353006",
+      "snapshot_sha256": "7631c5be3492283fbc7ee884b7c1be78fd0e3684a8cf301e532aea829ce4c86b",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 11,
-        "bytes": 67293,
+        "baseline_primary_retained": 18,
+        "bytes": 105525,
         "current_primary_excluded": 0,
-        "current_primary_retained": 11,
-        "files": 11,
-        "formal_source_files": 11,
+        "current_primary_retained": 18,
+        "files": 18,
+        "formal_source_files": 18,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-cbb44e3c08cf"
@@ -467,15 +427,15 @@
         "root_count": 4,
         "value": "CSLibExtTest/@subtrees/5"
       },
-      "snapshot_sha256": "8e6892b16cd2561dae5f9cc2a1a138e968081b12344de3c13134bf7e22a9ac08",
+      "snapshot_sha256": "40239350e0d5e03e31580745d3196189afbf3f6fe0b46b8a0ccac16475e8d26c",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1166,
-        "bytes": 5415628,
+        "baseline_primary_retained": 1417,
+        "bytes": 6815644,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1166,
-        "files": 1166,
-        "formal_source_files": 1166,
+        "current_primary_retained": 1417,
+        "files": 1417,
+        "formal_source_files": 1417,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-0dab4b94542d"
@@ -487,15 +447,15 @@
         "root_count": 2,
         "value": "CSLibExtTest/@subtrees/7"
       },
-      "snapshot_sha256": "8d1452c3beff91ed21960a8fcdf10fbb399dfb2260c855862934bb47a76d7c4b",
+      "snapshot_sha256": "774127685076df39c1edcc3af7436afea1893ba127ca2e199734c46fe00d45f2",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 21,
-        "bytes": 174580,
+        "baseline_primary_retained": 22,
+        "bytes": 181698,
         "current_primary_excluded": 0,
-        "current_primary_retained": 21,
-        "files": 21,
-        "formal_source_files": 21,
+        "current_primary_retained": 22,
+        "files": 22,
+        "formal_source_files": 22,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-635e6dd43d80"
@@ -504,18 +464,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-f5bd03c0682f.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
+        "root_count": 2,
         "value": "CSLibExtTest/@subtrees/8"
       },
-      "snapshot_sha256": "89444c443dd92082e3bd98d43510752f57a136056e3767b6cf6f5980a694dadf",
+      "snapshot_sha256": "99e6360370163846b1485e4647f267b9257ee60c40ed864817f08241151ae9a6",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1,
-        "bytes": 5202,
+        "baseline_primary_retained": 3,
+        "bytes": 20440,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1,
-        "files": 1,
-        "formal_source_files": 1,
+        "current_primary_retained": 3,
+        "files": 3,
+        "formal_source_files": 3,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-f5bd03c0682f"
@@ -527,15 +487,15 @@
         "root_count": 1,
         "value": "CSLibExtTest/@subtrees/9"
       },
-      "snapshot_sha256": "02353952d37fa229292edec4083834c5c51639fb0a9bd1f7306306817d6729d3",
+      "snapshot_sha256": "cdc44d1c30918610558a4789cc17b1137d0f5f9b89c1a6f5ece5c100338175ab",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 175,
-        "bytes": 987804,
+        "baseline_primary_retained": 186,
+        "bytes": 1037292,
         "current_primary_excluded": 0,
-        "current_primary_retained": 175,
-        "files": 175,
-        "formal_source_files": 175,
+        "current_primary_retained": 186,
+        "files": 186,
+        "formal_source_files": 186,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-e583cc1eb3f5"
@@ -544,18 +504,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-b47b5e7578b3.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 1,
+        "root_count": 2,
         "value": "CSLibExtTest/@subtrees/a"
       },
-      "snapshot_sha256": "ea05eca7843189081ac0ce7a9bd452abce0fb17650e1f69f0cece589322afb25",
+      "snapshot_sha256": "24169a74d0f6f15d4d78b307d66735037ab615f8ca97ad15e0cc7ca6ab9482f1",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 20,
-        "bytes": 270636,
+        "baseline_primary_retained": 21,
+        "bytes": 274014,
         "current_primary_excluded": 0,
-        "current_primary_retained": 20,
-        "files": 20,
-        "formal_source_files": 20,
+        "current_primary_retained": 21,
+        "files": 21,
+        "formal_source_files": 21,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-b47b5e7578b3"
@@ -567,15 +527,15 @@
         "root_count": 3,
         "value": "CSLibExtTest/@subtrees/b"
       },
-      "snapshot_sha256": "ca17830bc64b45c1954749fedb1c885bb2611205db2a9278a59e3a40a49d21ee",
+      "snapshot_sha256": "88ca6efe00d3acbcc7cfcc6f771da8f4f6bc45895b279e242e2c883bd59fda14",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 278,
-        "bytes": 2435394,
+        "baseline_primary_retained": 282,
+        "bytes": 2442656,
         "current_primary_excluded": 0,
-        "current_primary_retained": 278,
-        "files": 278,
-        "formal_source_files": 278,
+        "current_primary_retained": 282,
+        "files": 282,
+        "formal_source_files": 282,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-b1fe38e98d49"
@@ -587,15 +547,15 @@
         "root_count": 4,
         "value": "CSLibExtTest/@subtrees/c"
       },
-      "snapshot_sha256": "2decf6f3bdfcaca0985fb032aa784f09c0b99a0c192808893df08bae646363ae",
+      "snapshot_sha256": "70e921626f681e17ad7086438f59e9aa3be339456bfe067d381bc4b39c27915d",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 890,
-        "bytes": 5493223,
+        "baseline_primary_retained": 953,
+        "bytes": 5878863,
         "current_primary_excluded": 0,
-        "current_primary_retained": 890,
-        "files": 890,
-        "formal_source_files": 890,
+        "current_primary_retained": 953,
+        "files": 953,
+        "formal_source_files": 953,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-76e6e849883a"
@@ -607,15 +567,15 @@
         "root_count": 4,
         "value": "CSLibExtTest/@subtrees/d"
       },
-      "snapshot_sha256": "fe4023a2bf0cdb82eb8a570b1ba797683c6e8dd25290cf89b53b347e434fe955",
+      "snapshot_sha256": "7ac6679d8789e99b2af7f17eb5074f42ef95286023b75c2a6a390dd15575acc2",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 544,
-        "bytes": 4346629,
+        "baseline_primary_retained": 586,
+        "bytes": 4622759,
         "current_primary_excluded": 0,
-        "current_primary_retained": 544,
-        "files": 544,
-        "formal_source_files": 544,
+        "current_primary_retained": 586,
+        "files": 586,
+        "formal_source_files": 586,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-301f3f642d2d"
@@ -627,15 +587,15 @@
         "root_count": 1,
         "value": "CSLibExtTest/@subtrees/e"
       },
-      "snapshot_sha256": "82288d19bbca12c2342d9fd43d4efa52d2672e056f9a1482f0c7810e7e1f7ed3",
+      "snapshot_sha256": "5557059096c3b39d3c8e1d03b99cdefbae222788215066c144729fa0c9d4ec8a",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 15,
-        "bytes": 56948,
+        "baseline_primary_retained": 18,
+        "bytes": 73666,
         "current_primary_excluded": 0,
-        "current_primary_retained": 15,
-        "files": 15,
-        "formal_source_files": 15,
+        "current_primary_retained": 18,
+        "files": 18,
+        "formal_source_files": 18,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-472a38a802ab"
@@ -647,18 +607,258 @@
         "root_count": 1,
         "value": "CSLibExtTest/@subtrees/f"
       },
-      "snapshot_sha256": "6cba715e55ec3c7f512ad51ff76f95a1743fc1eb14bbeacff0c38a98d7dfb90c",
+      "snapshot_sha256": "0662b95de0641b56416ae999c553876419dcfd24e707c26a57c4add014b7c663",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 20,
-        "bytes": 112311,
+        "baseline_primary_retained": 21,
+        "bytes": 117361,
         "current_primary_excluded": 0,
-        "current_primary_retained": 20,
-        "files": 20,
-        "formal_source_files": 20,
+        "current_primary_retained": 21,
+        "files": 21,
+        "formal_source_files": 21,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-9b7cf41c3b2f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-e4f4e4956025.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "Domains/@subtrees/2"
+      },
+      "snapshot_sha256": "8c8734875e0b0bf1954f36f1f3ee58761a2b60cc416a2232bd78e0eb1a3bf241",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1810,
+        "bytes": 48080827,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1810,
+        "files": 1810,
+        "formal_source_files": 1810,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-e4f4e4956025"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-f48a04ee4ad4.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Domains/@subtrees/3"
+      },
+      "snapshot_sha256": "b3511c5285d26f0295c52c1ff43eb440f8b85d5567ddd5da7230d644e9be2f6b",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 293,
+        "bytes": 2692573,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 293,
+        "files": 293,
+        "formal_source_files": 293,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-f48a04ee4ad4"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-045833e30593.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Domains/@subtrees/4"
+      },
+      "snapshot_sha256": "8c4a747a90e94065118734498fddcce8cbe3e09d99ac95b6cd232731ead97df9",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 72,
+        "bytes": 773754,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 72,
+        "files": 72,
+        "formal_source_files": 72,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-045833e30593"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-08b014ad2f54.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "Domains/@subtrees/5"
+      },
+      "snapshot_sha256": "907f92085687528f47e9d8787d12c3555636bb2f1b4821f6ee6977aee5b1f124",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 26,
+        "bytes": 210456,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 26,
+        "files": 26,
+        "formal_source_files": 26,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-08b014ad2f54"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-95770768fe29.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Domains/@subtrees/9"
+      },
+      "snapshot_sha256": "9447d5082bf501524a2db3f6f8934e6373fafa3e91db76a808a392bc785567ba",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 4,
+        "bytes": 21197,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 4,
+        "files": 4,
+        "formal_source_files": 4,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-95770768fe29"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-9864b3be8dec.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "Domains/@subtrees/d"
+      },
+      "snapshot_sha256": "426d9dfb223c263ec42741cc794fde692c722a077c4d25699fa86ccc75b40ca2",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 6,
+        "bytes": 32843,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 6,
+        "files": 6,
+        "formal_source_files": 6,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-9864b3be8dec"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-b6f7b365136e.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 4,
+        "value": "DomainsTest/@subtrees/0"
+      },
+      "snapshot_sha256": "88d4412eae76e2e9b00591dec2e68ca2a602d2cbf08747612b3dca4018045d45",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 309,
+        "bytes": 1514079,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 309,
+        "files": 309,
+        "formal_source_files": 309,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-b6f7b365136e"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-c59c75b5a351.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "DomainsTest/@subtrees/2"
+      },
+      "snapshot_sha256": "a6a6033216b41c09d83d397d21a8f6cb0c613e6c3b40e962aaa686bfae7a976f",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 2,
+        "bytes": 3833,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 2,
+        "files": 2,
+        "formal_source_files": 2,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-c59c75b5a351"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-b714b5b05594.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "DomainsTest/@subtrees/3"
+      },
+      "snapshot_sha256": "7c5bb51ac8a262592c0540d5d2a0cd722adb78aa9fd96e9201f2776ca5747665",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1755,
+        "bytes": 13849134,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1755,
+        "files": 1755,
+        "formal_source_files": 1755,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-b714b5b05594"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-6079b89bccfa.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "DomainsTest/@subtrees/8"
+      },
+      "snapshot_sha256": "8433f251f2dd70d81ce027ee5b2f47419fa7c889567ca0936246e19e718f013b",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 4,
+        "bytes": 10095,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 4,
+        "files": 4,
+        "formal_source_files": 4,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-6079b89bccfa"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-4c40f776d821.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "DomainsTest/@subtrees/d"
+      },
+      "snapshot_sha256": "b7362ba86e7f8aab49495cdf8a25f082bfdc2450a121996a057f877274747162",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 9,
+        "bytes": 46740,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 9,
+        "files": 9,
+        "formal_source_files": 9,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-4c40f776d821"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-d29957148777.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "DomainsTest/@subtrees/e"
+      },
+      "snapshot_sha256": "b7bb38d9d0b551bf84d211c6808db7ac62697295ab9a63ec564368c0b93d24af",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 71,
+        "bytes": 288280,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 71,
+        "files": 71,
+        "formal_source_files": 71,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-d29957148777"
     },
     {
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-49125dd1721a.jsonl",
@@ -667,15 +867,15 @@
         "root_count": 2,
         "value": "MathlibExt/@subtrees/0"
       },
-      "snapshot_sha256": "11320b1a272a3b6fdb18f81ea603430a3bce4aa0a77542ecfb7b5a01c21f5da0",
+      "snapshot_sha256": "6cd0406bc9bd7a3c4e753974fd33bf36fa41edcc5985f541b28277e247d382cb",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 27,
-        "bytes": 228155,
+        "baseline_primary_retained": 35,
+        "bytes": 353445,
         "current_primary_excluded": 0,
-        "current_primary_retained": 27,
-        "files": 27,
-        "formal_source_files": 27,
+        "current_primary_retained": 35,
+        "files": 35,
+        "formal_source_files": 35,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-49125dd1721a"
@@ -687,15 +887,15 @@
         "root_count": 4,
         "value": "MathlibExt/@subtrees/1"
       },
-      "snapshot_sha256": "1ffa6e8e79107a0ee584ba3095423e9a12744c51dad7bd5147c46eac0bea0755",
+      "snapshot_sha256": "1cd333d57b2f92aca98160796458e03f6d32a6836904e860d161f5fcf8cd401d",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1215,
-        "bytes": 13205000,
+        "baseline_primary_retained": 1269,
+        "bytes": 13790653,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1215,
-        "files": 1215,
-        "formal_source_files": 1215,
+        "current_primary_retained": 1269,
+        "files": 1269,
+        "formal_source_files": 1269,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-246a64ea8a01"
@@ -707,15 +907,15 @@
         "root_count": 2,
         "value": "MathlibExt/@subtrees/2"
       },
-      "snapshot_sha256": "1e77515629538020da9640088ad4362537631ed29f1b1062c485d960973dfaf6",
+      "snapshot_sha256": "c452cd67d8729a2ae8742c8c4d24b110c74b07f2dcab9305d049dff80bea5ba1",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 27,
-        "bytes": 453856,
+        "baseline_primary_retained": 37,
+        "bytes": 588380,
         "current_primary_excluded": 0,
-        "current_primary_retained": 27,
-        "files": 27,
-        "formal_source_files": 27,
+        "current_primary_retained": 37,
+        "files": 37,
+        "formal_source_files": 37,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-e16656087f5e"
@@ -727,11 +927,11 @@
         "root_count": 1,
         "value": "MathlibExt/@subtrees/3"
       },
-      "snapshot_sha256": "9facfda622bac7bd552921b842eb7aaea42f7b2bdfef8e483fbf78f6f7583482",
+      "snapshot_sha256": "7ce9993c7de0dd46e901b0d5d5046d738de71965dc034b1c559a84936d4497e6",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 38,
-        "bytes": 238529,
+        "bytes": 238694,
         "current_primary_excluded": 0,
         "current_primary_retained": 38,
         "files": 38,
@@ -747,15 +947,15 @@
         "root_count": 5,
         "value": "MathlibExt/@subtrees/4"
       },
-      "snapshot_sha256": "beeaf098585fe81749fc03d4c20a0ddeaccd94d6a73c69498c1edf9c9af4b214",
+      "snapshot_sha256": "a0a97efa7917fb3949905dca45c11d4ec7d22a3bcfe7bbf0ca7da4276561fcc3",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 906,
-        "bytes": 9349219,
+        "baseline_primary_retained": 914,
+        "bytes": 9416688,
         "current_primary_excluded": 0,
-        "current_primary_retained": 906,
-        "files": 906,
-        "formal_source_files": 906,
+        "current_primary_retained": 914,
+        "files": 914,
+        "formal_source_files": 914,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-371ce6bf4327"
@@ -767,15 +967,15 @@
         "root_count": 1,
         "value": "MathlibExt/@subtrees/5"
       },
-      "snapshot_sha256": "1c581cdf72db0ec461c1f4af6054d42cbe36fe58f7023f8f81b25e4e42b470f8",
+      "snapshot_sha256": "9270ad412596bb0e7fccfe45836190077a7d8ab24bdc5ad4d887426ebc767353",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1884,
-        "bytes": 30657228,
+        "baseline_primary_retained": 1932,
+        "bytes": 31164329,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1884,
-        "files": 1884,
-        "formal_source_files": 1884,
+        "current_primary_retained": 1932,
+        "files": 1932,
+        "formal_source_files": 1932,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-b99fe1f5fdaa"
@@ -787,15 +987,15 @@
         "root_count": 2,
         "value": "MathlibExt/@subtrees/7"
       },
-      "snapshot_sha256": "f80b18e841a51ba5f47ff6398fa224b8b6dcf1f49f217f8181b318d422dd2e6f",
+      "snapshot_sha256": "faf5e1f2946773f37b5f4b83229f5cbd165e8732b32582e52945df07532a6b8a",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 95,
-        "bytes": 1692329,
+        "baseline_primary_retained": 108,
+        "bytes": 1776225,
         "current_primary_excluded": 0,
-        "current_primary_retained": 95,
-        "files": 95,
-        "formal_source_files": 95,
+        "current_primary_retained": 108,
+        "files": 108,
+        "formal_source_files": 108,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-5e388d6ce820"
@@ -827,15 +1027,15 @@
         "root_count": 1,
         "value": "MathlibExt/@subtrees/9"
       },
-      "snapshot_sha256": "e867e43afcb1dd52ec5fe16d54b9f07a81dfd59e0c89687f63aaa28dae7b3890",
+      "snapshot_sha256": "28c99dff62cd2591f11ce006c287de094a0f5ea7d3485a1c18760ff993c1f6c3",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 684,
-        "bytes": 8845083,
+        "baseline_primary_retained": 685,
+        "bytes": 8862926,
         "current_primary_excluded": 0,
-        "current_primary_retained": 684,
-        "files": 684,
-        "formal_source_files": 684,
+        "current_primary_retained": 685,
+        "files": 685,
+        "formal_source_files": 685,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-3b32381cb2ae"
@@ -847,15 +1047,15 @@
         "root_count": 4,
         "value": "MathlibExt/@subtrees/a"
       },
-      "snapshot_sha256": "89e3c090044a5bf8d0d3b88e2f3087588bc7714d064efa34e180d347f576ae57",
+      "snapshot_sha256": "e577787080bbf633a457903be8845b5304c3fcaf724ba6740e2ea39f1b311b06",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 472,
-        "bytes": 8126824,
+        "baseline_primary_retained": 499,
+        "bytes": 8439511,
         "current_primary_excluded": 0,
-        "current_primary_retained": 472,
-        "files": 472,
-        "formal_source_files": 472,
+        "current_primary_retained": 499,
+        "files": 499,
+        "formal_source_files": 499,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-366c07d39048"
@@ -867,15 +1067,15 @@
         "root_count": 3,
         "value": "MathlibExt/@subtrees/b"
       },
-      "snapshot_sha256": "1768ca479ea848cc9e8ea4e14b75af541232d2dba64b6960a603953fe5ca8aa0",
+      "snapshot_sha256": "855991834b4986bce062b4a26f9fab1a12ab18ea84919c69598964bad1827ad9",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 483,
-        "bytes": 7445317,
+        "baseline_primary_retained": 521,
+        "bytes": 7641170,
         "current_primary_excluded": 0,
-        "current_primary_retained": 483,
-        "files": 483,
-        "formal_source_files": 483,
+        "current_primary_retained": 521,
+        "files": 521,
+        "formal_source_files": 521,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-885ebd5b1a14"
@@ -887,18 +1087,38 @@
         "root_count": 1,
         "value": "MathlibExt/@subtrees/c7"
       },
-      "snapshot_sha256": "5de648734ba8cbbf41426f68555af2c3022d39e9834e1cfe5f7e22bd133ca3c2",
+      "snapshot_sha256": "e0629a478a865f200ddc6ea3119fbc195d3ef6f5fbd499855563fac7a7bf1bc4",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1074,
-        "bytes": 10637870,
+        "baseline_primary_retained": 1081,
+        "bytes": 10755386,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1074,
-        "files": 1074,
-        "formal_source_files": 1074,
+        "current_primary_retained": 1081,
+        "files": 1081,
+        "formal_source_files": 1081,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-74f6010e4e97"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-58146edf7be8.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathlibExt/@subtrees/cd"
+      },
+      "snapshot_sha256": "4191aaf2414f6ce787aca749f12287bc8cc4d602118f3f2aa6dca78f8c184667",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 2378,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-58146edf7be8"
     },
     {
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-20ebe537b1e5.jsonl",
@@ -907,15 +1127,15 @@
         "root_count": 2,
         "value": "MathlibExt/@subtrees/ce"
       },
-      "snapshot_sha256": "69048409cf48f29d95001c7d7571b439bf5377c485e273a9f6c090c9095e49c4",
+      "snapshot_sha256": "a5fc698d7b9bfea78f17c18cffb3773e7a10b20bc9492fcc390e99a67b7b90cb",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1698,
-        "bytes": 17039459,
+        "baseline_primary_retained": 1734,
+        "bytes": 17552449,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1698,
-        "files": 1698,
-        "formal_source_files": 1698,
+        "current_primary_retained": 1734,
+        "files": 1734,
+        "formal_source_files": 1734,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-20ebe537b1e5"
@@ -927,15 +1147,15 @@
         "root_count": 5,
         "value": "MathlibExt/@subtrees/d"
       },
-      "snapshot_sha256": "c3a3ca726b35363d50604496f5394d3a84730b2c672d708e1e1980b025719d38",
+      "snapshot_sha256": "b4d069dd50e19fe1c6092346f2d18440f384eb92ce3d92a7fd0967735600f86a",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1154,
-        "bytes": 15500814,
+        "baseline_primary_retained": 1302,
+        "bytes": 18226123,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1154,
-        "files": 1154,
-        "formal_source_files": 1154,
+        "current_primary_retained": 1302,
+        "files": 1302,
+        "formal_source_files": 1302,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-13ae78609741"
@@ -947,15 +1167,15 @@
         "root_count": 2,
         "value": "MathlibExt/@subtrees/e"
       },
-      "snapshot_sha256": "14f3c763fefb081a5f6d7378fb4ef56e0c7c0377e8c068f07819e54d17544cac",
+      "snapshot_sha256": "754307589cf58fc3c395ec288df6ccd73c9caeeaecf8e57774b7a8b742dbf3b4",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1400,
-        "bytes": 22763126,
+        "baseline_primary_retained": 1473,
+        "bytes": 23784525,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1400,
-        "files": 1400,
-        "formal_source_files": 1400,
+        "current_primary_retained": 1473,
+        "files": 1473,
+        "formal_source_files": 1473,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-812f2aef4aeb"
@@ -967,15 +1187,15 @@
         "root_count": 3,
         "value": "MathlibExt/@subtrees/f"
       },
-      "snapshot_sha256": "b06323194f69a8cd29886527c45e7eea33427f7ac405dc45a2c98452268a8e79",
+      "snapshot_sha256": "c99a8fcfc20c05bbdfc4da9498e0f0de340dcb34f084519752a80f0448a73d01",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 50,
-        "bytes": 714376,
+        "baseline_primary_retained": 71,
+        "bytes": 1019190,
         "current_primary_excluded": 0,
-        "current_primary_retained": 50,
-        "files": 50,
-        "formal_source_files": 50,
+        "current_primary_retained": 71,
+        "files": 71,
+        "formal_source_files": 71,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-0e222f52718d"
@@ -984,18 +1204,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-a62924c45bfa.jsonl",
       "scope": {
         "kind": "file-bucket",
-        "root_count": 400,
+        "root_count": 419,
         "value": "MathlibExt/Combinatorics/@files/all"
       },
-      "snapshot_sha256": "3af6061ada327e7dccf5317915fcdf9739acdc4ea8cca4df05898eb70ba76025",
+      "snapshot_sha256": "5b8722bd8a1729503978f7e7b127b915a5ae1dfdfb4db06c1bb04f1ab1828c8a",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 400,
-        "bytes": 7783082,
+        "baseline_primary_retained": 419,
+        "bytes": 8137049,
         "current_primary_excluded": 0,
-        "current_primary_retained": 400,
-        "files": 400,
-        "formal_source_files": 400,
+        "current_primary_retained": 419,
+        "files": 419,
+        "formal_source_files": 419,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-a62924c45bfa"
@@ -1047,15 +1267,15 @@
         "root_count": 4,
         "value": "MathlibExt/Combinatorics/@subtrees/3"
       },
-      "snapshot_sha256": "3ff5115576f2d8aeabec4544b24ecc4c569c51a750da92c68743c363d407b1f8",
+      "snapshot_sha256": "66c890658949d0926aacaa935e900da50a7d36c7b4e268878d908fffa075c488",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1070,
-        "bytes": 19859988,
+        "baseline_primary_retained": 1110,
+        "bytes": 20520474,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1070,
-        "files": 1070,
-        "formal_source_files": 1070,
+        "current_primary_retained": 1110,
+        "files": 1110,
+        "formal_source_files": 1110,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-637885582ac1"
@@ -1067,11 +1287,11 @@
         "root_count": 1,
         "value": "MathlibExt/Combinatorics/@subtrees/4"
       },
-      "snapshot_sha256": "fe4b4faa25d5344c0124421439cc27f399f2242b7f346bf86ec1d9c97ada9345",
+      "snapshot_sha256": "ad5b34e4b6adcaae9a9ea82e4fdd409199f191ce2da185dbbf2f7f76b89bb026",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 24,
-        "bytes": 250907,
+        "bytes": 250823,
         "current_primary_excluded": 0,
         "current_primary_retained": 24,
         "files": 24,
@@ -1147,15 +1367,15 @@
         "root_count": 1,
         "value": "MathlibExt/Combinatorics/@subtrees/8"
       },
-      "snapshot_sha256": "2a6204d60cb0b9ff1b79984b3859fcfe164c3d65dce6df722ed064b3282ac2fa",
+      "snapshot_sha256": "c5ca8ba0886bb8b8ba4ac76ba140d074227a9cc6fda8bb10ef9842efa70ae599",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 14,
-        "bytes": 184745,
+        "baseline_primary_retained": 15,
+        "bytes": 191562,
         "current_primary_excluded": 0,
-        "current_primary_retained": 14,
-        "files": 14,
-        "formal_source_files": 14,
+        "current_primary_retained": 15,
+        "files": 15,
+        "formal_source_files": 15,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-353fe430051a"
@@ -1167,15 +1387,15 @@
         "root_count": 5,
         "value": "MathlibExt/Combinatorics/@subtrees/9"
       },
-      "snapshot_sha256": "453cbc4bad9091b99c499de5861163821912c42c38e802604f230e88dcb90656",
+      "snapshot_sha256": "d8c2f07c53348e5fdb743e826f30ec912be46c21fdf516332cd97c5c30ebbc32",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 66,
-        "bytes": 958789,
+        "baseline_primary_retained": 67,
+        "bytes": 979675,
         "current_primary_excluded": 0,
-        "current_primary_retained": 66,
-        "files": 66,
-        "formal_source_files": 66,
+        "current_primary_retained": 67,
+        "files": 67,
+        "formal_source_files": 67,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-153ae0d2dce5"
@@ -1187,15 +1407,15 @@
         "root_count": 2,
         "value": "MathlibExt/Combinatorics/@subtrees/a"
       },
-      "snapshot_sha256": "06931e8a77d922b1550b6ecf60fae75205369afc09e0dadbf2b877bcc8d5f802",
+      "snapshot_sha256": "48c08a2562966f9376e6c58f625fc223cbd13f634ee3460c4b90f541a4f76bbb",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 230,
-        "bytes": 3936009,
+        "baseline_primary_retained": 237,
+        "bytes": 4111848,
         "current_primary_excluded": 0,
-        "current_primary_retained": 230,
-        "files": 230,
-        "formal_source_files": 230,
+        "current_primary_retained": 237,
+        "files": 237,
+        "formal_source_files": 237,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-0fc9da90ebee"
@@ -1207,15 +1427,15 @@
         "root_count": 2,
         "value": "MathlibExt/Combinatorics/@subtrees/b"
       },
-      "snapshot_sha256": "0fb3e9c0a7304523b82cb8e06afd517af7670ba626d65c044894e7c29295b272",
+      "snapshot_sha256": "8f0b85d09b30604922646958073b8ceaa7721dde432ffb61509313ac47bae8ab",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 463,
-        "bytes": 7254540,
+        "baseline_primary_retained": 465,
+        "bytes": 7267038,
         "current_primary_excluded": 0,
-        "current_primary_retained": 463,
-        "files": 463,
-        "formal_source_files": 463,
+        "current_primary_retained": 465,
+        "files": 465,
+        "formal_source_files": 465,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-18b210bca2ee"
@@ -1287,15 +1507,15 @@
         "root_count": 6,
         "value": "MathlibExt/Combinatorics/@subtrees/f"
       },
-      "snapshot_sha256": "6711b60d955955811571d4047b062ead2d686dd74854d2ff246e4c08f25b93b5",
+      "snapshot_sha256": "05c11716965f210c263a323bf0a845fb006bc0d1600ebf4f11d8ee857a63f565",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 68,
-        "bytes": 1132079,
+        "baseline_primary_retained": 71,
+        "bytes": 1186395,
         "current_primary_excluded": 0,
-        "current_primary_retained": 68,
-        "files": 68,
-        "formal_source_files": 68,
+        "current_primary_retained": 71,
+        "files": 71,
+        "formal_source_files": 71,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-3da31aed732d"
@@ -1304,18 +1524,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-5fcd1bce1ab8.jsonl",
       "scope": {
         "kind": "file-bucket",
-        "root_count": 1589,
+        "root_count": 1637,
         "value": "MathlibExt/NumberTheory/@files/all"
       },
-      "snapshot_sha256": "97098ce90dd99639e802369569f0427f7516dce5cc6ce2e62a1cd5510242e47a",
+      "snapshot_sha256": "eb11efa72639ad6360c5f3400a4cfc2690a393d16a20aab34cdd5b04747d2e50",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1589,
-        "bytes": 20996025,
+        "baseline_primary_retained": 1637,
+        "bytes": 21707632,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1589,
-        "files": 1589,
-        "formal_source_files": 1589,
+        "current_primary_retained": 1637,
+        "files": 1637,
+        "formal_source_files": 1637,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-5fcd1bce1ab8"
@@ -1324,18 +1544,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-67c2093f71a1.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 53,
+        "root_count": 54,
         "value": "MathlibExt/NumberTheory/@subtrees/all"
       },
-      "snapshot_sha256": "7157dc243728cd9081a3073f993ae3cd3ac44e8db161830fa4b4fcf7eb2bee52",
+      "snapshot_sha256": "ce4c1b8c5f15f6e4c5307f4f42890313ae28efa9ada7aeff046bb39f3659ffc5",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1482,
-        "bytes": 23294241,
+        "baseline_primary_retained": 1500,
+        "bytes": 23836170,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1482,
-        "files": 1482,
-        "formal_source_files": 1482,
+        "current_primary_retained": 1500,
+        "files": 1500,
+        "formal_source_files": 1500,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-67c2093f71a1"
@@ -1347,15 +1567,15 @@
         "root_count": 3,
         "value": "MathlibExtTest/@subtrees/0"
       },
-      "snapshot_sha256": "6c2ab96a8dce5d3ecd4c7bbcb9e26ce22e3cb9d2940b80405f7cba75b9c42575",
+      "snapshot_sha256": "1f0ab719e1b1ef99f771ca4fc5ec2b24c224e1009c541029ebd7fdda246c58f1",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 33,
-        "bytes": 85795,
+        "baseline_primary_retained": 41,
+        "bytes": 115345,
         "current_primary_excluded": 0,
-        "current_primary_retained": 33,
-        "files": 33,
-        "formal_source_files": 33,
+        "current_primary_retained": 41,
+        "files": 41,
+        "formal_source_files": 41,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-2386829ea1ba"
@@ -1367,15 +1587,15 @@
         "root_count": 3,
         "value": "MathlibExtTest/@subtrees/2"
       },
-      "snapshot_sha256": "d7b401d36569916fa75a34278ed4c67fe42f947b0da25f5600d1aeb027b8cd87",
+      "snapshot_sha256": "72308f14185a753183b3853bfd314a4aadf89b0ba12a4ac6e6526def8e357a69",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1344,
-        "bytes": 4890331,
+        "baseline_primary_retained": 1392,
+        "bytes": 5057463,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1344,
-        "files": 1344,
-        "formal_source_files": 1344,
+        "current_primary_retained": 1392,
+        "files": 1392,
+        "formal_source_files": 1392,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-025ccb5ca456"
@@ -1387,15 +1607,15 @@
         "root_count": 2,
         "value": "MathlibExtTest/@subtrees/3"
       },
-      "snapshot_sha256": "3fd7bade4267f8027f855a86ae4c17fc168291c07bc699e1ef13066322819687",
+      "snapshot_sha256": "4224e4fcb65e19c57c9960256539ad5cd6544e2274e38729495bc83f0da9060a",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 158,
-        "bytes": 494447,
+        "baseline_primary_retained": 160,
+        "bytes": 515585,
         "current_primary_excluded": 0,
-        "current_primary_retained": 158,
-        "files": 158,
-        "formal_source_files": 158,
+        "current_primary_retained": 160,
+        "files": 160,
+        "formal_source_files": 160,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-f439d7fcafd8"
@@ -1407,15 +1627,15 @@
         "root_count": 1,
         "value": "MathlibExtTest/@subtrees/4"
       },
-      "snapshot_sha256": "6b1043a04a7ed35a48ab725ea137a72f9196daead1b5d13b12cd2bb3edb826db",
+      "snapshot_sha256": "581823904fb946b8ece1f0b7cd06aa3a972f356365dc7f730f599b8e1ee2d2c6",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 21,
-        "bytes": 59554,
+        "baseline_primary_retained": 31,
+        "bytes": 93165,
         "current_primary_excluded": 0,
-        "current_primary_retained": 21,
-        "files": 21,
-        "formal_source_files": 21,
+        "current_primary_retained": 31,
+        "files": 31,
+        "formal_source_files": 31,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-79c1656fb619"
@@ -1427,15 +1647,15 @@
         "root_count": 5,
         "value": "MathlibExtTest/@subtrees/5"
       },
-      "snapshot_sha256": "94082a7cde447c97f3d3098f8a56971de95508f0e2bec6b3dadfdfe121ecb033",
+      "snapshot_sha256": "fa9fdc51c0edc73798b5f50a312c516cb20afb286589b2d6edac79a67779a678",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1078,
-        "bytes": 6718411,
+        "baseline_primary_retained": 1192,
+        "bytes": 7310717,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1078,
-        "files": 1078,
-        "formal_source_files": 1078,
+        "current_primary_retained": 1192,
+        "files": 1192,
+        "formal_source_files": 1192,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-6ad251534de3"
@@ -1467,15 +1687,15 @@
         "root_count": 5,
         "value": "MathlibExtTest/@subtrees/7"
       },
-      "snapshot_sha256": "97a305235c0d95a63639b7bca9377b0d0263734664019237a1e8e5e53bfd3315",
+      "snapshot_sha256": "5d7833fa7ac1acbf395a8e8210e7c88f1c4231bd03c93a7fdd1021cf225b925e",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 224,
-        "bytes": 1011636,
+        "baseline_primary_retained": 231,
+        "bytes": 1023116,
         "current_primary_excluded": 0,
-        "current_primary_retained": 224,
-        "files": 224,
-        "formal_source_files": 224,
+        "current_primary_retained": 231,
+        "files": 231,
+        "formal_source_files": 231,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-aaad9d169240"
@@ -1484,18 +1704,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-da3aaad356fc.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 2,
+        "root_count": 3,
         "value": "MathlibExtTest/@subtrees/8"
       },
-      "snapshot_sha256": "64b994ebbd965b7f95eb2265ea1ca906919edd450a4ca595d2c31ec537ba4354",
+      "snapshot_sha256": "5a4122d4ed41fe91f94bd470fb73e367ed29130e55ec68b8044a8fa6eace95a7",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 73,
-        "bytes": 217765,
+        "baseline_primary_retained": 76,
+        "bytes": 226649,
         "current_primary_excluded": 0,
-        "current_primary_retained": 73,
-        "files": 73,
-        "formal_source_files": 73,
+        "current_primary_retained": 76,
+        "files": 76,
+        "formal_source_files": 76,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-da3aaad356fc"
@@ -1507,15 +1727,15 @@
         "root_count": 1,
         "value": "MathlibExtTest/@subtrees/9"
       },
-      "snapshot_sha256": "c0a67b5247df0db2f5f130fa0ad00751dcf8cd26ddd5b97d65dab6d3d5648fea",
+      "snapshot_sha256": "6625f4516eb5f3f2be54fb59cbd1b1152048229451b943c727fcc347431094c1",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 5,
-        "bytes": 19377,
+        "baseline_primary_retained": 25,
+        "bytes": 133998,
         "current_primary_excluded": 0,
-        "current_primary_retained": 5,
-        "files": 5,
-        "formal_source_files": 5,
+        "current_primary_retained": 25,
+        "files": 25,
+        "formal_source_files": 25,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-2e97d7a93dfe"
@@ -1527,15 +1747,15 @@
         "root_count": 2,
         "value": "MathlibExtTest/@subtrees/a"
       },
-      "snapshot_sha256": "f74c5bbe4f0c086dae3dd6b9f5c85bae63b4f6f563028a9db4eda2d4d121ffca",
+      "snapshot_sha256": "b31aa65f080049115979991dc2f30aac36f42b7db9f55b9838092fafebde99e5",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 741,
-        "bytes": 2208801,
+        "baseline_primary_retained": 744,
+        "bytes": 2227204,
         "current_primary_excluded": 0,
-        "current_primary_retained": 741,
-        "files": 741,
-        "formal_source_files": 741,
+        "current_primary_retained": 744,
+        "files": 744,
+        "formal_source_files": 744,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-6c516128b88b"
@@ -1547,15 +1767,15 @@
         "root_count": 3,
         "value": "MathlibExtTest/@subtrees/b"
       },
-      "snapshot_sha256": "969c5d0cd9dec6fe76a4d90e9300dc63124c124dbfc629066f15967a64292ba3",
+      "snapshot_sha256": "ce61e813b143954018d9f255749e102b83bd686e5abede8946ffc9feac4776ab",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 99,
-        "bytes": 428145,
+        "baseline_primary_retained": 109,
+        "bytes": 469046,
         "current_primary_excluded": 0,
-        "current_primary_retained": 99,
-        "files": 99,
-        "formal_source_files": 99,
+        "current_primary_retained": 109,
+        "files": 109,
+        "formal_source_files": 109,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-cdeee20f687b"
@@ -1567,15 +1787,15 @@
         "root_count": 3,
         "value": "MathlibExtTest/@subtrees/c"
       },
-      "snapshot_sha256": "0e310ef5d5f9ad6e50da065e25c6b7a1e30e12f35b800efe034f703479a145d7",
+      "snapshot_sha256": "24ba6199286f3822780dfc53c843f3d20808b7f7957e8c6722a52a74da9584db",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1085,
-        "bytes": 3036293,
+        "baseline_primary_retained": 1125,
+        "bytes": 3102133,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1085,
-        "files": 1085,
-        "formal_source_files": 1085,
+        "current_primary_retained": 1125,
+        "files": 1125,
+        "formal_source_files": 1125,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-7d73e81cb37e"
@@ -1587,38 +1807,138 @@
         "root_count": 2,
         "value": "MathlibExtTest/@subtrees/d"
       },
-      "snapshot_sha256": "fe79d08054d6d0d8bfa91b21858226ace9b0ffdb682e4f285e6c68d467be575e",
+      "snapshot_sha256": "1e9845ed6f5433f2c99aa95e0132d8c8ce2aec6f3bb549fb65b4833b94612e68",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 446,
-        "bytes": 2618870,
+        "baseline_primary_retained": 449,
+        "bytes": 2645297,
         "current_primary_excluded": 0,
-        "current_primary_retained": 446,
-        "files": 446,
-        "formal_source_files": 446,
+        "current_primary_retained": 449,
+        "files": 449,
+        "formal_source_files": 449,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-73eea7da2748"
     },
     {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-ce5ec2470f96.jsonl",
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-e96972a27b6b.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 6,
-        "value": "MathlibExtTest/@subtrees/e"
+        "root_count": 1,
+        "value": "MathlibExtTest/@subtrees/e0"
       },
-      "snapshot_sha256": "d81deb46f4a12cfc729102c0839e9a68b60c1036d95777ae8443e9330e344298",
+      "snapshot_sha256": "8d09ca7ff15648fa8e5c4e2dad8746b89de2e67b3165c18d36d68a72dec57cd8",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1938,
-        "bytes": 11181647,
+        "baseline_primary_retained": 25,
+        "bytes": 132261,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1938,
-        "files": 1938,
-        "formal_source_files": 1938,
+        "current_primary_retained": 25,
+        "files": 25,
+        "formal_source_files": 25,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-ce5ec2470f96"
+      "unit_id": "RRU-e96972a27b6b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-d0f43d8d0257.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathlibExtTest/@subtrees/e4"
+      },
+      "snapshot_sha256": "c61878f5f5c23ae686c3c828b19bc53948fdba6e2cfa3f757ad118d62d292820",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 44,
+        "bytes": 264625,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 44,
+        "files": 44,
+        "formal_source_files": 44,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-d0f43d8d0257"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-246bbf4484dd.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathlibExtTest/@subtrees/e5"
+      },
+      "snapshot_sha256": "772c2ec0becbaf4d668a026729f83622caa75e542cbe87ea2c6e3cc159391fc0",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1155,
+        "bytes": 7110290,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1155,
+        "files": 1155,
+        "formal_source_files": 1155,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-246bbf4484dd"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-a37c2e6dfda6.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathlibExtTest/@subtrees/e7"
+      },
+      "snapshot_sha256": "b54609af34d516b097de0e020bee41bebd588268d868c4b4f50bcaa33acf8805",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 484,
+        "bytes": 2871850,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 484,
+        "files": 484,
+        "formal_source_files": 484,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-a37c2e6dfda6"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-ea12ef1f1c40.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathlibExtTest/@subtrees/e8"
+      },
+      "snapshot_sha256": "d3299056712ad41657eff60dc26b2ac8b21b42a2ec830b5b2bdae9847d09d58f",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 340,
+        "bytes": 1287926,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 340,
+        "files": 340,
+        "formal_source_files": 340,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-ea12ef1f1c40"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-82ac0947c95e.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathlibExtTest/@subtrees/ec"
+      },
+      "snapshot_sha256": "e29e98443425df570cc8b04ea6643f043acbe8d69fb9719ac9ff882a68c17b7c",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 3,
+        "bytes": 29290,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 3,
+        "files": 3,
+        "formal_source_files": 3,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-82ac0947c95e"
     },
     {
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-2f364a5a2f3d.jsonl",
@@ -1627,15 +1947,15 @@
         "root_count": 2,
         "value": "MathlibExtTest/@subtrees/f"
       },
-      "snapshot_sha256": "b72dae1056622ad2be5152a5606f9945bd2df1a42893d01f5c57e8e0dcfc4f5e",
+      "snapshot_sha256": "0161cce0e20063c908f4a0e372d9b27cf7312e2f16aa3641111c5c6caf3ab90c",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 409,
-        "bytes": 1040722,
+        "baseline_primary_retained": 413,
+        "bytes": 1047495,
         "current_primary_excluded": 0,
-        "current_primary_retained": 409,
-        "files": 409,
-        "formal_source_files": 409,
+        "current_primary_retained": 413,
+        "files": 413,
+        "formal_source_files": 413,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-2f364a5a2f3d"
@@ -1644,18 +1964,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-58487925da42.jsonl",
       "scope": {
         "kind": "file-bucket",
-        "root_count": 378,
+        "root_count": 397,
         "value": "MathlibExtTest/Combinatorics/@files/all"
       },
-      "snapshot_sha256": "05c6e8abca8262e40fc302959437e0f01c680d155a51427d3d19bbcb41014e62",
+      "snapshot_sha256": "20518990480c003317d00b6ec4ea4c703d1a6093112a21660ae81db8c092ca02",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 378,
-        "bytes": 1000453,
+        "baseline_primary_retained": 397,
+        "bytes": 1059365,
         "current_primary_excluded": 0,
-        "current_primary_retained": 378,
-        "files": 378,
-        "formal_source_files": 378,
+        "current_primary_retained": 397,
+        "files": 397,
+        "formal_source_files": 397,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-58487925da42"
@@ -1667,15 +1987,15 @@
         "root_count": 32,
         "value": "MathlibExtTest/Combinatorics/@subtrees/all"
       },
-      "snapshot_sha256": "af4430d801c4caa9f8eadf806c1de96800f56321f8d176e2d6c4d65789d9d8dc",
+      "snapshot_sha256": "abdf1c2a106b5553cbf5341d2f950714f0ad5eadb3bdd451da97261a13d0120e",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1736,
-        "bytes": 5069755,
+        "baseline_primary_retained": 1787,
+        "bytes": 5211447,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1736,
-        "files": 1736,
-        "formal_source_files": 1736,
+        "current_primary_retained": 1787,
+        "files": 1787,
+        "formal_source_files": 1787,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-d3d3b447c884"
@@ -1684,18 +2004,18 @@
       "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-ee12aacae90e.jsonl",
       "scope": {
         "kind": "file-bucket",
-        "root_count": 1565,
+        "root_count": 1612,
         "value": "MathlibExtTest/NumberTheory/@files/all"
       },
-      "snapshot_sha256": "b3ff5e0e45edd8ca6ead7a562d8fc24aaad14a4aa36c80f756dc0039c5a1547c",
+      "snapshot_sha256": "10f24670bbac9fa8fe28ee59abeb5b0a8e98f043e3cc75c2e7c478911ead8972",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1565,
-        "bytes": 3720785,
+        "baseline_primary_retained": 1612,
+        "bytes": 3868120,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1565,
-        "files": 1565,
-        "formal_source_files": 1565,
+        "current_primary_retained": 1612,
+        "files": 1612,
+        "formal_source_files": 1612,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-ee12aacae90e"
@@ -1707,15 +2027,15 @@
         "root_count": 47,
         "value": "MathlibExtTest/NumberTheory/@subtrees/all"
       },
-      "snapshot_sha256": "edf59850531ed60875ca3a5a96bbfe83fa6277482a5def4f5e02123fbc7c474f",
+      "snapshot_sha256": "0e60a748c2679534b5d3f62c110c4f3a9796d00d7dabedb28a5e707801bf220f",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1238,
-        "bytes": 3064046,
+        "baseline_primary_retained": 1252,
+        "bytes": 3127967,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1238,
-        "files": 1238,
-        "formal_source_files": 1238,
+        "current_primary_retained": 1252,
+        "files": 1252,
+        "formal_source_files": 1252,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-98bd9f49269a"
@@ -1727,15 +2047,15 @@
         "root_count": 1,
         "value": "WantedExt/@subtrees/0"
       },
-      "snapshot_sha256": "619a105804791176aec04abf7bd53a9a4edfbb5e28c4feea141c86eb29e98520",
+      "snapshot_sha256": "c9a18f0bc7887424802c4db1e4d23c95f195aa81a506cbc04fd46b7a4b6ba454",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 2,
-        "bytes": 14315,
+        "baseline_primary_retained": 64,
+        "bytes": 375161,
         "current_primary_excluded": 0,
-        "current_primary_retained": 2,
-        "files": 2,
-        "formal_source_files": 2,
+        "current_primary_retained": 64,
+        "files": 64,
+        "formal_source_files": 64,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-51f3b2d605b4"
@@ -1747,15 +2067,15 @@
         "root_count": 2,
         "value": "WantedExt/@subtrees/1"
       },
-      "snapshot_sha256": "b28dc757567a9afdd65d0efe6d8bead001d9527283a873cbd4f77289ef3cedd8",
+      "snapshot_sha256": "79944ca87a930b90190837dc2b93c789585db279973eb168c2c05f7ec6d76950",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 9,
-        "bytes": 24473,
+        "baseline_primary_retained": 10,
+        "bytes": 32332,
         "current_primary_excluded": 0,
-        "current_primary_retained": 9,
-        "files": 9,
-        "formal_source_files": 9,
+        "current_primary_retained": 10,
+        "files": 10,
+        "formal_source_files": 10,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-1788ebdfa3e4"
@@ -1767,15 +2087,15 @@
         "root_count": 2,
         "value": "WantedExt/@subtrees/2"
       },
-      "snapshot_sha256": "7930778b2dea2918b3309fd7c650fb84d10f8abaf76bd248d1ca93254dc17f91",
+      "snapshot_sha256": "8beb1fa86d4e3ed6d3d59341bd18072dac18fe8cdbb241137e39f7e5ca03c992",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 178,
-        "bytes": 611857,
+        "baseline_primary_retained": 176,
+        "bytes": 604033,
         "current_primary_excluded": 0,
-        "current_primary_retained": 178,
-        "files": 178,
-        "formal_source_files": 178,
+        "current_primary_retained": 176,
+        "files": 176,
+        "formal_source_files": 176,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-88f9ef517ca2"
@@ -1787,15 +2107,15 @@
         "root_count": 2,
         "value": "WantedExt/@subtrees/3"
       },
-      "snapshot_sha256": "f7a552693c40f7bc12993e27319f4edf6c1a1316c9341cad19a2847d1197a0e6",
+      "snapshot_sha256": "ca7bf0e6f04bb11ef29cd7ffcab789c18f4a42a3acbc0c49f6b57aec0746eaa2",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 289,
-        "bytes": 1212400,
+        "baseline_primary_retained": 314,
+        "bytes": 1305032,
         "current_primary_excluded": 0,
-        "current_primary_retained": 289,
-        "files": 289,
-        "formal_source_files": 289,
+        "current_primary_retained": 314,
+        "files": 314,
+        "formal_source_files": 314,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-893a2844af69"
@@ -1807,15 +2127,15 @@
         "root_count": 2,
         "value": "WantedExt/@subtrees/4"
       },
-      "snapshot_sha256": "027daf237a6a0d0f179145796d0f607b05043c177f1a3e6448ec01657dcd950b",
+      "snapshot_sha256": "9b874cdf17082baeb341fe3b7b338618489d6a72bfd742fa5af8420b53b60b90",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 138,
-        "bytes": 543876,
+        "baseline_primary_retained": 140,
+        "bytes": 593287,
         "current_primary_excluded": 0,
-        "current_primary_retained": 138,
-        "files": 138,
-        "formal_source_files": 138,
+        "current_primary_retained": 140,
+        "files": 140,
+        "formal_source_files": 140,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-587af11dcb65"
@@ -1827,15 +2147,15 @@
         "root_count": 1,
         "value": "WantedExt/@subtrees/5"
       },
-      "snapshot_sha256": "152e6bd0876828be20ad1f457a697176ee2a1319ec31954ad442d1773e7bd947",
+      "snapshot_sha256": "05c85ae0f12a1017a2f2766152a328074a0b50dfa568945bb3b1c42295aba80d",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 8,
-        "bytes": 25278,
+        "baseline_primary_retained": 17,
+        "bytes": 58129,
         "current_primary_excluded": 0,
-        "current_primary_retained": 8,
-        "files": 8,
-        "formal_source_files": 8,
+        "current_primary_retained": 17,
+        "files": 17,
+        "formal_source_files": 17,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-3a8a318b444a"
@@ -1847,15 +2167,15 @@
         "root_count": 3,
         "value": "WantedExt/@subtrees/6"
       },
-      "snapshot_sha256": "3a78d469bdd89e2ae241ddbfa27c5237bea883ffad4bd9e19815e21ea1307708",
+      "snapshot_sha256": "05a1ba4f9b65594923317f72b1b4ef5bcbaf1cabfc1e18cdafefeb7dae96a8a6",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1465,
-        "bytes": 8347394,
+        "baseline_primary_retained": 1498,
+        "bytes": 8595394,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1465,
-        "files": 1465,
-        "formal_source_files": 1465,
+        "current_primary_retained": 1498,
+        "files": 1498,
+        "formal_source_files": 1498,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-6f4896e4aa9d"
@@ -1867,15 +2187,15 @@
         "root_count": 5,
         "value": "WantedExt/@subtrees/7"
       },
-      "snapshot_sha256": "1b73ff50a0e8ddf68f4a39639bba91e732d28a27cfa6785e922a078052edaebb",
+      "snapshot_sha256": "7bee1d07ce96aa8ff9f258d480a8775680667e5cb91e05d9da75d7949013ead6",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 391,
-        "bytes": 1587163,
+        "baseline_primary_retained": 441,
+        "bytes": 1770669,
         "current_primary_excluded": 0,
-        "current_primary_retained": 391,
-        "files": 391,
-        "formal_source_files": 391,
+        "current_primary_retained": 441,
+        "files": 441,
+        "formal_source_files": 441,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-c44399816796"
@@ -1927,15 +2247,15 @@
         "root_count": 3,
         "value": "WantedExt/@subtrees/a"
       },
-      "snapshot_sha256": "43fe505d1882ba5cac1ef5c487bf8d0780f75ae5d1fd3f51c3551904e7451792",
+      "snapshot_sha256": "078085d89ef8a089d22c578c8b9b5760dd3071ec398378dec3fb5b104a704b6a",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1854,
-        "bytes": 8173376,
+        "baseline_primary_retained": 1853,
+        "bytes": 7801072,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1854,
-        "files": 1854,
-        "formal_source_files": 1854,
+        "current_primary_retained": 1853,
+        "files": 1853,
+        "formal_source_files": 1853,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-9d88cbaf4cfa"
@@ -1947,15 +2267,15 @@
         "root_count": 3,
         "value": "WantedExt/@subtrees/b"
       },
-      "snapshot_sha256": "3e9fadfeaf082598db769ba5cf97038fa4a015d654e3429189ff77c3c6809114",
+      "snapshot_sha256": "e43e889603876a5bb5cd843a0e54dde9cf8d8da354b3502f597485a99928ba58",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 974,
-        "bytes": 4968963,
+        "baseline_primary_retained": 1004,
+        "bytes": 4945798,
         "current_primary_excluded": 0,
-        "current_primary_retained": 974,
-        "files": 974,
-        "formal_source_files": 974,
+        "current_primary_retained": 1004,
+        "files": 1004,
+        "formal_source_files": 1004,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-1fb370b22f69"
@@ -1967,15 +2287,15 @@
         "root_count": 2,
         "value": "WantedExt/@subtrees/c"
       },
-      "snapshot_sha256": "0ed9658cfa7d403d7cfa9a8f4739f9b54e92e4031a885369044178389b31239a",
+      "snapshot_sha256": "1df49cdc9a34e1c079d7cf7251c523c334ee201532475dc7099328016fd78ada",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 470,
-        "bytes": 1957973,
+        "baseline_primary_retained": 478,
+        "bytes": 2007275,
         "current_primary_excluded": 0,
-        "current_primary_retained": 470,
-        "files": 470,
-        "formal_source_files": 470,
+        "current_primary_retained": 478,
+        "files": 478,
+        "formal_source_files": 478,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-77e908085b30"
@@ -1987,15 +2307,15 @@
         "root_count": 2,
         "value": "WantedExt/@subtrees/d"
       },
-      "snapshot_sha256": "144d289833318316de061fe7fd82dcb13868119dc3d9685f9e6ad0660891e79a",
+      "snapshot_sha256": "46334aee54b5dbb058fee4c5000d6095f104ddc1ce1e58667a4c3ce6eb537908",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 10,
-        "bytes": 31781,
+        "baseline_primary_retained": 13,
+        "bytes": 47092,
         "current_primary_excluded": 0,
-        "current_primary_retained": 10,
-        "files": 10,
-        "formal_source_files": 10,
+        "current_primary_retained": 13,
+        "files": 13,
+        "formal_source_files": 13,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-1b314590c7e4"
@@ -2007,15 +2327,15 @@
         "root_count": 1,
         "value": "WantedExt/@subtrees/e"
       },
-      "snapshot_sha256": "26494a0f220cc2b4ab7ebc6aefb75539be488799c13922a9923cdd79da309380",
+      "snapshot_sha256": "fb85e55485f8c65e53eb6e574d742eb54adeb33914e15bb7978e6a995bb77d71",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 46,
-        "bytes": 241778,
+        "baseline_primary_retained": 62,
+        "bytes": 331206,
         "current_primary_excluded": 0,
-        "current_primary_retained": 46,
-        "files": 46,
-        "formal_source_files": 46,
+        "current_primary_retained": 62,
+        "files": 62,
+        "formal_source_files": 62,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-24fab0eb1881"
@@ -2027,538 +2347,18 @@
         "root_count": 6,
         "value": "WantedExt/@subtrees/f"
       },
-      "snapshot_sha256": "30c5e212acd583d409be0ddb655147322ef2ba8c75b07783c822d7f93cb5bcd5",
+      "snapshot_sha256": "ab682a618fa4791fc3f758427732c1ca727daa572059cd77a8ccf7769ea80834",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 388,
-        "bytes": 1765109,
+        "baseline_primary_retained": 445,
+        "bytes": 1982905,
         "current_primary_excluded": 0,
-        "current_primary_retained": 388,
-        "files": 388,
-        "formal_source_files": 388,
+        "current_primary_retained": 445,
+        "files": 445,
+        "formal_source_files": 445,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-208d85fdb7e9"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-4ba8230c6081.jsonl",
-      "scope": {
-        "kind": "direct-files",
-        "root_count": 1,
-        "value": "v1/Atlas.lean"
-      },
-      "snapshot_sha256": "188531d212d9904c9b38a6e32c8cdf5fcf682901fdfab203783e34e59fab989b",
-      "stats": {
-        "auxiliary_only": 1,
-        "baseline_primary_retained": 1,
-        "bytes": 1590,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 0,
-        "files": 1,
-        "formal_source_files": 1,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-4ba8230c6081"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-1f974089dc68.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "v1/Atlas/@subtrees/0"
-      },
-      "snapshot_sha256": "47f5fe8d0286f5388a24222cc03f9452a991515f699c6225ab232751333f359e",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 83,
-        "bytes": 1032076,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 83,
-        "files": 83,
-        "formal_source_files": 83,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-1f974089dc68"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-e5139da410c2.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 3,
-        "value": "v1/Atlas/@subtrees/3"
-      },
-      "snapshot_sha256": "c6d2da6b859db40a88ce59dbf81e2bd3e1f91ab6f1837e6a6dd3405328733bfb",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 564,
-        "bytes": 5233107,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 564,
-        "files": 564,
-        "formal_source_files": 564,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-e5139da410c2"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-71bdb7af28ba.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 5,
-        "value": "v1/Atlas/@subtrees/4"
-      },
-      "snapshot_sha256": "99feb3bbf28e1f1e9e8b4981d8547d78479b2ce48a5ca69ace79a8b4a517fe0c",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 704,
-        "bytes": 6509833,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 704,
-        "files": 704,
-        "formal_source_files": 704,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-71bdb7af28ba"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-304659fcbb86.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 3,
-        "value": "v1/Atlas/@subtrees/5"
-      },
-      "snapshot_sha256": "56855de4c29b49c86f9e77c952bae51245802a850d7ef0219d45f4aecb83003a",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 190,
-        "bytes": 1980451,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 190,
-        "files": 190,
-        "formal_source_files": 190,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-304659fcbb86"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-a5e695904d29.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 4,
-        "value": "v1/Atlas/@subtrees/6"
-      },
-      "snapshot_sha256": "b779e28889a3eaeee7ecded55722dee0252c6fcc9921075ede6ce10e4c0ca7dc",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 140,
-        "bytes": 1983487,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 140,
-        "files": 140,
-        "formal_source_files": 140,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-a5e695904d29"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-4ced66983aa4.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 2,
-        "value": "v1/Atlas/@subtrees/7"
-      },
-      "snapshot_sha256": "b116dc938cf403b47003e9f3aaf288e6489dcf898e6b5f8065b9968a492e5b9f",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 140,
-        "bytes": 2134709,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 140,
-        "files": 140,
-        "formal_source_files": 140,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-4ced66983aa4"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-6ef06a8d56d1.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "v1/Atlas/@subtrees/8"
-      },
-      "snapshot_sha256": "5649ac104c733c1f2d449c196578b493530f59aec81e5fc0555d2385b2cd416e",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 15,
-        "bytes": 137454,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 15,
-        "files": 15,
-        "formal_source_files": 15,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-6ef06a8d56d1"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-18b412e56ae6.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 3,
-        "value": "v1/Atlas/@subtrees/a"
-      },
-      "snapshot_sha256": "e62a7ce80eaf90f5bb70a70923643c129cfa6431b1b8e10913cd6caa0641e784",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 437,
-        "bytes": 4507551,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 437,
-        "files": 437,
-        "formal_source_files": 437,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-18b412e56ae6"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-0f59d6193cbc.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "v1/Atlas/@subtrees/c"
-      },
-      "snapshot_sha256": "cd1ff9479afd384e68fc020d853319be973b9e48a07cfc1b813760d323e5a64b",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 107,
-        "bytes": 1476953,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 107,
-        "files": 107,
-        "formal_source_files": 107,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-0f59d6193cbc"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-5896ff4e46ed.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 2,
-        "value": "v1/Atlas/@subtrees/e"
-      },
-      "snapshot_sha256": "73086c93a3c1961fe824232da82ac4e934243a357776f09ece53c37e357ff2c9",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 166,
-        "bytes": 1344716,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 166,
-        "files": 166,
-        "formal_source_files": 166,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-5896ff4e46ed"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-ee252316496f.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "v1/Atlas/@subtrees/f"
-      },
-      "snapshot_sha256": "e9c64a000258857a6414e83dcde33a263aaf76efc6e5b7170eea719b51bdd91f",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 107,
-        "bytes": 2514977,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 107,
-        "files": 107,
-        "formal_source_files": 107,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-ee252316496f"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-72da820b1aad.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 2,
-        "value": "v1/merely-true/Atlas/@subtrees/0"
-      },
-      "snapshot_sha256": "50e0bddcc983e582a9b49b16fae6fbfca77e7c5e52203257e2f266ac129dda7f",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 433,
-        "bytes": 1937433,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 433,
-        "files": 433,
-        "formal_source_files": 433,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-72da820b1aad"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-d17c627f964a.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "v1/merely-true/Atlas/@subtrees/1"
-      },
-      "snapshot_sha256": "3dd253cb3511382e93b58a00f09646467d729d65dbc1a1b82d2da015406dea1a",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 82,
-        "bytes": 1166717,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 82,
-        "files": 82,
-        "formal_source_files": 82,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-d17c627f964a"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-a73684170f7d.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 2,
-        "value": "v1/merely-true/Atlas/@subtrees/2"
-      },
-      "snapshot_sha256": "79b1c1eb02e84b48d66318e78ab18f4296d73e33f552f928dea28d99d6677d0c",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 83,
-        "bytes": 365554,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 83,
-        "files": 83,
-        "formal_source_files": 83,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-a73684170f7d"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-42bcc6fa52c7.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 2,
-        "value": "v1/merely-true/Atlas/@subtrees/3"
-      },
-      "snapshot_sha256": "4c19207404ae8ea65173be5f62e4fe2e561d485f2bd15cf3865f8bf8d5c93ebf",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 178,
-        "bytes": 1303201,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 178,
-        "files": 178,
-        "formal_source_files": 178,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-42bcc6fa52c7"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-8c759a80729b.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 3,
-        "value": "v1/merely-true/Atlas/@subtrees/4"
-      },
-      "snapshot_sha256": "f527b3bcfef844f053cd8339afcffbb3eadc323f6418c39c8b6131d7cd9bf92d",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 308,
-        "bytes": 2806168,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 308,
-        "files": 308,
-        "formal_source_files": 308,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-8c759a80729b"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-a1d9b8e9c9e1.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 2,
-        "value": "v1/merely-true/Atlas/@subtrees/6"
-      },
-      "snapshot_sha256": "04be9217254ca1a3793198643462bc44b6ca0dbca0d807f10cfef161f070bd42",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 45,
-        "bytes": 576933,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 45,
-        "files": 45,
-        "formal_source_files": 45,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-a1d9b8e9c9e1"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-21c4b832dcc3.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "v1/merely-true/Atlas/@subtrees/7"
-      },
-      "snapshot_sha256": "b60d935cf1f5c8bbe347a41c2d3bb04f5c49582dfde726575df9cea432ca3b8e",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 58,
-        "bytes": 808327,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 58,
-        "files": 58,
-        "formal_source_files": 58,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-21c4b832dcc3"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-2b4faac7c979.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 2,
-        "value": "v1/merely-true/Atlas/@subtrees/8"
-      },
-      "snapshot_sha256": "92f23fac300f10800b4278fa3482fba9198248a0d9c7ef86ca535ab268a01e96",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 197,
-        "bytes": 1684323,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 197,
-        "files": 197,
-        "formal_source_files": 197,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-2b4faac7c979"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-75021e74bda1.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 3,
-        "value": "v1/merely-true/Atlas/@subtrees/9"
-      },
-      "snapshot_sha256": "55f02461e4bc05e70d1a3f466fc800c1e9af7fc28bdfc64759964203e77b9311",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 393,
-        "bytes": 3486308,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 393,
-        "files": 393,
-        "formal_source_files": 393,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-75021e74bda1"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-49f7920c7011.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 2,
-        "value": "v1/merely-true/Atlas/@subtrees/b"
-      },
-      "snapshot_sha256": "2dcac135aae127c632c60150df6cacd359a40ab46c7aa3ff6d2df7dea6756984",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 47,
-        "bytes": 647227,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 47,
-        "files": 47,
-        "formal_source_files": 47,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-49f7920c7011"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-7fbbffce6dc3.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 3,
-        "value": "v1/merely-true/Atlas/@subtrees/c"
-      },
-      "snapshot_sha256": "b0417a270e6531c331f98fd1635f522e77ad8c0c509f190ce24e2852208d0e2c",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 109,
-        "bytes": 832372,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 109,
-        "files": 109,
-        "formal_source_files": 109,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-7fbbffce6dc3"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-d0020030e6c3.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "v1/merely-true/Atlas/@subtrees/d"
-      },
-      "snapshot_sha256": "4a63b409022f5687193a87ffaf617eeb5d21b3884ac788db06e148497ff2252f",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 40,
-        "bytes": 847374,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 40,
-        "files": 40,
-        "formal_source_files": 40,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-d0020030e6c3"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-fa5d8fbc2d7c.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "v1/merely-true/Atlas/@subtrees/e"
-      },
-      "snapshot_sha256": "6ddd9d9c686d40f34bda292cee3a92087ced18b385fdb81b6e20a7ace473e812",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 120,
-        "bytes": 1653060,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 120,
-        "files": 120,
-        "formal_source_files": 120,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-fa5d8fbc2d7c"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/facebookresearch__atlas-lean/RRU-718ebca91205.jsonl",
-      "scope": {
-        "kind": "subtree-bucket",
-        "root_count": 1,
-        "value": "v1/merely-true/Atlas/@subtrees/f"
-      },
-      "snapshot_sha256": "032e7af042e93c23df275c958f626d6d5d368983b46f2046fd7ff9fa97266bad",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 146,
-        "bytes": 1898015,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 146,
-        "files": 146,
-        "formal_source_files": 146,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-718ebca91205"
     }
   ]
 }
