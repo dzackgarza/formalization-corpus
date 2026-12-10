@@ -9,7 +9,7 @@ import unicodedata
 from contextlib import closing
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 
 from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel
@@ -110,8 +110,24 @@ def resolve_endpoints(ends, provider, revision, path):
                     r"L[0-9]+(?:-L[0-9]+)?", fragment
                 ):
                     source_url += "#" + fragment
-        elif relative:
+        elif relative or re.match(
+            r"https://(?:doi\.org/|stacks\.math\.columbia\.edu/tag/|kerodon\.net/tag/)",
+            uri,
+        ):
             source_url = uri
+        elif re.match(
+            r"https://(?:[\w-]+\.github\.io/|github\.com/[\w.-]+/[\w.-]+/blob/[0-9a-f]{40}/)",
+            uri,
+        ):
+            source_url = uri
+        if source_url and not repo:
+            fragment = location.get("fragment")
+            if isinstance(fragment, str) and fragment:
+                source_url = (
+                    source_url.split("#")[0] + "#" + quote(fragment, safe="-_.~")
+                )
+            elif end["type"] == "pdf" and isinstance(location.get("page"), int):
+                source_url = source_url.split("#")[0] + "#page=" + str(location["page"])
         resolved.append(
             ResolvedEndpoint(uri=uri, version=version, source_url=source_url)
         )

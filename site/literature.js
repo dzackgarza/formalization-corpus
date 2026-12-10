@@ -32,7 +32,7 @@
               end.uri, end.version, end.role].filter(Boolean).join(' · '));
             const target = hit.endpoints?.[side]?.[index];
             if (target?.source_url?.startsWith('https://')) {
-              const link = element('a', 'Open pinned source');
+              const link = element('a', 'Open source');
               link.href = target.source_url;
               row.append(' ', link);
             }
@@ -44,7 +44,7 @@
                 form.reset();
                 form.elements.declaration.value = declaration;
                 form.elements.repository.value = end.uri || '';
-                form.elements.revision.value = end.version || '';
+                form.elements.revision.value = target?.version || end.version || '';
                 form.requestSubmit();
               };
               row.append(' ', reverse);
