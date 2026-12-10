@@ -59,10 +59,25 @@ def resolve_endpoints(ends, provider, revision, path):
         source_url = None
         location = end.get("location", {})
         repo = re.fullmatch(r"https://github.com/([\w.-]+/[\w.-]+?)(?:\.git)?/?", uri)
+        arxiv = re.fullmatch(
+            r"https?://arxiv\.org/(?:pdf|abs)/([^?#]+?)(v[1-9][0-9]*)(?:\.pdf)?", uri
+        )
+        if arxiv:
+            version = version or arxiv[2]
+            source_url = uri
         if version and repo and re.fullmatch(r"[A-Za-z0-9_.-]+", version):
             module = location.get("module", "")
             file = location.get("path")
-            if end["type"] == "lean" and isinstance(module, str) and module:
+            root_modules = {
+                "leanprover-community/mathlib4",
+                "google-deepmind/formal-papers",
+            }
+            if (
+                repo[1] in root_modules
+                and end["type"] == "lean"
+                and isinstance(module, str)
+                and module
+            ):
                 file = module.replace(".", "/") + ".lean"
             if (
                 isinstance(file, str)
@@ -72,6 +87,22 @@ def resolve_endpoints(ends, provider, revision, path):
                 source_url = f"https://github.com/{repo[1]}/blob/{version}/{file}"
                 if isinstance(location.get("lines"), list) and location["lines"]:
                     source_url += "#L" + str(location["lines"][0])
+            overlay = end.get("extensions", {}).get(
+                "org.mathlib-initiative.formal-companion.overlay", {}
+            )
+            destination = (
+                overlay.get("destination", {}) if isinstance(overlay, dict) else {}
+            )
+            href = destination.get("href") if isinstance(destination, dict) else None
+            if isinstance(href, str) and href.startswith(
+                f"https://github.com/{repo[1]}/blob/{version}/"
+            ):
+                source_url = href
+                fragment = destination.get("fragment", "")
+                if isinstance(fragment, str) and re.fullmatch(
+                    r"L[0-9]+(?:-L[0-9]+)?", fragment
+                ):
+                    source_url += "#" + fragment
         elif relative:
             source_url = uri
         resolved.append(
