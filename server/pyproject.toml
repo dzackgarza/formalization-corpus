@@ -6,6 +6,7 @@ requires-python = ">=3.12"
 dependencies = [
   "fastapi>=0.116,<1",
   "httpx>=0.28,<1",
+  "literature-links",
   "uvicorn[standard]>=0.35,<1",
 ]
 
@@ -23,3 +24,6 @@ dev = [
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.uv.sources]
+literature-links = { git = "https://github.com/mathlib-initiative/literature-links", rev = "e7eeafb823eb3bc64a8ab2077cd3569f572d459f" }

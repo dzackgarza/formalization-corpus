@@ -14,6 +14,7 @@ from uuid import uuid4
 
 import httpx
 from fastapi import FastAPI, Request
+from .literature import router as literature_router
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, Response
@@ -347,6 +348,7 @@ def create_app(
             },
         ],
     )
+    app.include_router(literature_router)
     app.add_middleware(
         CORSMiddleware,
         allow_origins=["*"],

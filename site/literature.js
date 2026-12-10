@@ -1,0 +1,61 @@
+(() => {
+  const form = document.querySelector('#literature-form');
+  const results = document.querySelector('#literature-results');
+  const status = document.querySelector('#literature-status');
+  const more = document.querySelector('#literature-more');
+  let params, next, request;
+  function element(tag, text) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    return node;
+  }
+  async function load() {
+    request?.abort();
+    const controller = request = new AbortController();
+    more.hidden = true;
+    status.textContent = 'Searching…';
+    try {
+      const url = new URL('literature', new URL(API, location.href));
+      url.search = params.toString();
+      url.searchParams.set('offset', next);
+      const response = await fetch(url, {signal: controller.signal});
+      if (!response.ok) throw new Error('Lookup failed (' + response.status + ')');
+      const page = await response.json();
+      for (const hit of page.results) {
+        const item = element('article', '');
+        const annotation = hit.annotation;
+        item.append(element('h3', annotation.id || annotation.kind || 'Correspondence'));
+        for (const side of ['subject', 'object']) {
+          const list = element('ul', '');
+          for (const end of annotation[side] || []) {
+            const row = element('li', [end.title || end.citation?.title, end.location?.declaration,
+              end.uri, end.version, end.role].filter(Boolean).join(' · '));
+            list.append(row);
+          }
+          if (list.children.length) item.append(element('strong', side), list);
+        }
+        item.append(element('p', [annotation.relation, annotation.status, annotation.note].filter(Boolean).join(' · ')));
+        const origin = element('a', hit.provider + ' · ' + hit.path + (hit.line ? '#' + hit.line : ''));
+        origin.href = hit.origin + (hit.origin.includes('/blob/') && hit.line ? '#L' + hit.line : '');
+        const details = element('details', '');
+        details.append(element('summary', 'Full annotation and provenance'), element('pre', JSON.stringify(hit, null, 2)));
+        item.append(origin, details);
+        results.append(item);
+      }
+      next = page.next_offset;
+      more.hidden = next === null;
+      status.textContent = results.children.length ? results.children.length + ' correspondences shown' : 'No correspondence found.';
+    } catch (error) {
+      if (!controller.signal.aborted) status.textContent = error.message;
+    }
+  }
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    params = new URLSearchParams([...new FormData(form)].filter(([, value]) => value.trim()));
+    if (!params.size) { status.textContent = 'Enter a work, locator, or declaration.'; return; }
+    next = 0;
+    results.replaceChildren();
+    load();
+  });
+  more.onclick = load;
+})();

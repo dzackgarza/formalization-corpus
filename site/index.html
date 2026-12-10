@@ -86,6 +86,21 @@
 	</section>
 
 	<section class="search-results" id="results" aria-label="Search results"></section>
+<section aria-labelledby="literature-heading">
+  <h2 id="literature-heading">Literature and declarations</h2>
+  <form id="literature-form" class="advanced-search-grid">
+    <label>Work identifier or title<input name="work" placeholder="DOI, ISBN, arXiv ID or bibliography key"></label>
+    <label>Result or locator<input name="locator" placeholder="Theorem 2.1"></label>
+    <label>Edition or source version<input name="version"></label>
+    <label>Repository<input name="repository" placeholder="leanprover-community/mathlib4"></label>
+    <label>Declaration<input name="declaration" spellcheck="false"></label>
+    <label>Repository revision<input name="revision"></label>
+    <button type="submit">Look up correspondence</button>
+  </form>
+  <p id="literature-status" role="status"></p>
+  <div id="literature-results"></div>
+  <button type="button" id="literature-more" hidden>More results</button>
+</section>
 </main>
 
 	<footer class="site-footer">
@@ -509,5 +524,6 @@ Promise.all([
 	fromHash();
 });
 </script>
+<script src="./literature.js"></script>
 </body>
 </html>
