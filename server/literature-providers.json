@@ -29,5 +29,60 @@
     "sparse": [
       "/annotations/"
     ]
+  },
+  {
+    "repository": "Deicyde/ternary-goldbach-companion",
+    "revision": "58f873d2d64bcc21de2ae0dc73b36f5eb6521c57",
+    "include": [
+      "book/annotations/*.json",
+      "book/annotations/*.jsonl",
+      "paper-2013/annotations/*.json",
+      "paper-2013/annotations/*.jsonl"
+    ],
+    "sparse": [
+      "**/_defaults.json",
+      "/book/annotations/",
+      "/paper-2013/annotations/"
+    ],
+    "registry": "https://github.com/Deicyde/formal-companions/blob/4f6920dd61e8eb6e216e85cffdd60b5368e4c767/companions.json"
+  },
+  {
+    "repository": "Deicyde/yang-mills-companion",
+    "revision": "1f5330a426ec5efbdce0199173dc49017ef9d813",
+    "include": [
+      "manuscript/annotations/*.json",
+      "manuscript/annotations/*.jsonl"
+    ],
+    "sparse": [
+      "**/_defaults.json",
+      "/manuscript/annotations/"
+    ],
+    "registry": "https://github.com/Deicyde/formal-companions/blob/4f6920dd61e8eb6e216e85cffdd60b5368e4c767/companions.json"
+  },
+  {
+    "repository": "Deicyde/diophantine-z-q",
+    "revision": "dfc6804f30bb08ec33abefeca76cba33405b8984",
+    "include": [
+      "docs/companion/manuscript/annotations/*.json",
+      "docs/companion/manuscript/annotations/*.jsonl"
+    ],
+    "sparse": [
+      "**/_defaults.json",
+      "/docs/companion/manuscript/annotations/"
+    ],
+    "registry": "https://github.com/Deicyde/formal-companions/blob/4f6920dd61e8eb6e216e85cffdd60b5368e4c767/companions.json"
+  },
+  {
+    "repository": "mathlib-initiative/navier-stokes-companion",
+    "revision": "7808dd8cd4de9c77e2030b3a498dd0a93435b749",
+    "include": [
+      "annotations/*.json",
+      "annotations/*.jsonl"
+    ],
+    "sparse": [
+      "**/_defaults.json",
+      "/annotations/"
+    ],
+    "registry": "https://github.com/Deicyde/formal-companions/blob/4f6920dd61e8eb6e216e85cffdd60b5368e4c767/companions.json"
   }
 ]
