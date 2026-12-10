@@ -4,12 +4,16 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import hashlib
 import json
+import sys
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 GOLD = Path(__file__).with_name("gold.json")
 HOST = "https://formalization-corpus.dzackgarza.com"
+ROOT = GOLD.resolve().parents[2]
+sys.path.insert(0, str(ROOT / "evaluation/search"))
+from provenance import repository_state
 
 
 def fetch(url, body=None):
@@ -31,7 +35,9 @@ def measure(case, code_host, literature_host):
         for repo, path, _ in targets)]
     annotation_ranks = []
     for i, hit in enumerate(assertions, 1):
-        for end in hit["annotation"]["object"]:
+        for end, resolved in zip(hit["annotation"]["object"], hit["endpoints"]["object"], strict=True):
+            if resolved["version"] != case["target_revision"]:
+                continue
             repo = end.get("uri", "").removeprefix("https://github.com/").removesuffix(".git")
             declaration = end.get("location", {}).get("declaration")
             if any(repo == owner and declaration == name for owner, _, name in targets):
@@ -52,9 +58,16 @@ if __name__ == "__main__":
     parser.add_argument("--literature-host", default=HOST)
     args = parser.parse_args()
     cases = json.loads(GOLD.read_text())
+    state = repository_state(ROOT)
+    repos = fetch(args.code_host + "/api/list", {"Q": ""})["List"]["Repos"]
+    shards = sorted((r["Repository"]["Name"], r["IndexMetadata"]["ID"], r["IndexMetadata"]["IndexTime"]) for r in repos)
     with ThreadPoolExecutor(max_workers=2) as pool:
         results = list(pool.map(lambda case: measure(case, args.code_host, args.literature_host), cases))
     print(json.dumps({
+        "variant": "pinned-literature-vs-code",
+        "repository_state": state, "corpus_git_commit": state["commit"],
+        "index": {"sources": len(shards), "shard_metadata_sha256": hashlib.sha256(json.dumps(shards).encode()).hexdigest()},
+        "metrics": {"owner_hit@10": sum(r["literature_rank"] is not None for r in results) / len(results)},
         "created_at": datetime.now(timezone.utc).isoformat(),
         "gold_sha256": hashlib.sha256(GOLD.read_bytes()).hexdigest(),
         "code_host": args.code_host, "literature_host": args.literature_host,
