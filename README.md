@@ -177,7 +177,10 @@ returns the matching lines rather than bare filenames, `NumContextLines` adds
 context, and `Whole` returns each file in full. `/api/list` enumerates indexed
 sources.
 
-Add a source by adding one row to `sources.tsv`. Add or update a `SOURCES.md`
+A source is added as one row of `sources.tsv`, but the commit and push gates
+refuse the row until the source has a campaign catalogue entry, a filter-state
+snapshot entry and a published shard, so admission currently needs the
+single-source intake before the push (issue #5). Add or update a `SOURCES.md`
 entry only when a human topic annotation or reference note is useful.
 `proof_assistant` determines
 which source extensions are materialized; `sync_group` controls refresh cadence
