@@ -36,7 +36,7 @@
               link.href = target.source_url;
               row.append(' ', link);
             }
-            const declaration = end.location?.declaration;
+            const declaration = end.location?.declaration || end.location?.identity;
             if (declaration) {
               const reverse = element('button', 'Find passages for this declaration');
               reverse.type = 'button';
@@ -51,9 +51,12 @@
             }
             list.append(row);
           }
-          if (list.children.length) item.append(element('strong', side), list);
+          if (list.children.length) item.append(element('strong', side === 'subject' ? 'Source' : 'Target'), list);
+          else if (side === 'object') item.append(element('p', 'No target linked by this provider.'));
         }
-        item.append(element('p', [annotation.relation, annotation.status, annotation.note].filter(Boolean).join(' · ')));
+        const relation = annotation.relation === 'noMatch' ? 'Provider reports checked absence' : annotation.relation;
+        item.append(element('p', [relation, annotation.status, annotation.note].filter(Boolean).join(' · ')));
+        if (hit.verification === 'not_independently_verified') item.append(element('p', 'Independent verification unrecorded.'));
         const origin = element('a', hit.provider + ' · ' + hit.path + (hit.line ? '#' + hit.line : ''));
         origin.href = hit.origin + (hit.origin.includes('/blob/') && hit.line ? '#L' + hit.line : '');
         const details = element('details', '');

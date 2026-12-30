@@ -35,6 +35,44 @@ CREATE VIEW IF NOT EXISTS term AS SELECT o.endpoint,t.field,t.value FROM occurre
 """
 
 
+def prepare_database(db):
+    """Convert the original text index atomically before refreshing providers."""
+    legacy = db.execute("SELECT type FROM sqlite_schema WHERE name='term'").fetchone()
+    if legacy != ("table",):
+        db.executescript(SCHEMA)
+        return
+    db.execute("PRAGMA journal_mode=WAL")
+    db.execute("PRAGMA foreign_keys=ON")
+    db.create_function(
+        "deflate", 1, lambda value: zlib.compress(value.encode(), 3), deterministic=True
+    )
+    with db:
+        db.execute("BEGIN IMMEDIATE")
+        # A concurrent worker may have migrated the same file while we waited.
+        if db.execute(
+            "SELECT type FROM sqlite_schema WHERE name='term'"
+        ).fetchone() != ("table",):
+            return
+        db.execute("ALTER TABLE term RENAME TO old_term")
+        for statement in SCHEMA.split(";"):
+            if statement.strip() and not statement.strip().startswith("PRAGMA"):
+                db.execute(statement)
+        db.execute(
+            "INSERT INTO token(field,value) SELECT DISTINCT field,value FROM old_term"
+        )
+        db.execute(
+            "INSERT INTO occurrence SELECT old.endpoint,t.id FROM old_term old "
+            "JOIN token t ON t.field=old.field AND t.value=old.value"
+        )
+        db.execute("DROP TABLE old_term")
+        db.execute(
+            "UPDATE record SET annotation=deflate(annotation) WHERE typeof(annotation)='text'"
+        )
+        db.execute("DELETE FROM snapshot")
+    db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+    db.execute("VACUUM")
+
+
 def values(item):
     if isinstance(item, list):
         for value in item:
@@ -80,15 +118,27 @@ def terms(end, provider, revision):
     ):
         if version:
             yield "version", version
-    for field in ("declaration", "qualifiedName", "qualified_name", "symbol", "module"):
+    for field in (
+        "declaration",
+        "qualifiedName",
+        "qualified_name",
+        "symbol",
+        "module",
+        "identity",
+    ):
         if loc.get(field):
             yield "declaration", loc[field]
-    if uri.startswith("https://github.com/"):
-        repo = uri.split("github.com/", 1)[1].removesuffix(".git").strip("/")
+    match = re.match(r"^https://github\.com/([\w.-]+/[\w.-]+?)(?:\.git)?(?:/|$)", uri)
+    if match:
+        repo = match[1]
         yield "repository", repo
+        yield "repository", "https://github.com/" + repo
         yield "repository", uri
+        blob = re.match(r"/blob/([0-9a-f]{40})/", uri[match.end(1) :])
         if end.get("version"):
             yield "revision", end["version"]
+        elif blob:
+            yield "revision", blob[1]
         elif repo.casefold() == provider.casefold():
             yield "revision", revision
 
@@ -182,8 +232,9 @@ def main():
     args = parser.parse_args()
     args.database.parent.mkdir(parents=True, exist_ok=True)
     with closing(sqlite3.connect(args.database, timeout=120)) as db:
-        db.executescript(SCHEMA)
-        for spec in json.loads(args.manifest.read_text()):
+        prepare_database(db)
+        providers = json.loads(args.manifest.read_text())
+        for spec in providers:
             repo, rev = spec["repository"], spec["revision"]
             if not re.fullmatch(r"[\w.-]+/[\w.-]+", repo) or not re.fullmatch(
                 "[0-9a-f]{40}", rev
@@ -191,7 +242,7 @@ def main():
                 raise ValueError(f"Invalid provider coordinates: {repo}@{rev}")
             fingerprint = hashlib.sha256(
                 json.dumps(
-                    {"index_format": 2, "provider": spec}, sort_keys=True
+                    {"index_format": 3, "provider": spec}, sort_keys=True
                 ).encode()
             ).hexdigest()
             if db.execute(
@@ -229,6 +280,22 @@ def main():
                     "INSERT OR REPLACE INTO snapshot VALUES(?,?)", (repo, fingerprint)
                 )
             db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+        configured = {spec["repository"] for spec in providers}
+        removed = {
+            row[0] for row in db.execute("SELECT provider FROM snapshot")
+        } - configured
+        if removed:
+            with db:
+                db.executemany(
+                    "DELETE FROM record WHERE provider=?", ((repo,) for repo in removed)
+                )
+                db.executemany(
+                    "DELETE FROM snapshot WHERE provider=?",
+                    ((repo,) for repo in removed),
+                )
+                db.execute(
+                    "DELETE FROM token WHERE NOT EXISTS (SELECT 1 FROM occurrence WHERE occurrence.token=token.id)"
+                )
 
 
 if __name__ == "__main__":
