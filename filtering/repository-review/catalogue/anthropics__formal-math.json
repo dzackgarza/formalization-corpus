@@ -1,0 +1,484 @@
+{
+  "directory": "anthropics__formal-math",
+  "discovered_via": "github-search",
+  "proof_assistant": "lean",
+  "repository": "anthropics__formal-math",
+  "schema_version": 1,
+  "source_revision": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "source_snapshot_sha256": "bd11ae60ba351454f5b491b715e8b6e2c75d01bce16bd1d5607515defae2e515",
+  "sync_group": "routine",
+  "totals": {
+    "auxiliary_only": 1,
+    "baseline_primary_retained": 6480,
+    "bytes": 71465191,
+    "current_primary_excluded": 0,
+    "current_primary_retained": 6480,
+    "files": 6483,
+    "formal_source_files": 6480,
+    "unindexed_nonformal": 2
+  },
+  "transport": "git",
+  "url": "https://github.com/anthropics/formal-math",
+  "work_units": [
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-64b5800ee124.jsonl",
+      "scope": {
+        "kind": "file-bucket",
+        "root_count": 3,
+        "value": "./@files/all"
+      },
+      "snapshot_sha256": "46fd4cb40339e22676545101938bc1a6578650c14913d737ebf81958d640dd52",
+      "stats": {
+        "auxiliary_only": 1,
+        "baseline_primary_retained": 0,
+        "bytes": 17059,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 0,
+        "files": 3,
+        "formal_source_files": 0,
+        "unindexed_nonformal": 2
+      },
+      "unit_id": "RRU-64b5800ee124"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-d2de733640fb.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/0"
+      },
+      "snapshot_sha256": "bd7f70591e3c55ea077029212027592b0c7fa02e2dcdf9b565bc25a477fab645",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 16,
+        "bytes": 185523,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 16,
+        "files": 16,
+        "formal_source_files": 16,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-d2de733640fb"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-73059daedc07.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/3"
+      },
+      "snapshot_sha256": "c29a36b76e3e3d5fd37c049c0b2ede26a50d4f60553335250a06e5c2629ec0e9",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 326,
+        "bytes": 5380311,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 326,
+        "files": 326,
+        "formal_source_files": 326,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-73059daedc07"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-7920f33bdc13.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/6"
+      },
+      "snapshot_sha256": "4c710f0d22efc1f780c619d027135885abf3236b997b466cfdc97061ee619c30",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 324,
+        "bytes": 3427196,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 324,
+        "files": 324,
+        "formal_source_files": 324,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-7920f33bdc13"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-9837d06acb91.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/8"
+      },
+      "snapshot_sha256": "6ff664093aaba58cefb5ab45329685e3bc9f1b3df79caab4f1b7f77f0b3035d0",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 434,
+        "bytes": 5011138,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 434,
+        "files": 434,
+        "formal_source_files": 434,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-9837d06acb91"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-6bf14029f2c9.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/c"
+      },
+      "snapshot_sha256": "d70146f6c2aaaafed755f9d088dcece6147619d0b7906a0cf4768aa221b5dc24",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1052,
+        "bytes": 8223990,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1052,
+        "files": 1052,
+        "formal_source_files": 1052,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-6bf14029f2c9"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-fdb923dfae6b.jsonl",
+      "scope": {
+        "kind": "file-bucket",
+        "root_count": 4,
+        "value": "lattices/@files/all"
+      },
+      "snapshot_sha256": "816c80b4b4be161daa5c23b7802b0316d6d398e64cec9f278cfc84fe2f428f14",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 4,
+        "bytes": 1965,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 4,
+        "files": 4,
+        "formal_source_files": 4,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-fdb923dfae6b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-3f7bda57d72c.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 7,
+        "value": "lattices/@subtrees/all"
+      },
+      "snapshot_sha256": "929caf5e38db93bb0ed46739e5e4b4e005b24de8b10d000958596e6e03dacc12",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 206,
+        "bytes": 1266276,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 206,
+        "files": 206,
+        "formal_source_files": 206,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-3f7bda57d72c"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-ed25e5d5fe1a.jsonl",
+      "scope": {
+        "kind": "file-bucket",
+        "root_count": 6,
+        "value": "lattices/proof/@files/all"
+      },
+      "snapshot_sha256": "9ed0ed4e5153fa6fc86d3e8cf09fe5263afce14efad57f7fdbad5ec0cc036a23",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 6,
+        "bytes": 4050,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 6,
+        "files": 6,
+        "formal_source_files": 6,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-ed25e5d5fe1a"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-4b6b007324f7.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 5,
+        "value": "lattices/proof/@subtrees/all"
+      },
+      "snapshot_sha256": "3aa9caaa603429aa04a32f587820be270b0f9bd81572a6c33673c6a883d274c5",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 925,
+        "bytes": 5900743,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 925,
+        "files": 925,
+        "formal_source_files": 925,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-4b6b007324f7"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-1932c79d529b.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 5,
+        "value": "lattices/proof/QL/@subtrees/0"
+      },
+      "snapshot_sha256": "d4eae2b27f1b34cbdf9dfaaa897b331487337602e835ddc77364080d38d5e083",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 230,
+        "bytes": 3120111,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 230,
+        "files": 230,
+        "formal_source_files": 230,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-1932c79d529b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-c19233cce8fc.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "lattices/proof/QL/@subtrees/1"
+      },
+      "snapshot_sha256": "7a37940ddc62bfecce6b6b9a84a7482b6f0305e7750f32bac0241ea0dc00203d",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 787,
+        "bytes": 15469432,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 787,
+        "files": 787,
+        "formal_source_files": 787,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-c19233cce8fc"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-8e5e1021bb82.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "lattices/proof/QL/@subtrees/2"
+      },
+      "snapshot_sha256": "3a2f2184370c7b6cc5dac0f3d1db24c491d8fbbb5084152d4da733ad89f85339",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 71,
+        "bytes": 411868,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 71,
+        "files": 71,
+        "formal_source_files": 71,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-8e5e1021bb82"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-6ec7cf89a04e.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 4,
+        "value": "lattices/proof/QL/@subtrees/4"
+      },
+      "snapshot_sha256": "85af53560f054c61501ef359843f323fdd2e2ba256d1fe7f87c347e22c8c4959",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 387,
+        "bytes": 4240948,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 387,
+        "files": 387,
+        "formal_source_files": 387,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-6ec7cf89a04e"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-ec2fe858ef0d.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "lattices/proof/QL/@subtrees/5"
+      },
+      "snapshot_sha256": "29d6c34c72ef6ee4b3bdb36c6f8120f9a01e185271749731cb84e236e82083a9",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 170,
+        "bytes": 1642545,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 170,
+        "files": 170,
+        "formal_source_files": 170,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-ec2fe858ef0d"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-4c186fe5c63b.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "lattices/proof/QL/@subtrees/7"
+      },
+      "snapshot_sha256": "91d490df90adf8b6bf34e36aa5cf87d508426ffba4f29e447c602257ee300643",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 256,
+        "bytes": 2208046,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 256,
+        "files": 256,
+        "formal_source_files": 256,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-4c186fe5c63b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-00d2716e4610.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "lattices/proof/QL/@subtrees/8"
+      },
+      "snapshot_sha256": "c4b8acaecf5686fee1a44eae387f2e1a2b912a07a8607600feefa149c29f0e6b",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 15,
+        "bytes": 54995,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 15,
+        "files": 15,
+        "formal_source_files": 15,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-00d2716e4610"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-e0425a996ba6.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "lattices/proof/QL/@subtrees/9"
+      },
+      "snapshot_sha256": "56f563ee7dbc89588c30105c934ede8f8ba14efeb0a95b3916b632f9ccba4b97",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 91,
+        "bytes": 700630,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 91,
+        "files": 91,
+        "formal_source_files": 91,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-e0425a996ba6"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-1416d02b3750.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "lattices/proof/QL/@subtrees/b"
+      },
+      "snapshot_sha256": "d5149bdb9a272b45601bca7e12b36a58e84e5eced736244c2ad16a48de559b95",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 480,
+        "bytes": 9234570,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 480,
+        "files": 480,
+        "formal_source_files": 480,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-1416d02b3750"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-fcf22ec65453.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "lattices/proof/QL/@subtrees/c"
+      },
+      "snapshot_sha256": "4c3c4fdc46110e4505823a2082688d334911b09df459e7df1f7e48476045f134",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 66,
+        "bytes": 455420,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 66,
+        "files": 66,
+        "formal_source_files": 66,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-fcf22ec65453"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-bf1d2e3dca11.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "lattices/proof/QL/@subtrees/d"
+      },
+      "snapshot_sha256": "d433346180458787295e97dd96672dff1cbc113f1dcea0836fefdd89176b7ffc",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 192,
+        "bytes": 1808621,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 192,
+        "files": 192,
+        "formal_source_files": 192,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-bf1d2e3dca11"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-272e27988bf8.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 4,
+        "value": "lattices/proof/QL/@subtrees/e"
+      },
+      "snapshot_sha256": "f6446a4dbbc18058dad7ee756bed3c3961b6798cb948bacf192db656933b7542",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 158,
+        "bytes": 709981,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 158,
+        "files": 158,
+        "formal_source_files": 158,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-272e27988bf8"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/anthropics__formal-math/RRU-938899d60002.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 4,
+        "value": "lattices/proof/QL/@subtrees/f"
+      },
+      "snapshot_sha256": "1660611148412108738df0225f0f5d63acfa20efabf342639dac8cb4b68d4afc",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 284,
+        "bytes": 1989773,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 284,
+        "files": 284,
+        "formal_source_files": 284,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-938899d60002"
+    }
+  ]
+}
