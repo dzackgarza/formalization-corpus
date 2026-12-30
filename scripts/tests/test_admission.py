@@ -54,6 +54,8 @@ class Corpus:
         shutil.copy2(ROOT / "filtering" / "decision-catalog.json", review.parent)
         for name in ("catalogue.jsonl", "retired-sources.jsonl", "batches.jsonl"):
             (review / name).write_text("")
+        (review.parent / "ledger").mkdir()
+        (review.parent / "ledger" / "index.jsonl").write_text("")
         (review.parent / "current").mkdir()
         (review.parent / "current" / "000001.jsonl").write_text("")
         (review.parent / "snapshot.json").write_text('{"source_revisions": {}}\n')
@@ -110,7 +112,10 @@ def row(url: str, name: str, assistant: str = "lean") -> str:
 
 
 @pytest.fixture
-def corpus(tmp_path: pathlib.Path) -> Corpus:
+def corpus(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> Corpus:
+    for key in subprocess.check_output(["git", "rev-parse", "--local-env-vars"], text=True).splitlines():
+        monkeypatch.delenv(key, raising=False)
+    monkeypatch.setenv("GIT_CONFIG_GLOBAL", os.devnull)
     return Corpus(tmp_path)
 
 

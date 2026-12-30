@@ -281,7 +281,7 @@ important reminder that benchmark gains do not certify a hard filter as
 recall-safe: the correct repair was to separate retrieval eligibility from
 ranking.  The immutable measurements and superseding decisions are recorded in
 `ledger.jsonl`; individual file-level decisions and reversions are in
-the ordered `filtering/ledger/*.jsonl` shards.
+the SQLite ledger indexed by `filtering/ledger/index.jsonl`.
 
 A subsequent ACL2 audit invalidated the remaining `.sys` exclusion as well.
 `FD-014` excluded 9,359 nonempty `*@useless-runes.lsp` certification reports as

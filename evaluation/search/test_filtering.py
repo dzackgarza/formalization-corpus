@@ -144,34 +144,27 @@ class FilteringTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 list(filtering_lib.filter_state_bytes(path))
 
-    def test_filter_ledger_shards_preserve_append_order_and_roll_over(self) -> None:
+    def test_filter_ledger_sqlite_preserves_replay_and_rejects_corruption(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = pathlib.Path(directory)
-            saved = (
-                filtering_lib.LEDGER_DIR,
-                filtering_lib.LEGACY_LEDGER,
-                filtering_lib.LEDGER_SHARD_MAX_BYTES,
-            )
-            filtering_lib.LEDGER_DIR = root / "ledger"
-            filtering_lib.LEGACY_LEDGER = root / "ledger.jsonl"
-            filtering_lib.LEDGER_SHARD_MAX_BYTES = 50
-            try:
-                events = [
-                    {"n": 1, "payload": "a" * 15},
-                    {"n": 2, "payload": "b" * 15},
-                    {"n": 3, "payload": "c" * 15},
-                ]
-                filtering_lib.append_filter_ledger(events)
+            ledger = root / "ledger"
+            with patch.object(filtering_lib, "LEDGER_DIR", ledger), patch.object(
+                filtering_lib, "LEGACY_LEDGER", root / "ledger.jsonl"
+            ), patch.object(filtering_lib, "LEDGER_SHARD_MAX_BYTES", 50):
+                events = [{"n": n, "payload": "x" * 15} for n in range(3)]
+                filtering_lib.append_filter_ledger(events[:2])
+                index = ledger / "index.jsonl"
+                first = index.read_bytes()
+                filtering_lib.append_filter_ledger(events[2:])
+                self.assertTrue(index.read_bytes().startswith(first))
                 self.assertEqual(filtering_lib.load_filter_ledger(), events)
-                shards = filtering_lib.filter_ledger_paths()
-                self.assertGreater(len(shards), 1)
-                self.assertEqual(shards, sorted(shards))
-            finally:
-                (
-                    filtering_lib.LEDGER_DIR,
-                    filtering_lib.LEGACY_LEDGER,
-                    filtering_lib.LEDGER_SHARD_MAX_BYTES,
-                ) = saved
+                with self.assertRaises(ValueError):
+                    filtering_lib.append_filter_ledger([{"oversize": "x" * 100}])
+                index.write_bytes(first)
+                self.assertEqual(filtering_lib.load_filter_ledger(), events[:2])
+                index.write_bytes(first.replace(b'"events": 2', b'"events": 3'))
+                with self.assertRaisesRegex(ValueError, "corrupt"):
+                    filtering_lib.load_filter_ledger()
 
     def test_filter_ledger_refuses_to_append_to_legacy_monolith(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

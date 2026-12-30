@@ -232,7 +232,7 @@ without splitting the inventory into multiple files.
   Lean import-only modules are excluded under the stable `FILTER-###` policies;
   source checkouts are unchanged. README/import-navigation material has its own
   auxiliary index. Every file-level decision and its evidence is recorded in
-  `filtering/ledger.jsonl`.
+  the SQLite ledger indexed by `filtering/ledger/index.jsonl`.
 - **Exact duplicates keep provenance.** Byte-identical formal files remain
   individually addressable by source/path, but duplicate returned hits are
   collapsed by the API and all exact-content aliases are attached to the retained

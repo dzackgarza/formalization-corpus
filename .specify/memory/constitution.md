@@ -56,7 +56,7 @@ Filtering follows the `FILTER-###` policies of [CT] and the decision guide [CF].
 without replacing them: source membership, storage, index eligibility and rank are separate
 (FILTER-003); hard exclusion needs a content-based argument and a higher evidence bar than
 downranking (FILTER-002, FILTER-004); every exclusion is reversible, provenance-preserving and
-recorded as data in `filtering/ledger.jsonl` (FILTER-005, FILTER-020); incomplete proofs are formal
+recorded as data in the SQLite ledger indexed by `filtering/ledger/index.jsonl` (FILTER-005, FILTER-020); incomplete proofs are formal
 prior work (FILTER-009); a blacklist materializes to exact files and SHA-256 hashes (FILTER-024);
 recall is never traded for disk or index size (FILTER-021). Exact duplicates stay individually
 addressable and are collapsed only in returned hits, with all aliases attached ([RM] "Design

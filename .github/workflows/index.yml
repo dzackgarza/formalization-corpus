@@ -1,12 +1,3 @@
-# Follow every Git source to its upstream HEAD, then rebuild the search-host shards whose
-# committed catalogue or filter decisions changed. A moved source gets a new filtering
-# record, committed to main, before it is indexed. An opencode agent then reviews each
-# work unit that has no current review, and the review is committed to main. A source
-# whose upstream has no HEAD is lapsed and loses its shard. Each source is hydrated, indexed,
-# installed on the host with its provenance record, and released. A run that reaches its
-# deadline stops between sources; the next run resumes from the recorded provenance.
-# A dispatch that names candidates admits those rows of pending-sources.tsv and does not
-# refresh; a candidate that fails stays in pending-sources.tsv and turns the run red.
 name: index
 on:
   schedule:
@@ -83,7 +74,10 @@ jobs:
         run: python scripts/source-cache.py refresh --commit --stop-after "${{ inputs.stop-after || '300' }}"
       - name: Push the tracked and reviewed filtering record
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          python scripts/ledger_store.py publish
           for attempt in 1 2 3; do
             git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && exit 0
             sleep 10

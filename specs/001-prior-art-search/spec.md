@@ -169,7 +169,7 @@ A visitor submits a URL, with optional notes, as a lead for a new source.
   writes a group-specific failure log with one `url<TAB>path<TAB>REASON` line per failed source
   (README "Failure accounting").
 - **FR-003**: Index eligibility follows the `FILTER-###` policies and `docs/CORPUS-FILTERING.md`;
-  every file-level decision and its evidence is recorded in `filtering/ledger.jsonl`; the
+  every file-level decision and its evidence is recorded in the SQLite ledger indexed by `filtering/ledger/index.jsonl`; the
   README/import-navigation material has its own auxiliary index.
 - **FR-004**: The public API exposes `/api/search`, `/api/search/batch`, `/api/list`,
   `/api/submit/source`, `/api/literature` and `/api/openapi.json` through the FastAPI/Pydantic
