@@ -1,0 +1,524 @@
+{
+  "directory": "kangxyz__colib",
+  "discovered_via": "github-search",
+  "proof_assistant": "lean",
+  "repository": "kangxyz__colib",
+  "schema_version": 1,
+  "source_revision": "da6f11350871cd8a108280713d6f168516f40ebb",
+  "source_snapshot_sha256": "deb683174931b813872b777f5c29905f132c21345136a864252270fad49d0842",
+  "sync_group": "routine",
+  "totals": {
+    "auxiliary_only": 1,
+    "baseline_primary_retained": 9717,
+    "bytes": 55903950,
+    "current_primary_excluded": 3,
+    "current_primary_retained": 9717,
+    "files": 9725,
+    "formal_source_files": 9717,
+    "unindexed_nonformal": 4
+  },
+  "transport": "git",
+  "url": "https://github.com/kangxyz/colib",
+  "work_units": [
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-675c2f70e3df.jsonl",
+      "scope": {
+        "kind": "file-bucket",
+        "root_count": 9,
+        "value": "./@files/all"
+      },
+      "snapshot_sha256": "43c79f6e6a87f61bf639ff8d45a4fa6377807bc430dbc737eab3b9069ae5bed3",
+      "stats": {
+        "auxiliary_only": 1,
+        "baseline_primary_retained": 1,
+        "bytes": 655710,
+        "current_primary_excluded": 3,
+        "current_primary_retained": 1,
+        "files": 9,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 4
+      },
+      "unit_id": "RRU-675c2f70e3df"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-1866618b914e.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "./@subtrees/all"
+      },
+      "snapshot_sha256": "28af2f6ab7bdc9f6bf1cddd891c34db37726c47e082d08a05fd1aad095b0e271",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1532,
+        "bytes": 4668350,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1532,
+        "files": 1532,
+        "formal_source_files": 1532,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-1866618b914e"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-e2ab449f13cb.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/@subtrees/1"
+      },
+      "snapshot_sha256": "18537ddf0a1fadcdfaa7235fa04300da30b122ebccd1ba3815822632b65de29d",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 2,
+        "bytes": 18616,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 2,
+        "files": 2,
+        "formal_source_files": 2,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-e2ab449f13cb"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-ce23e6f78ee5.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/@subtrees/2"
+      },
+      "snapshot_sha256": "ac23707f2c0560f69dbbe8766cde12b63d199d02c64c652a27b8a7c824ef7fb2",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1373,
+        "bytes": 7561094,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1373,
+        "files": 1373,
+        "formal_source_files": 1373,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-ce23e6f78ee5"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-7fd904c6ca16.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/@subtrees/3"
+      },
+      "snapshot_sha256": "82fa5346d1e44bd4a9dce96617e322770cfe9b2c32c57803b0c1db2f577b98b5",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 10,
+        "bytes": 54670,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 10,
+        "files": 10,
+        "formal_source_files": 10,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-7fd904c6ca16"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-7893e22a877d.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/@subtrees/4"
+      },
+      "snapshot_sha256": "a18c5e82bc31ecc3729558edc5d771977b652881ff1a5dd5d571bca3c78a38ac",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 675,
+        "bytes": 4378925,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 675,
+        "files": 675,
+        "formal_source_files": 675,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-7893e22a877d"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-681db7975e90.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/@subtrees/7"
+      },
+      "snapshot_sha256": "2184c97e502ff610723c518300b6e66d922845c0b3953d4147f03482140328ed",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 38,
+        "bytes": 640469,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 38,
+        "files": 38,
+        "formal_source_files": 38,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-681db7975e90"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-638b7a3fde8b.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/@subtrees/9"
+      },
+      "snapshot_sha256": "b20a0164bc0f02308b6ce407e654ddd1103330d1ffb16daf18b9301fff0752e7",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 595,
+        "bytes": 3483624,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 595,
+        "files": 595,
+        "formal_source_files": 595,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-638b7a3fde8b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-2de801ede449.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "Colib/@subtrees/a"
+      },
+      "snapshot_sha256": "868a6bcc9e348b02868118458e668590b8dac5163e16e85f584f57b8e25dc13d",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1340,
+        "bytes": 7053743,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1340,
+        "files": 1340,
+        "formal_source_files": 1340,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-2de801ede449"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-e147ef60cab7.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/@subtrees/b"
+      },
+      "snapshot_sha256": "e711075593bfa31316ec1a1c77dca56f3ba3bde9c56422e0d6e95a55c60e135f",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 40,
+        "bytes": 157095,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 40,
+        "files": 40,
+        "formal_source_files": 40,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-e147ef60cab7"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-61543c457af1.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/@subtrees/c"
+      },
+      "snapshot_sha256": "682f6d2c8e10d54e2cd4e44b1a0bf02cedf9cea4afe8a1f44e8186eca253c504",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 29,
+        "bytes": 149568,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 29,
+        "files": 29,
+        "formal_source_files": 29,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-61543c457af1"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-17f916d39ea2.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/@subtrees/f"
+      },
+      "snapshot_sha256": "832b855e346a212ed041aa8752412bab86049fa910c77fa8357b07665e40f850",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 4356,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-17f916d39ea2"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-29ba826cec46.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/AlgebraicGeometry/@subtrees/0"
+      },
+      "snapshot_sha256": "488947b093dd4b32b5bfcd73dbc50ffa4331b95350140a694d1151b23bd43d95",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 343,
+        "bytes": 2189554,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 343,
+        "files": 343,
+        "formal_source_files": 343,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-29ba826cec46"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-e2d157057904.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "Colib/AlgebraicGeometry/@subtrees/3"
+      },
+      "snapshot_sha256": "50703006dc03bd71927900fdc4f41b42df21c4147fac5b79c8359edc659b15df",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 11,
+        "bytes": 63329,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 11,
+        "files": 11,
+        "formal_source_files": 11,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-e2d157057904"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-9be5b671ef8a.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "Colib/AlgebraicGeometry/@subtrees/4"
+      },
+      "snapshot_sha256": "93c8794b1187146fa55d6fb55d8492ab183137e86afceda8c28f31bbfec4f730",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 3,
+        "bytes": 3365,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 3,
+        "files": 3,
+        "formal_source_files": 3,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-9be5b671ef8a"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-2c7489366015.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "Colib/AlgebraicGeometry/@subtrees/5"
+      },
+      "snapshot_sha256": "07ae3690a624c9d08c7b713300e83afa158af43932af2576219d62ca8f8cd982",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 59,
+        "bytes": 300795,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 59,
+        "files": 59,
+        "formal_source_files": 59,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-2c7489366015"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-b4da2e025335.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "Colib/AlgebraicGeometry/@subtrees/6"
+      },
+      "snapshot_sha256": "d6657567e9ae50f0c5472425cbc48ab921f7f2ecd89e8a01bf9e69b4e1f28fb9",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 213,
+        "bytes": 1203617,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 213,
+        "files": 213,
+        "formal_source_files": 213,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-b4da2e025335"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-000004b45947.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "Colib/AlgebraicGeometry/@subtrees/8"
+      },
+      "snapshot_sha256": "720f33ebf19fec175afd79a7a8459b51147b61732f7e5cb8227b9b2c10631fbc",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 300,
+        "bytes": 2511262,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 300,
+        "files": 300,
+        "formal_source_files": 300,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-000004b45947"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-eec73cf41a00.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "Colib/AlgebraicGeometry/@subtrees/9"
+      },
+      "snapshot_sha256": "357d031c5d82283a78b8a7389ad96f57a91b6160b3fd1e789118c8948d04e7d3",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 508,
+        "bytes": 2711539,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 508,
+        "files": 508,
+        "formal_source_files": 508,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-eec73cf41a00"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-b4c525835770.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 4,
+        "value": "Colib/AlgebraicGeometry/@subtrees/a"
+      },
+      "snapshot_sha256": "370ab35db8c1fdc4578fa930b7af71b9e9c5fa7cab94817e3fab46f0c8ca4478",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 184,
+        "bytes": 777389,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 184,
+        "files": 184,
+        "formal_source_files": 184,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-b4c525835770"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-8130c647203b.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "Colib/AlgebraicGeometry/@subtrees/b"
+      },
+      "snapshot_sha256": "f16a4a3b4b7c0bb0d682ec7214452337cb34bba54c8a8922c884ca3d265a1adf",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 394,
+        "bytes": 2598852,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 394,
+        "files": 394,
+        "formal_source_files": 394,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-8130c647203b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-07d680a93c35.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 4,
+        "value": "Colib/AlgebraicGeometry/@subtrees/c"
+      },
+      "snapshot_sha256": "bcad57647eafc750f5fc66249766c0d736d018b4bf64e7c5c9ea5e95748acf74",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1278,
+        "bytes": 8771206,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1278,
+        "files": 1278,
+        "formal_source_files": 1278,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-07d680a93c35"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-8d88879322b0.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/AlgebraicGeometry/@subtrees/d"
+      },
+      "snapshot_sha256": "b1e4a4ed9bea7f9a8899e7cc9d60873d0946553720b2175c1c7a01823df85d2f",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 155,
+        "bytes": 1043314,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 155,
+        "files": 155,
+        "formal_source_files": 155,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-8d88879322b0"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-bd5eb4773148.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "Colib/AlgebraicGeometry/@subtrees/e"
+      },
+      "snapshot_sha256": "130bd5bc57adaaf8d240c6b76ff947a709f4a79ffe3b4cc98b8f8d65095f78a6",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 624,
+        "bytes": 4851980,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 624,
+        "files": 624,
+        "formal_source_files": 624,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-bd5eb4773148"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/kangxyz__colib/RRU-1d491deb346a.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "Colib/AlgebraicGeometry/@subtrees/f"
+      },
+      "snapshot_sha256": "2b700484105015d73aa7e7aef3288a9ef193c98e49c14921027acb8c5f4a9c6d",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 9,
+        "bytes": 51528,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 9,
+        "files": 9,
+        "formal_source_files": 9,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-1d491deb346a"
+    }
+  ]
+}
