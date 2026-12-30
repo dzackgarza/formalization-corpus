@@ -68,6 +68,7 @@ jobs:
           chmod 600 ~/.ssh/id_ed25519
           printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
       - name: Set the commit identity
+        id: identity
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -78,8 +79,18 @@ jobs:
         run: |
           read -ra candidates <<< "$CANDIDATES"
           python scripts/source-cache.py admit "${candidates[@]}"
-      - name: Track upstream, review, and refresh the stale sources
+      - name: Refresh literature providers and publish the correspondence index
         if: ${{ !inputs.admit }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/update-literature-pins.py
+          scripts/deploy-api.sh --literature-only
+          git add server/literature-providers.json server/provider-artifacts/
+          if ! git diff --cached --quiet; then git commit -m "Refresh pinned literature correspondence providers"; fi
+      - name: Track upstream, review, and refresh the stale sources
+        # A failed literature refresh does not stop the refresh of the sources.
+        if: ${{ !cancelled() && steps.identity.conclusion == 'success' && !inputs.admit }}
         run: python scripts/source-cache.py refresh --commit --stop-after "${{ inputs.stop-after || '300' }}"
       - name: Push the tracked and reviewed filtering record
         if: always()
