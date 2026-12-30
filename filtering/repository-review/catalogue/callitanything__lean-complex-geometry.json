@@ -1,0 +1,624 @@
+{
+  "directory": "callitanything__lean-complex-geometry",
+  "discovered_via": "github-search",
+  "proof_assistant": "lean",
+  "repository": "callitanything__lean-complex-geometry",
+  "schema_version": 1,
+  "source_revision": "486aa0ec5f5e36990f49d6d45866c2b05d50fa80",
+  "source_snapshot_sha256": "d7ce176c0f820c966860a999eb133e720a42c2921eedc361d87d6fdb77c82850",
+  "sync_group": "routine",
+  "totals": {
+    "auxiliary_only": 1,
+    "baseline_primary_retained": 11213,
+    "bytes": 54819259,
+    "current_primary_excluded": 3,
+    "current_primary_retained": 11213,
+    "files": 11225,
+    "formal_source_files": 11213,
+    "unindexed_nonformal": 8
+  },
+  "transport": "git",
+  "url": "https://github.com/callitanything/lean-complex-geometry",
+  "work_units": [
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-69c203ca3e0e.jsonl",
+      "scope": {
+        "kind": "file-bucket",
+        "root_count": 13,
+        "value": "./@files/all"
+      },
+      "snapshot_sha256": "8eb84ad4902ae63aae5c3147d32840ed329ea99e9606108e774cb329af56dfc3",
+      "stats": {
+        "auxiliary_only": 1,
+        "baseline_primary_retained": 1,
+        "bytes": 725847,
+        "current_primary_excluded": 3,
+        "current_primary_retained": 1,
+        "files": 13,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 8
+      },
+      "unit_id": "RRU-69c203ca3e0e"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-8a1859249f20.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "./@subtrees/all"
+      },
+      "snapshot_sha256": "adbbf20864ce1fdd90a4eab50e3f9a48b16f041637c88e4b61fc2ae61611aba8",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 4,
+        "bytes": 2040344,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 4,
+        "files": 4,
+        "formal_source_files": 4,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-8a1859249f20"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-d2fd35e1333f.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "ComplexGeometry/@subtrees/0"
+      },
+      "snapshot_sha256": "521ed4a5ed823c8b8be5ed04e0e9a186e64190d980b2f90948f2b8e8e7eac276",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 391,
+        "bytes": 1244120,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 391,
+        "files": 391,
+        "formal_source_files": 391,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-d2fd35e1333f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-122cd591cfb3.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "ComplexGeometry/@subtrees/1"
+      },
+      "snapshot_sha256": "6b92d1a7dafd680c679ca636820bb95e01d016e9a4569d8298de6c25f391ad15",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 242,
+        "bytes": 844569,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 242,
+        "files": 242,
+        "formal_source_files": 242,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-122cd591cfb3"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-e86f95721342.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "ComplexGeometry/@subtrees/2"
+      },
+      "snapshot_sha256": "e31e323fee5b7c80701104248eb7a6aff02d1cc20d89860d5639ec6b452f3970",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 527,
+        "bytes": 1458045,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 527,
+        "files": 527,
+        "formal_source_files": 527,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-e86f95721342"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-7e9287afe2e7.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "ComplexGeometry/@subtrees/3"
+      },
+      "snapshot_sha256": "a204ac793e3efc804007027a199d78af28f9385e02d75ac0e2e967761e8c9569",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 577,
+        "bytes": 1389239,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 577,
+        "files": 577,
+        "formal_source_files": 577,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-7e9287afe2e7"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-7086c315e3d5.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "ComplexGeometry/@subtrees/5"
+      },
+      "snapshot_sha256": "9aa2a0081e7096165b1abeeefd923b5c23bc1f89af09b9cef6df31830d82f5c8",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1578,
+        "bytes": 4494106,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1578,
+        "files": 1578,
+        "formal_source_files": 1578,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-7086c315e3d5"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-bc9a24b6d96f.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "ComplexGeometry/@subtrees/6"
+      },
+      "snapshot_sha256": "32c514ec82426e84e7d547607b29950b290fef956475f71c5754aeb5a9fd5ac6",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 734,
+        "bytes": 1993416,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 734,
+        "files": 734,
+        "formal_source_files": 734,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-bc9a24b6d96f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-7405c21ae50f.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "ComplexGeometry/@subtrees/7"
+      },
+      "snapshot_sha256": "f7e76a7c63e65de43cd5143faba3262fcad2d5dc836aa72d294e57f45b0b91f2",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 237,
+        "bytes": 693313,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 237,
+        "files": 237,
+        "formal_source_files": 237,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-7405c21ae50f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-d7e3b76a30bc.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "ComplexGeometry/@subtrees/b"
+      },
+      "snapshot_sha256": "0974fc014092eea76083b3a227ad6830ecafd1d7c922ada90afd4b26894c7647",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 356,
+        "bytes": 983096,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 356,
+        "files": 356,
+        "formal_source_files": 356,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-d7e3b76a30bc"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-2d93cd566492.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "ComplexGeometry/@subtrees/d"
+      },
+      "snapshot_sha256": "521ae8abbae5fbb7f7ba02b0f5121c34de2f5040364e74a20321b60bdb47a143",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 180,
+        "bytes": 489919,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 180,
+        "files": 180,
+        "formal_source_files": 180,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-2d93cd566492"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-7e94fb320c9b.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 5,
+        "value": "vendor/@subtrees/all"
+      },
+      "snapshot_sha256": "d2b62c57426a736224c2d025502c53397ff0611b0469e49c6baca13aa148db33",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1002,
+        "bytes": 3900955,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1002,
+        "files": 1002,
+        "formal_source_files": 1002,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-7e94fb320c9b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-299a61803b1f.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/ANNS/@subtrees/5"
+      },
+      "snapshot_sha256": "e50768b5164f1148c82b3863dd73db5746a36499ae473162c4cf1a823b47d001",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 737,
+        "bytes": 2789249,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 737,
+        "files": 737,
+        "formal_source_files": 737,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-299a61803b1f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-3afea22fc492.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/ANNS/@subtrees/7"
+      },
+      "snapshot_sha256": "3cf5a7ac919b0f6e10a3374fbb4d43ff4a7a147d009bbe070953cba31d675f98",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 502,
+        "bytes": 1577750,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 502,
+        "files": 502,
+        "formal_source_files": 502,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-3afea22fc492"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-a0555a5cf160.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/ANNS/@subtrees/c"
+      },
+      "snapshot_sha256": "4f37ec37ad05d1287c04c061b938a51418d7c624fd81ad39988f08cb30b0eac2",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1967,
+        "bytes": 5828360,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1967,
+        "files": 1967,
+        "formal_source_files": 1967,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-a0555a5cf160"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-4f0df2b0ebac.jsonl",
+      "scope": {
+        "kind": "direct-files",
+        "root_count": 1,
+        "value": "vendor/ANNS/Foundations.lean"
+      },
+      "snapshot_sha256": "3312aa521d8465ab5bef4788ff12d704f561975d7929241c6a9c02f34d6a2663",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 2911,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-4f0df2b0ebac"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-135ca12ba93b.jsonl",
+      "scope": {
+        "kind": "direct-files",
+        "root_count": 1,
+        "value": "vendor/CompactSections.lean"
+      },
+      "snapshot_sha256": "2c545de92a9919de24efce941bfec0ce3b09aff33dd16d0e74f06872293907a6",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 14129,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-135ca12ba93b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-44e7cb0958b2.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "vendor/TauCeti/@subtrees/0"
+      },
+      "snapshot_sha256": "9c86922a12414cc1bf0e0dda920d57bb65e11b75641a1994a94248be81c2dbba",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 75,
+        "bytes": 576966,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 75,
+        "files": 75,
+        "formal_source_files": 75,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-44e7cb0958b2"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-2f14cf10bd9f.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/TauCeti/@subtrees/1"
+      },
+      "snapshot_sha256": "7b2b8a2faee4f961152c58d42ca78dfec5ef41692e981a12ade2c46d398d82c9",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 304,
+        "bytes": 2826254,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 304,
+        "files": 304,
+        "formal_source_files": 304,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-2f14cf10bd9f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-58bef1bac564.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/TauCeti/@subtrees/3"
+      },
+      "snapshot_sha256": "e82295b41ae4305ba54af4069fd3c37bb02410e734fe2fd2e71173b91b1ee3cf",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 4247,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-58bef1bac564"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-2d5ece28a22f.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/TauCeti/@subtrees/4"
+      },
+      "snapshot_sha256": "5d150ec31dde95f7ef5fb24dc7fff4554032fb8145d3aa1b352273eaf6c9703e",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 251,
+        "bytes": 3463837,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 251,
+        "files": 251,
+        "formal_source_files": 251,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-2d5ece28a22f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-b99c5306065b.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "vendor/TauCeti/@subtrees/5"
+      },
+      "snapshot_sha256": "a67748179b3a256982287c514a85af1ac3b954e85960cd6991b14f2852217cf8",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 9,
+        "bytes": 67429,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 9,
+        "files": 9,
+        "formal_source_files": 9,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-b99c5306065b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-e02f604e1c19.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/TauCeti/@subtrees/6"
+      },
+      "snapshot_sha256": "175744d46dec5d567444a4caa5ecab2312438c3135329fc4a88267e412ae06cd",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 3,
+        "bytes": 12665,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 3,
+        "files": 3,
+        "formal_source_files": 3,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-e02f604e1c19"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-41ecbd286569.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/TauCeti/@subtrees/7"
+      },
+      "snapshot_sha256": "0ee8855d25404b06d56d9cabd6d1444382f3471b1e563327833f62ee10709abc",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 106,
+        "bytes": 1088474,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 106,
+        "files": 106,
+        "formal_source_files": 106,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-41ecbd286569"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-af02d4196dd6.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/TauCeti/@subtrees/9"
+      },
+      "snapshot_sha256": "6c06869c9d5d69cfc9c13f1b6cec3be6957ee94ea75ed5a5f1ab8de3d2f3c700",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 66,
+        "bytes": 504224,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 66,
+        "files": 66,
+        "formal_source_files": 66,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-af02d4196dd6"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-69934322ddb6.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/TauCeti/@subtrees/a"
+      },
+      "snapshot_sha256": "a3eeb5365e40882cd396b801774e59136fe6179003fea75f9249ddc95e0e77fb",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 726,
+        "bytes": 8978341,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 726,
+        "files": 726,
+        "formal_source_files": 726,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-69934322ddb6"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-402aaaa45a39.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/TauCeti/@subtrees/c"
+      },
+      "snapshot_sha256": "8cd07af4194729c94046790f4617ec13bc03809e71283db9dc8a8423a80ee1fb",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 492,
+        "bytes": 5710228,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 492,
+        "files": 492,
+        "formal_source_files": 492,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-402aaaa45a39"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-ca080ca3ced6.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "vendor/TauCeti/@subtrees/d"
+      },
+      "snapshot_sha256": "18e69b156f5a8ad7e19b49e58bcab4d5bd2848599008bb4c62484f85e09df87c",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 19,
+        "bytes": 118821,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 19,
+        "files": 19,
+        "formal_source_files": 19,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-ca080ca3ced6"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-bd8a02322775.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "vendor/TauCeti/@subtrees/e"
+      },
+      "snapshot_sha256": "6d8bb63a4d17a8fe19b7653e4cdd6baab9f445eff62218e800775e36168a1bd0",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 10,
+        "bytes": 107368,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 10,
+        "files": 10,
+        "formal_source_files": 10,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-bd8a02322775"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-4cebaff1b440.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "vendor/TauCeti/@subtrees/f"
+      },
+      "snapshot_sha256": "cefe837efc2861787575f8e09aab074a2211d96e8bb2342ee41fead1b1c489e2",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 114,
+        "bytes": 891037,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 114,
+        "files": 114,
+        "formal_source_files": 114,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-4cebaff1b440"
+    }
+  ]
+}
