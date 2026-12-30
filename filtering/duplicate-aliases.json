@@ -1,6 +1,6 @@
 {
-  "corpus_git_commit": "c0917a71da168d8f609b49215e43ff9fbf451a4a",
-  "generated_at": "2026-12-30T16:15:45.778822+00:00",
+  "corpus_git_commit": "7b6b41f33632f9f5b4b5acc82463037a9f46bdea",
+  "generated_at": "2026-12-30T16:16:46.184958+00:00",
   "groups": [
     {
       "canonical": {
@@ -22616,6 +22616,86 @@
       ],
       "sha256": "440e582f0a71b32904369a6d595ffc0885cdd33e03695cf7433dcd79a3948b83",
       "size_bytes": 50363
+    },
+    {
+      "canonical": {
+        "file": "LocalDensityMass/Foundations/FiniteGroups/SemilinearPointFamilies.lean",
+        "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+      },
+      "occurrences": [
+        {
+          "file": "LocalDensityMass/Foundations/FiniteGroups/SemilinearPointFamilies.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/ComponentSchemes/ComponentInvariantAlgebra.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/ComponentSchemes/FiniteFunctionComponentGroup.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisAction.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisCoordinates.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisDomain.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisGroup.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisHopf.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisIdentity.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisIdentityGeometry.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisMorphism.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisRecovery.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/ComponentGaloisSupport.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/ReflectionAndDickson/FiniteFunctionGroupReflection.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        }
+      ],
+      "sha256": "4447c489b22356606c9e9bcdbe2f37aa558a190f05eab73b3d3a7b21606ebe5f",
+      "size_bytes": 88
     },
     {
       "canonical": {
@@ -60574,6 +60654,36 @@
     },
     {
       "canonical": {
+        "file": "LocalDensityMass/Geometry/Kernel/IdentityComponent/IdentityKernelBaseChange.lean",
+        "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+      },
+      "occurrences": [
+        {
+          "file": "LocalDensityMass/Geometry/Kernel/IdentityComponent/IdentityKernelBaseChange.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Kernel/IdentityComponent/IdentityKernelCoordinates.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Kernel/IdentityComponent/IdentityKernelGeometry.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Kernel/IdentityComponent/IdentityKernelGroup.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        }
+      ],
+      "sha256": "bb1f83f4e3110e0306a93a9408b2805e0c15071a8162fa530879b0a72080f5fb",
+      "size_bytes": 89
+    },
+    {
+      "canonical": {
         "file": "Logic/positive.ml",
         "repository": "CakeML__candle"
       },
@@ -70991,6 +71101,51 @@
       ],
       "sha256": "df4d5852cb7f256fbe154d3138853ad9a361728924b4496919571d0b404a25e8",
       "size_bytes": 918
+    },
+    {
+      "canonical": {
+        "file": "LocalDensityMass/Foundations/AffineGeometry/Points/GeometricImagePoints.lean",
+        "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+      },
+      "occurrences": [
+        {
+          "file": "LocalDensityMass/Foundations/AffineGeometry/Points/GeometricImagePoints.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Foundations/GroupSchemes/OrbitInfinitesimal.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Foundations/Smoothness/OrbitEtale.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/OddComponents/TwistedOrbitImages.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/OddComponents/TwistedOrbitPointPartition.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Components/RationalDescent/FiniteFieldSchemeFrobenius.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        },
+        {
+          "file": "LocalDensityMass/Geometry/Kernel/IdentityComponent/LangCotangent.lean",
+          "proof_assistant": "lean",
+          "repository": "chlee-0__formalization-local-density-and-mass-formulas"
+        }
+      ],
+      "sha256": "df5b6bcb4f3c1619de3856e04ad38d78e1cb409997bb7a1be0169c4c39de9b18",
+      "size_bytes": 91
     },
     {
       "canonical": {
