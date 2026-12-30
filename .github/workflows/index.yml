@@ -5,6 +5,8 @@
 # whose upstream has no HEAD is lapsed and loses its shard. Each source is hydrated, indexed,
 # installed on the host with its provenance record, and released. A run that reaches its
 # deadline stops between sources; the next run resumes from the recorded provenance.
+# A dispatch that names candidates admits those rows of pending-sources.tsv and does not
+# refresh; a candidate that fails stays in pending-sources.tsv and turns the run red.
 name: index
 on:
   schedule:
@@ -14,6 +16,9 @@ on:
       stop-after:
         description: minutes after which the refresh starts no new source
         default: "300"
+      admit:
+        description: candidates of pending-sources.tsv to admit (URLs or identifiers, space-separated)
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -66,7 +71,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Admit the named candidates
+        if: inputs.admit
+        env:
+          CANDIDATES: ${{ inputs.admit }}
+        run: |
+          read -ra candidates <<< "$CANDIDATES"
+          python scripts/source-cache.py admit "${candidates[@]}"
       - name: Track upstream, review, and refresh the stale sources
+        if: ${{ !inputs.admit }}
         run: python scripts/source-cache.py refresh --commit --stop-after "${{ inputs.stop-after || '300' }}"
       - name: Push the tracked and reviewed filtering record
         if: always()

@@ -36,6 +36,7 @@ FORMAL_SUFFIXES: dict[str, tuple[str, ...]] = {
     "acl2": (".lisp", ".lsp", ".acl2"),
     "pvs": (".pvs",),
     "twelf": (".elf",),
+    "rzk": (".rzk", ".rzk.md"),
 }
 
 LABELS = {
@@ -50,6 +51,7 @@ LABELS = {
     "acl2": "ACL2",
     "pvs": "PVS",
     "twelf": "Twelf / LF",
+    "rzk": "Rzk",
 }
 
 ORDER = tuple(LABELS)

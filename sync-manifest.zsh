@@ -44,6 +44,7 @@ while IFS=$'\t' read -r url dir proof_assistant transport sync_group discovered_
       acl2)      PROOF_GLOBS=('/**/*.lisp' '/**/*.lsp' '/**/*.acl2') ;;
       pvs)       PROOF_GLOBS=('/**/*.pvs' '/**/*.prf') ;;
       twelf)     PROOF_GLOBS=('/**/*.elf') ;;
+      rzk)       PROOF_GLOBS=('/**/*.rzk' '/**/*.rzk.md') ;;
       *)
         FAILED=$((FAILED + 1))
         echo "$url	$dir	UNKNOWN-PROOF-ASSISTANT:$proof_assistant" >> "$FAIL_LOG"

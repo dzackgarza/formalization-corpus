@@ -26,14 +26,26 @@ is one source. How a source was discovered does not change its identity.
 
 - `url` — canonical upstream location;
 - `directory` — local checkout/mirror location and search-index identifier;
-- `proof_assistant` — Lean, Rocq, Agda, Isabelle, HOL, Mizar, Metamath, ACL2, PVS, or Twelf;
+- `proof_assistant` — Lean, Rocq, Agda, Isabelle, HOL, Mizar, Metamath, ACL2, PVS, Twelf, or Rzk;
 - `transport` — `git`, `gitlab`, or `web-dir`;
 - `sync_group` — operational refresh cadence (`routine`, `bulk`, or `cross-prover`);
 - `discovered_via` — provenance such as `registry` or `reservoir`.
 
-`pending-sources.tsv` preserves discovered candidates that have not yet been
-hydrated, catalogued, and published. They are outside the active source table
-until each source completes that intake path.
+`pending-sources.tsv` holds the candidates: sources that have been found but not yet
+catalogued and indexed. To add a source, commit its row there, with its description in
+`descriptions.tsv` and its topics in `source-topics.tsv` when they are known, and
+dispatch the `index` workflow with the row's URL or identifier as `admit`:
+
+```sh
+gh workflow run index.yml -f admit='https://github.com/OWNER/REPO OWNER2__REPO2'
+```
+
+For each candidate the workflow moves the row to `sources.tsv`, writes its catalogue and
+filter decisions in the same commit, and installs its shard on the search host. No local
+checkout or index is needed. If any step fails, the records return to the commit before
+that source and the row is still a candidate. A row belongs in `sources.tsv` only
+together with its catalogue, because the corpus gates judge the whole table; the nightly
+refresh therefore returns a row without one to the candidates and admits it from there.
 
 The last two fields are ingestion/maintenance metadata only. In particular, a
 Lean repository discovered through Reservoir is still simply a Lean source. The

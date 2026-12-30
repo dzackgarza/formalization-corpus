@@ -26,12 +26,14 @@ from concurrent.futures import ThreadPoolExecutor
 from typing import Any, Iterable
 from functools import lru_cache
 
-from filtering_lib import CURRENT, ROOT, Source, iter_files, load_filter_state, sha256_file, sources, upstream_head
+from filtering_lib import CURRENT, ROOT, SOURCE_TABLE, Source, iter_files, load_filter_state, sha256_file, sources, upstream_head
 from repository_review_lib import BATCHES, load_catalogue_index, load_review_history, load_unit_file_records, load_units, unit_state
 from source_git import source_git_environment
 
 PRIMARY_VIEW = ROOT / ".index-primary"
 METADATA_VIEW = ROOT / ".index-metadata"
+PENDING_TABLE = ROOT / "pending-sources.tsv"
+RECORDS = ("filtering", SOURCE_TABLE.name, PENDING_TABLE.name)
 REMOTE_HOST = os.environ.get("FORMALIZATION_INDEX_HOST", "zack@159.223.102.204")
 REMOTE_INDEX = os.environ.get("FORMALIZATION_INDEX_DIR", "lean-corpus/index")
 REMOTE_PROVENANCE = f"{REMOTE_INDEX}-provenance"
@@ -121,6 +123,7 @@ def proof_globs(kind: str) -> list[str]:
         "acl2": ["/**/*.lisp", "/**/*.lsp", "/**/*.acl2"],
         "pvs": ["/**/*.pvs", "/**/*.prf"],
         "twelf": ["/**/*.elf"],
+        "rzk": ["/**/*.rzk", "/**/*.rzk.md"],
     }
     try:
         return table[kind]
@@ -664,17 +667,106 @@ def track_upstream(repository: str, *, commit: bool) -> None:
     run_script("refresh-review-filter-state.py", "--repository", repository, "--allow-dirty")
     run_script("repository-review.py", "validate")
     run_script("validate-filter-state.py")
-    for cached in (campaign_catalogue_map, catalogue_map, filter_rows_by_repository):
+    forget_records()
+    if commit:
+        revision = catalogue_map()[repository]["source_revision"]
+        commit_records(f"chore(corpus): Track upstream {repository} at {revision[:12]}")
+
+
+def forget_records() -> None:
+    """Drop every cached reading of the committed tables and of the search host."""
+    for cached in (
+        source_map,
+        campaign_catalogue_map,
+        catalogue_map,
+        campaign_source_map,
+        filter_rows_by_repository,
+        remote_shard_inventory,
+    ):
         cached.cache_clear()
-    if not commit:
-        return
-    revision = catalogue_map()[repository]["source_revision"]
-    subprocess.run(["git", "add", "--all", "filtering"], cwd=ROOT, check=True)
-    subprocess.run(
-        ["git", "commit", "-q", "-m", f"chore(corpus): Track upstream {repository} at {revision[:12]}"],
-        cwd=ROOT,
-        check=True,
-    )
+
+
+def commit_records(message: str) -> None:
+    subprocess.run(["git", "add", "--all", *RECORDS], cwd=ROOT, check=True)
+    subprocess.run(["git", "commit", "-q", "-m", message], cwd=ROOT, check=True)
+
+
+def move_row(repository: str, origin: pathlib.Path, target: pathlib.Path) -> None:
+    """Move the row of one source between the active table and the candidate table."""
+    header, *rows = origin.read_text().splitlines()
+    chosen = [row for row in rows if pathlib.PurePosixPath(row.split("\t")[1]).name == repository]
+    if len(chosen) != 1:
+        raise SystemExit(f"{repository}: {len(chosen)} rows in {origin.name}, expected one")
+    target_header, *target_rows = target.read_text().splitlines()
+    if target_header != header:
+        raise SystemExit(f"{origin.name} and {target.name} have different columns")
+    url = chosen[0].split("\t")[0].lower()
+    place = next((i for i, row in enumerate(target_rows) if row.split("\t")[0].lower() > url), len(target_rows))
+    target_rows.insert(place, chosen[0])
+    rows.remove(chosen[0])
+    origin.write_text("\n".join([header, *rows]) + "\n")
+    target.write_text("\n".join([target_header, *target_rows]) + "\n")
+    forget_records()
+
+
+def candidate_name(candidate: str) -> str:
+    """The index identifier of a candidate given by URL or by identifier."""
+    wanted = candidate.rstrip("/").removesuffix(".git").lower()
+    for row in PENDING_TABLE.read_text().splitlines()[1:]:
+        url, directory = row.split("\t")[:2]
+        name = pathlib.PurePosixPath(directory).name
+        if wanted in (url.rstrip("/").removesuffix(".git").lower(), name.lower()):
+            return name
+    raise SystemExit(f"{candidate}: no such row in {PENDING_TABLE.name}")
+
+
+def set_aside_uncatalogued() -> list[str]:
+    """Return every active row without a catalogue to the candidate table, and commit that.
+
+    The corpus gates judge the whole active table, so one uncatalogued row makes the
+    record of every other source fail.
+    """
+    names = sorted(set(source_map()) - set(catalogue_map()))
+    for repository in names:
+        move_row(repository, SOURCE_TABLE, PENDING_TABLE)
+    if names:
+        commit_records("chore(corpus): Return uncatalogued sources to the candidates")
+        print("returned to the candidates (no catalogue): " + ", ".join(names))
+    return names
+
+
+def admit(candidates: list[str]) -> list[str]:
+    """Move candidates into the active table, each with its catalogue, filter state and shard.
+
+    A source becomes active in the same commit that records its catalogue, and only stays
+    active once its shard is on the search host. Any failure restores the records to the
+    commit before that source, so the candidate row is still there for the next attempt.
+    Returns the candidates that failed.
+    """
+    dirty = subprocess.run(
+        ["git", "status", "--porcelain", "--", *RECORDS], cwd=ROOT, check=True, capture_output=True, text=True
+    ).stdout.strip()
+    if dirty:
+        raise SystemExit(f"admission restores the committed records on failure; commit or discard first:\n{dirty}")
+    failed: list[str] = []
+    for candidate in candidates:
+        before = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+        repository = ""
+        try:
+            repository = candidate_name(candidate)
+            move_row(repository, PENDING_TABLE, SOURCE_TABLE)
+            track_upstream(repository, commit=True)
+            reindex([repository], keep_views=False, validate_published=False)
+            dehydrate(repository)
+            print(f"admitted {repository}")
+        except (SystemExit, subprocess.CalledProcessError) as exc:
+            print(f"admission failed at {repository or candidate}; it remains a candidate: {exc}")
+            subprocess.run(["git", "reset", "-q", "--soft", before], cwd=ROOT, check=True)
+            subprocess.run(["git", "restore", "--staged", "--worktree", "--source", before, "--", *RECORDS], cwd=ROOT, check=True)
+            subprocess.run(["git", "clean", "-fdq", "--", "filtering"], cwd=ROOT, check=True)
+            forget_records()
+            failed.append(repository or candidate)
+    return failed
 
 
 def unreviewed_repositories() -> set[str]:
@@ -705,11 +797,9 @@ def review_units(repository: str, *, commit: bool, minutes: float | None) -> boo
     run_script("refresh-review-filter-state.py", "--repository", repository, "--allow-dirty")
     run_script("repository-review.py", "validate")
     run_script("validate-filter-state.py")
-    for cached in (campaign_catalogue_map, catalogue_map, filter_rows_by_repository):
-        cached.cache_clear()
+    forget_records()
     if commit:
-        subprocess.run(["git", "add", "--all", "filtering"], cwd=ROOT, check=True)
-        subprocess.run(["git", "commit", "-q", "-m", f"chore(corpus): Review {repository} units"], cwd=ROOT, check=True)
+        commit_records(f"chore(corpus): Review {repository} units")
     return reviewed
 
 
@@ -720,8 +810,14 @@ def refresh(*, stop_after: float | None, commit: bool) -> int:
     a later commit would carry it. An index failure leaves the committed record intact, so
     the run continues with the next source. A lapsed source, whose upstream has no HEAD,
     loses its shard and is followed again when its upstream returns.
+
+    An active row without a catalogue goes through `admit` first, because the gates that
+    `track_upstream` runs would otherwise fail for every source.
     """
     deadline = None if stop_after is None else time.monotonic() + stop_after * 60
+    not_admitted: list[str] = []
+    if commit:
+        not_admitted = admit(set_aside_uncatalogued())
     moved, lapsed, unanswered = upstream_moved()
     recorded = remote_provenance()
     for repository in sorted(retired_repository_names() | set(lapsed)):
@@ -742,7 +838,7 @@ def refresh(*, stop_after: float | None, commit: bool) -> int:
     )
     if lapsed:
         print("lapsed (upstream has no HEAD):\n  " + "\n  ".join(lapsed))
-    failed = list(unanswered)
+    failed = not_admitted + unanswered
     for number, repository in enumerate(work, start=1):
         if deadline is not None and time.monotonic() >= deadline:
             print(f"stopped after {stop_after:g} minutes: {len(work) - number + 1} sources remain")
@@ -772,7 +868,7 @@ def refresh(*, stop_after: float | None, commit: bool) -> int:
         if not failed:
             subprocess.run(["python", str(ROOT / "scripts" / "check-published.py")], cwd=ROOT, check=True)
     if failed:
-        print("refresh failures (unanswered upstreams included):\n  " + "\n  ".join(failed))
+        print("refresh failures (unanswered upstreams and failed admissions included):\n  " + "\n  ".join(failed))
         return 1
     return 0
 
@@ -803,6 +899,8 @@ def main() -> int:
         action="store_true",
         help="commit the filtering record of each upstream-moved source",
     )
+    admit_parser = sub.add_parser("admit", help="make candidates of pending-sources.tsv active sources")
+    admit_parser.add_argument("candidate", nargs="+", help="URL or index identifier of a candidate row")
     seed = sub.add_parser("seed")
     seed.add_argument("--all", action="store_true", required=True)
     seed.add_argument("--fresh", action="store_true")
@@ -816,6 +914,11 @@ def main() -> int:
     if args.command == "gc":
         gc_source_cache()
         return 0
+    if args.command == "admit":
+        failed = admit(args.candidate)
+        if failed:
+            print("not admitted:\n  " + "\n  ".join(failed))
+        return 1 if failed else 0
     if args.command == "refresh":
         return refresh(stop_after=args.stop_after, commit=args.commit)
     if args.command == "seed":

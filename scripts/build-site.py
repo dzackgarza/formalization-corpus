@@ -30,6 +30,7 @@ PROOF_ASSISTANTS = {
     "acl2": {"label": "ACL2", "url": "https://acl2.org/"},
     "pvs": {"label": "PVS", "url": "https://pvs.csl.sri.com/"},
     "twelf": {"label": "Twelf", "url": "https://twelf.org/"},
+    "rzk": {"label": "Rzk", "url": "https://rzk-lang.github.io/rzk/"},
 }
 
 

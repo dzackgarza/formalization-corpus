@@ -36,6 +36,7 @@ FORMAL_SUFFIXES: dict[str, tuple[str, ...]] = {
     "acl2": (".lisp", ".lsp", ".acl2"),
     "pvs": (".pvs", ".prf"),
     "twelf": (".elf",),
+    "rzk": (".rzk", ".rzk.md"),
 }
 
 SKIP_DIRS = {".git", ".lake", ".venv", "node_modules"}

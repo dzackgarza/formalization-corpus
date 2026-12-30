@@ -294,6 +294,7 @@ test-commit:
     python scripts/validate-filter-state.py
     python evaluation/search/evaluate.py --validate-only
     python -m unittest discover -s evaluation/search -p 'test_*.py'
+    uvx --with pytest pytest -q scripts/tests
     python evaluation/search/lablog.py validate
     cd server && uv run --frozen pytest -q
 

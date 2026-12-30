@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE_DIR = Path(os.environ.get("FORMALIZATION_SITE_DIR", ROOT / "site"))
 TAXONOMY = ROOT / "topic-taxonomy.tsv"
 MEMBERSHIPS = ROOT / "source-topics.tsv"
+PENDING = ROOT / "pending-sources.tsv"
 CORPUS = SITE_DIR / "corpus.json"
 OUT = SITE_DIR / "topics.json"
 PAGE = SITE_DIR / "topics.html"
@@ -58,9 +59,13 @@ def main() -> None:
     known_topics = {slug for _, slug, _ in taxonomy}
     corpus = json.loads(CORPUS.read_text())
     known_sources = {source["index_id"] for source in corpus["sources"]}
+    # A candidate is annotated before its admission; its topics show once it is active.
+    candidates = {Path(line.split("\t")[1]).name for line in PENDING.read_text().splitlines()[1:]}
 
     by_topic: dict[str, set[str]] = defaultdict(set)
     for source_id, slug in membership_rows():
+        if slug in known_topics and source_id in candidates:
+            continue
         if source_id not in known_sources:
             raise ValueError(f"unknown source id in {MEMBERSHIPS.name}: {source_id}")
         if slug not in known_topics:
