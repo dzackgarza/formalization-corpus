@@ -4,41 +4,201 @@
   "proof_assistant": "lean",
   "repository": "formal-applied-math__formal-mathfin",
   "schema_version": 1,
-  "source_revision": "a37160b32e3e0e5edf2a7969792dc3ed59083dce",
-  "source_snapshot_sha256": "c5c5a29f7edfb249481424bd1d2e8f6a37dc24a1687771be015e08b2a7c7ddb6",
+  "source_revision": "f15c969ddd4b3f1d1a455206a686b176d756d24a",
+  "source_snapshot_sha256": "66a29bc4a5c7d98715fbd867c027dd98fe684e6f7a7d16aaa02341ba342509af",
   "sync_group": "bulk",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 1361,
-    "bytes": 17455399,
+    "baseline_primary_retained": 2399,
+    "bytes": 39119580,
     "current_primary_excluded": 2,
-    "current_primary_retained": 1361,
-    "files": 1383,
-    "formal_source_files": 1361,
-    "unindexed_nonformal": 19
+    "current_primary_retained": 2399,
+    "files": 2420,
+    "formal_source_files": 2399,
+    "unindexed_nonformal": 18
   },
   "transport": "git",
   "url": "https://github.com/formal-applied-math/formal-mathfin",
   "work_units": [
     {
-      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-5f8259ea43b9.jsonl",
+      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-874e52f7bd10.jsonl",
       "scope": {
-        "kind": "repository",
-        "root_count": 0,
-        "value": "."
+        "kind": "file-bucket",
+        "root_count": 26,
+        "value": "./@files/all"
       },
-      "snapshot_sha256": "c5c5a29f7edfb249481424bd1d2e8f6a37dc24a1687771be015e08b2a7c7ddb6",
+      "snapshot_sha256": "4a5adfe9ba675b6c540b422c5b5775406af674222929bce5a8dc5cd0b5f4a0d6",
       "stats": {
         "auxiliary_only": 1,
-        "baseline_primary_retained": 1361,
-        "bytes": 17455399,
+        "baseline_primary_retained": 5,
+        "bytes": 2588280,
         "current_primary_excluded": 2,
-        "current_primary_retained": 1361,
-        "files": 1383,
-        "formal_source_files": 1361,
-        "unindexed_nonformal": 19
+        "current_primary_retained": 5,
+        "files": 26,
+        "formal_source_files": 5,
+        "unindexed_nonformal": 18
       },
-      "unit_id": "RRU-5f8259ea43b9"
+      "unit_id": "RRU-874e52f7bd10"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-c0429d5743f0.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 8,
+        "value": "./@subtrees/all"
+      },
+      "snapshot_sha256": "7015c47fa4e4bbceb12019beec9049d50845f2fe5c39ad488f6e72cb8adaa42d",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 313,
+        "bytes": 2652211,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 313,
+        "files": 313,
+        "formal_source_files": 313,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-c0429d5743f0"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-409eaeb7b0a8.jsonl",
+      "scope": {
+        "kind": "file-bucket",
+        "root_count": 4,
+        "value": "MathFinLib/@files/all"
+      },
+      "snapshot_sha256": "bce88fdc2435ccdaf21101a665a16009bdd225e1739d77ffdecf0f6a1a4fc898",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 4,
+        "bytes": 1911446,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 4,
+        "files": 4,
+        "formal_source_files": 4,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-409eaeb7b0a8"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-9fd855ab7db8.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathFinLib/@subtrees/0"
+      },
+      "snapshot_sha256": "2b0d50829e2388b60dff405e71b1ba5f984ed626aa31eef76a57e2be0cea1fb1",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 45,
+        "bytes": 741985,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 45,
+        "files": 45,
+        "formal_source_files": 45,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-9fd855ab7db8"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-3af7bd3e8d8f.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathFinLib/@subtrees/1"
+      },
+      "snapshot_sha256": "854bf7ba5d118751e6d775f3157a33b32996451e464dfc8c35391da2726b61f5",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 32,
+        "bytes": 584130,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 32,
+        "files": 32,
+        "formal_source_files": 32,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-3af7bd3e8d8f"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-1015a763c24b.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathFinLib/@subtrees/3"
+      },
+      "snapshot_sha256": "5909c9260d6cad714e620a0f07a7ddc4460d02f93475b39d4e59c375f43042f7",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 90,
+        "bytes": 1588553,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 90,
+        "files": 90,
+        "formal_source_files": 90,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-1015a763c24b"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-4c95284b3360.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathFinLib/@subtrees/5"
+      },
+      "snapshot_sha256": "d2b33ad37275636d399fb995b8488ab7e2d110230ebf77d807bee284dffe9aab",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 244,
+        "bytes": 3337835,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 244,
+        "files": 244,
+        "formal_source_files": 244,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-4c95284b3360"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-de92fce65f18.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "MathFinLib/@subtrees/6"
+      },
+      "snapshot_sha256": "bb296c73958fb7dd2077608244fd9e1c503d204ab32f764397ac9e70590d9237",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 27,
+        "bytes": 290858,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 27,
+        "files": 27,
+        "formal_source_files": 27,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-de92fce65f18"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/formal-applied-math__formal-mathfin/RRU-4f1ec321f54b.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 3,
+        "value": "MathFinLib/@subtrees/d"
+      },
+      "snapshot_sha256": "0c387060fbecdd07118e0035175cda93e447fafc0f2e62dba3fd3d1d1578e2ad",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1639,
+        "bytes": 25424282,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1639,
+        "files": 1639,
+        "formal_source_files": 1639,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-4f1ec321f54b"
     }
   ]
 }
