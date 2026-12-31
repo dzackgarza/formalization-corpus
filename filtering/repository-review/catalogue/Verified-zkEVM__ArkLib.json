@@ -4,41 +4,141 @@
   "proof_assistant": "lean",
   "repository": "Verified-zkEVM__ArkLib",
   "schema_version": 1,
-  "source_revision": "deda46959a269473aa40b40a587028b86041a274",
-  "source_snapshot_sha256": "25cbaf63a106ee60ac42a34a22cc6cf927d92b17461b0642059fc07f2655258f",
+  "source_revision": "29200f540ba0b6248732f2623f20d46ba04d9a30",
+  "source_snapshot_sha256": "d1146445fefd302d35efe9840b0b8e8e52da4e0c3ad415d5ca0dc1561f01983a",
   "sync_group": "bulk",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 1989,
-    "bytes": 27620344,
+    "baseline_primary_retained": 2207,
+    "bytes": 31983425,
     "current_primary_excluded": 6,
-    "current_primary_retained": 1986,
-    "files": 1999,
-    "formal_source_files": 1989,
+    "current_primary_retained": 2204,
+    "files": 2217,
+    "formal_source_files": 2207,
     "unindexed_nonformal": 6
   },
   "transport": "git",
   "url": "https://github.com/Verified-zkEVM/ArkLib",
   "work_units": [
     {
-      "files_manifest": "filtering/repository-review/files/Verified-zkEVM__ArkLib/RRU-772fdd70ae84.jsonl",
+      "files_manifest": "filtering/repository-review/files/Verified-zkEVM__ArkLib/RRU-47e1eb86030c.jsonl",
       "scope": {
-        "kind": "repository",
-        "root_count": 0,
-        "value": "."
+        "kind": "file-bucket",
+        "root_count": 11,
+        "value": "./@files/all"
       },
-      "snapshot_sha256": "25cbaf63a106ee60ac42a34a22cc6cf927d92b17461b0642059fc07f2655258f",
+      "snapshot_sha256": "a697d5df3ac05f014ed143aed74483f905b5f27796db6c5c5a36e760ebfcc3f5",
       "stats": {
         "auxiliary_only": 1,
-        "baseline_primary_retained": 1989,
-        "bytes": 27620344,
-        "current_primary_excluded": 6,
-        "current_primary_retained": 1986,
-        "files": 1999,
-        "formal_source_files": 1989,
+        "baseline_primary_retained": 1,
+        "bytes": 353473,
+        "current_primary_excluded": 3,
+        "current_primary_retained": 1,
+        "files": 11,
+        "formal_source_files": 1,
         "unindexed_nonformal": 6
       },
-      "unit_id": "RRU-772fdd70ae84"
+      "unit_id": "RRU-47e1eb86030c"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/Verified-zkEVM__ArkLib/RRU-1a2693e0fe26.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/4"
+      },
+      "snapshot_sha256": "971523ab74fe4c4d258099296d01b5e38995c9a534cd9916877bdd04d177ca34",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 9374,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-1a2693e0fe26"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/Verified-zkEVM__ArkLib/RRU-856604696832.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 2,
+        "value": "./@subtrees/8"
+      },
+      "snapshot_sha256": "818cf28fc31b071707e74211b6aafeac253346a7daf7d42a567d6f475d2cb8a0",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 39,
+        "bytes": 219496,
+        "current_primary_excluded": 3,
+        "current_primary_retained": 36,
+        "files": 39,
+        "formal_source_files": 39,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-856604696832"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/Verified-zkEVM__ArkLib/RRU-689d89046efe.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/a"
+      },
+      "snapshot_sha256": "866e4b611bd828656e9e755d8f61f002ea0d7b5bd1dd31fa603fa52c862a4c9d",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 486,
+        "bytes": 4916582,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 486,
+        "files": 486,
+        "formal_source_files": 486,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-689d89046efe"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/Verified-zkEVM__ArkLib/RRU-5ede2027fca5.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/b"
+      },
+      "snapshot_sha256": "cebf618cda898979a649c1c836f6b716695008575ba41bf8072563983c02d429",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 551,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-5ede2027fca5"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/Verified-zkEVM__ArkLib/RRU-c47409210e70.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/f"
+      },
+      "snapshot_sha256": "f5a9afd153a3aefbb57801c4c2ea3c67f27143df367711a3eb58f70c6074ea78",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1679,
+        "bytes": 26483949,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1679,
+        "files": 1679,
+        "formal_source_files": 1679,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-c47409210e70"
     }
   ]
 }
