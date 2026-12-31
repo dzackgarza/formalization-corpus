@@ -4,18 +4,18 @@
   "proof_assistant": "lean",
   "repository": "LionSR__TNLean",
   "schema_version": 1,
-  "source_revision": "5cce4c5c13678136e06f71c69b32d0a687486f07",
-  "source_snapshot_sha256": "84a2febfa15124915161b41dc7115fc361e95b2819167fdfb058ede1259e372a",
+  "source_revision": "8f60ca82d95ec095af5f255d6abbef3218522372",
+  "source_snapshot_sha256": "66d6df44bc5a4295f54d0c71da1ef3111ab46afcad2011f6d828d0d5de7c0091",
   "sync_group": "bulk",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 4240,
-    "bytes": 68704642,
+    "baseline_primary_retained": 4465,
+    "bytes": 61176527,
     "current_primary_excluded": 3,
-    "current_primary_retained": 4240,
-    "files": 4251,
-    "formal_source_files": 4240,
-    "unindexed_nonformal": 7
+    "current_primary_retained": 4465,
+    "files": 4477,
+    "formal_source_files": 4465,
+    "unindexed_nonformal": 8
   },
   "transport": "git",
   "url": "https://github.com/LionSR/TNLean",
@@ -24,19 +24,19 @@
       "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-238d02838a6e.jsonl",
       "scope": {
         "kind": "file-bucket",
-        "root_count": 12,
+        "root_count": 13,
         "value": "./@files/all"
       },
-      "snapshot_sha256": "b33f5b23c8b71fcaabc29bbe18204ae9377ca3ca65a077ccd7a415b6d8fc3ae6",
+      "snapshot_sha256": "8dd4b8227cdfb8b081eda39502dd2bc670721a003635d4fe535c5076290e870d",
       "stats": {
         "auxiliary_only": 1,
         "baseline_primary_retained": 1,
-        "bytes": 167171,
+        "bytes": 398841,
         "current_primary_excluded": 3,
         "current_primary_retained": 1,
-        "files": 12,
+        "files": 13,
         "formal_source_files": 1,
-        "unindexed_nonformal": 7
+        "unindexed_nonformal": 8
       },
       "unit_id": "RRU-238d02838a6e"
     },
@@ -44,81 +44,41 @@
       "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-b91d63af120a.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 2,
+        "root_count": 1,
         "value": "./@subtrees/all"
       },
-      "snapshot_sha256": "888c6bff1b08fe6d1c7a0e96a16cdcc3a777a72f93063bfb2fc5156c3f10d21d",
+      "snapshot_sha256": "f51cfea38d858da559e1fb08e5b2125674d5880929c8ee53a0682ba4b731d62a",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 4,
-        "bytes": 20269,
+        "baseline_primary_retained": 9,
+        "bytes": 95636,
         "current_primary_excluded": 0,
-        "current_primary_retained": 4,
-        "files": 4,
-        "formal_source_files": 4,
+        "current_primary_retained": 9,
+        "files": 9,
+        "formal_source_files": 9,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-b91d63af120a"
     },
     {
-      "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-5142a97d3a39.jsonl",
-      "scope": {
-        "kind": "file-bucket",
-        "root_count": 7,
-        "value": "TNLean/@files/all"
-      },
-      "snapshot_sha256": "c90205d73ab06b916fcf897949fc597c25d9e656c2d2e544b83fbe2decbb7d10",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 7,
-        "bytes": 4741,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 7,
-        "files": 7,
-        "formal_source_files": 7,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-5142a97d3a39"
-    },
-    {
       "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-df29bdd2df62.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 6,
+        "root_count": 7,
         "value": "TNLean/@subtrees/all"
       },
-      "snapshot_sha256": "1ed8d2d6929037c1d84f0174f15d61dfe60c1f4943394dfdb671c2518c334105",
+      "snapshot_sha256": "fa02c7c47e6c44bedcde5320b6fb8c3dbfd276c5f438826e34fcaae16c400585",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1344,
-        "bytes": 19548913,
+        "baseline_primary_retained": 1418,
+        "bytes": 18884044,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1344,
-        "files": 1344,
-        "formal_source_files": 1344,
+        "current_primary_retained": 1418,
+        "files": 1418,
+        "formal_source_files": 1418,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-df29bdd2df62"
-    },
-    {
-      "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-60fba46aa85e.jsonl",
-      "scope": {
-        "kind": "file-bucket",
-        "root_count": 13,
-        "value": "TNLean/MPS/@files/all"
-      },
-      "snapshot_sha256": "2a6be33499e79e587c03fb49aa1dd33364b1bc73881b0d0defb95cf2fe997f01",
-      "stats": {
-        "auxiliary_only": 0,
-        "baseline_primary_retained": 13,
-        "bytes": 15377,
-        "current_primary_excluded": 0,
-        "current_primary_retained": 13,
-        "files": 13,
-        "formal_source_files": 13,
-        "unindexed_nonformal": 0
-      },
-      "unit_id": "RRU-60fba46aa85e"
     },
     {
       "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-69a0d450f717.jsonl",
@@ -127,15 +87,15 @@
         "root_count": 1,
         "value": "TNLean/MPS/@subtrees/0"
       },
-      "snapshot_sha256": "cac6b8acc4975bdee66703743ab3a39f8bad370d81ddb111283326234e5870d0",
+      "snapshot_sha256": "24dd958be4f9f7f9bb8bca4c180e2c3185880f83cd06301465d3b31101eba533",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 301,
-        "bytes": 4060112,
+        "baseline_primary_retained": 300,
+        "bytes": 3289264,
         "current_primary_excluded": 0,
-        "current_primary_retained": 301,
-        "files": 301,
-        "formal_source_files": 301,
+        "current_primary_retained": 300,
+        "files": 300,
+        "formal_source_files": 300,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-69a0d450f717"
@@ -147,15 +107,15 @@
         "root_count": 1,
         "value": "TNLean/MPS/@subtrees/2"
       },
-      "snapshot_sha256": "0a8514013840d4dc82de7e5920fd55fa525d3dbe959eab97b156716cc8f99e84",
+      "snapshot_sha256": "4efe722d4fb04a390f8a35d4084b7a7b609c0ea53599bb6ea3dea1323c590914",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 21,
-        "bytes": 359501,
+        "baseline_primary_retained": 18,
+        "bytes": 250701,
         "current_primary_excluded": 0,
-        "current_primary_retained": 21,
-        "files": 21,
-        "formal_source_files": 21,
+        "current_primary_retained": 18,
+        "files": 18,
+        "formal_source_files": 18,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-3134f12cebd4"
@@ -167,15 +127,15 @@
         "root_count": 3,
         "value": "TNLean/MPS/@subtrees/3"
       },
-      "snapshot_sha256": "ee814aa7402964a4a774c9430990ceba2a56187181c44e80f8869623a467493a",
+      "snapshot_sha256": "af5265a03442bd81d49eca946c757e48f6318b66607d095d772e3de568d8c946",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 368,
-        "bytes": 5215130,
+        "baseline_primary_retained": 398,
+        "bytes": 4032874,
         "current_primary_excluded": 0,
-        "current_primary_retained": 368,
-        "files": 368,
-        "formal_source_files": 368,
+        "current_primary_retained": 398,
+        "files": 398,
+        "formal_source_files": 398,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-b1991ac5740f"
@@ -187,15 +147,15 @@
         "root_count": 2,
         "value": "TNLean/MPS/@subtrees/4"
       },
-      "snapshot_sha256": "5607733bde33a88048e823e31cab95024fbd34b812ec10c1ea05d6d02ac8706a",
+      "snapshot_sha256": "6fbd013ab17d22c0b2234c41ffa0c223c1816cd229ef66cf30751d0ea06089e6",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 491,
-        "bytes": 10700922,
+        "baseline_primary_retained": 427,
+        "bytes": 7833783,
         "current_primary_excluded": 0,
-        "current_primary_retained": 491,
-        "files": 491,
-        "formal_source_files": 491,
+        "current_primary_retained": 427,
+        "files": 427,
+        "formal_source_files": 427,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-aac00777babb"
@@ -207,18 +167,38 @@
         "root_count": 2,
         "value": "TNLean/MPS/@subtrees/7"
       },
-      "snapshot_sha256": "ec4df1a7aaa8d3d8d4e24a142ebfedc855556b2311c5671bf902c891dcd619fc",
+      "snapshot_sha256": "d21b4d95307acb7e4ef9b05e7946783d9cf86cf8c7d51282ac887479e371e8b9",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 320,
-        "bytes": 5581277,
+        "baseline_primary_retained": 341,
+        "bytes": 4414623,
         "current_primary_excluded": 0,
-        "current_primary_retained": 320,
-        "files": 320,
-        "formal_source_files": 320,
+        "current_primary_retained": 341,
+        "files": 341,
+        "formal_source_files": 341,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-2ddbb9267669"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-ad7f9fb67e4c.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "TNLean/MPS/@subtrees/9"
+      },
+      "snapshot_sha256": "7018207a95011493f878f2382bc896cbf8291c6bc9b423a91234322512487856",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 6,
+        "bytes": 48641,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 6,
+        "files": 6,
+        "formal_source_files": 6,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-ad7f9fb67e4c"
     },
     {
       "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-26b91d5964ba.jsonl",
@@ -227,15 +207,15 @@
         "root_count": 1,
         "value": "TNLean/MPS/@subtrees/c"
       },
-      "snapshot_sha256": "03157ad78c2c385901d684cbe81e9edf05debf43ee8080e189f33901131bee62",
+      "snapshot_sha256": "81a8d14d49b948985d87739d8feff6c3b265933f3bf37ffbe2a51bb464b69d57",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 176,
-        "bytes": 2533619,
+        "baseline_primary_retained": 139,
+        "bytes": 1846077,
         "current_primary_excluded": 0,
-        "current_primary_retained": 176,
-        "files": 176,
-        "formal_source_files": 176,
+        "current_primary_retained": 139,
+        "files": 139,
+        "formal_source_files": 139,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-26b91d5964ba"
@@ -247,15 +227,15 @@
         "root_count": 1,
         "value": "TNLean/MPS/@subtrees/d"
       },
-      "snapshot_sha256": "cbedaf23af32736d350c61aef8dd5a527a6de72f1daf1981c8ef8a99836e4bb4",
+      "snapshot_sha256": "e680728ec7687ee4ebd94644ed15ac15ece864a172c0bc96d61455a8b3524c2e",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 345,
-        "bytes": 5169201,
+        "baseline_primary_retained": 321,
+        "bytes": 5310376,
         "current_primary_excluded": 0,
-        "current_primary_retained": 345,
-        "files": 345,
-        "formal_source_files": 345,
+        "current_primary_retained": 321,
+        "files": 321,
+        "formal_source_files": 321,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-a7d80bcd4e89"
@@ -267,15 +247,15 @@
         "root_count": 1,
         "value": "TNLean/MPS/@subtrees/e"
       },
-      "snapshot_sha256": "c16c656de9565f889a2538aa3ce7e8631b3294b193ec60bbfcacb859e4c1e59d",
+      "snapshot_sha256": "f2012afd1a58f8c038e495a47d5fd75ea5b16597cacbb94d6e35b48010929fb0",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 441,
-        "bytes": 8373602,
+        "baseline_primary_retained": 463,
+        "bytes": 7155971,
         "current_primary_excluded": 0,
-        "current_primary_retained": 441,
-        "files": 441,
-        "formal_source_files": 441,
+        "current_primary_retained": 463,
+        "files": 463,
+        "formal_source_files": 463,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-90def0afc2ea"
@@ -287,18 +267,58 @@
         "root_count": 1,
         "value": "TNLean/MPS/@subtrees/f"
       },
-      "snapshot_sha256": "3bc6ff3dc39d2b9c4ad330be137c6f32c07cadb4a61ae01a22b640e02552b148",
+      "snapshot_sha256": "0de9f7066ce754ecb5688d984c185f7c646e71235f5770913f29dda15367c129",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 408,
-        "bytes": 6954807,
+        "baseline_primary_retained": 622,
+        "bytes": 7613411,
         "current_primary_excluded": 0,
-        "current_primary_retained": 408,
-        "files": 408,
-        "formal_source_files": 408,
+        "current_primary_retained": 622,
+        "files": 622,
+        "formal_source_files": 622,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-c82b306a2660"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-1b5788f6fdc0.jsonl",
+      "scope": {
+        "kind": "direct-files",
+        "root_count": 1,
+        "value": "TNLean/MPS/Tensor.lean"
+      },
+      "snapshot_sha256": "1a67a9dd8328006dc6db65deedc4b17909f45fef81bb926ca0b63163cd4d1386",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 1821,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-1b5788f6fdc0"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/LionSR__TNLean/RRU-79363d9d9ef6.jsonl",
+      "scope": {
+        "kind": "direct-files",
+        "root_count": 1,
+        "value": "TNLean/QICLeanInterface.lean"
+      },
+      "snapshot_sha256": "8037c6175f547d7207fdc6df7438da10ee7426081bdf8b69416a2dca042fe83f",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 464,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-79363d9d9ef6"
     }
   ]
 }
