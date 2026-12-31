@@ -4,17 +4,17 @@
   "proof_assistant": "lean",
   "repository": "CBirkbeck__LeanBridge",
   "schema_version": 1,
-  "source_revision": "c6e813f0fb89528bffe84c5d4da484c07fd95dce",
-  "source_snapshot_sha256": "84a99d25c15cc3c8bfefec1105218d9dadbdfa6c3ea89637d7791f8159a9bedd",
+  "source_revision": "9bce80866512c4a60d9ea151a649f4ad14a863ea",
+  "source_snapshot_sha256": "faa47f9d5ca269eec9a6a15b2e5ea362a2d816c9872fce88e1163bdd5748f9d6",
   "sync_group": "routine",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 3991,
-    "bytes": 1595722209,
+    "baseline_primary_retained": 4757,
+    "bytes": 1603678180,
     "current_primary_excluded": 3,
-    "current_primary_retained": 3991,
-    "files": 3999,
-    "formal_source_files": 3991,
+    "current_primary_retained": 4757,
+    "files": 4765,
+    "formal_source_files": 4757,
     "unindexed_nonformal": 4
   },
   "transport": "git",
@@ -27,11 +27,11 @@
         "root_count": 9,
         "value": "./@files/all"
       },
-      "snapshot_sha256": "74b94f78fd2689d861b908e0bb99424293a3ffc3e84c596277147e153fb5ae57",
+      "snapshot_sha256": "0432eeb4086297ee1d5217008cab47c261f1689a73f60fd6fb26ecaa1ae67c18",
       "stats": {
         "auxiliary_only": 1,
         "baseline_primary_retained": 1,
-        "bytes": 158139,
+        "bytes": 180727,
         "current_primary_excluded": 3,
         "current_primary_retained": 1,
         "files": 9,
@@ -47,11 +47,11 @@
         "root_count": 1,
         "value": "./@subtrees/all"
       },
-      "snapshot_sha256": "c5ad28ba7ad5cc1097608543013e0528d7dc422110b90316dd83ef51583dff98",
+      "snapshot_sha256": "9a77af799e54b5887190e636981a75c4ab08d3edca391c6ef75f70468a7f8ada",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 54,
-        "bytes": 5740915,
+        "bytes": 6735389,
         "current_primary_excluded": 0,
         "current_primary_retained": 54,
         "files": 54,
@@ -67,7 +67,7 @@
         "root_count": 2,
         "value": "LeanBridge/@files/all"
       },
-      "snapshot_sha256": "f54cb21e8e944fa134160b7e3238f7ea7c654afab841db69b9cf27e5bab267dc",
+      "snapshot_sha256": "5f2533402d5cb699628f168abf371a7ab65fe24dc22365ac65c23b85e9ebbcaf",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 2,
@@ -81,24 +81,104 @@
       "unit_id": "RRU-8ed4e319b060"
     },
     {
-      "files_manifest": "filtering/repository-review/files/CBirkbeck__LeanBridge/RRU-9461c60db37d.jsonl",
+      "files_manifest": "filtering/repository-review/files/CBirkbeck__LeanBridge/RRU-e167be64777c.jsonl",
       "scope": {
         "kind": "subtree-bucket",
-        "root_count": 5,
-        "value": "LeanBridge/@subtrees/all"
+        "root_count": 1,
+        "value": "LeanBridge/@subtrees/2"
       },
-      "snapshot_sha256": "e1dec08209c5669c3dd32ec8fc9b49615ae32b83cfda407d60085ec4b0d7ad72",
+      "snapshot_sha256": "217494990b7b19ca52c3223d1e90367df9dd5da265aedcc27af491968275637f",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1742,
-        "bytes": 23605649,
+        "baseline_primary_retained": 4,
+        "bytes": 37151,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1742,
-        "files": 1742,
-        "formal_source_files": 1742,
+        "current_primary_retained": 4,
+        "files": 4,
+        "formal_source_files": 4,
         "unindexed_nonformal": 0
       },
-      "unit_id": "RRU-9461c60db37d"
+      "unit_id": "RRU-e167be64777c"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/CBirkbeck__LeanBridge/RRU-6f25f81c6c97.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "LeanBridge/@subtrees/6"
+      },
+      "snapshot_sha256": "aa3e0ba3a1c1676d0245614b05ee180875d02e7f0f80e385e23690d04fa83987",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1,
+        "bytes": 1971,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1,
+        "files": 1,
+        "formal_source_files": 1,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-6f25f81c6c97"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/CBirkbeck__LeanBridge/RRU-bb3ccdfa04ac.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "LeanBridge/@subtrees/9"
+      },
+      "snapshot_sha256": "a4c77f59b4fcb35f08abe4ef4db8ea899d4033bdae4754543af55b9c6b02f08e",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 142,
+        "bytes": 2764062,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 142,
+        "files": 142,
+        "formal_source_files": 142,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-bb3ccdfa04ac"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/CBirkbeck__LeanBridge/RRU-f1b1733bec10.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "LeanBridge/@subtrees/a"
+      },
+      "snapshot_sha256": "bd87337f1cd3c0b5ba15b41fa40c5b4d0cf903aa9baf83b0e3c0c44d2394c657",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 3,
+        "bytes": 11221,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 3,
+        "files": 3,
+        "formal_source_files": 3,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-f1b1733bec10"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/CBirkbeck__LeanBridge/RRU-b5e8f0627f71.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "LeanBridge/@subtrees/e"
+      },
+      "snapshot_sha256": "60eb06bf4ee39e2f494d8ef322663c7ef1ef72595f2c2666ceed48902acea9f1",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1874,
+        "bytes": 24722625,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1874,
+        "files": 1874,
+        "formal_source_files": 1874,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-b5e8f0627f71"
     },
     {
       "files_manifest": "filtering/repository-review/files/CBirkbeck__LeanBridge/RRU-1cd1a0f40e34.jsonl",
@@ -107,15 +187,15 @@
         "root_count": 4,
         "value": "LeanBridge/LMFDB/@subtrees/all"
       },
-      "snapshot_sha256": "2931f8804d51b96c908223b4db9f23586459126763043f9db204c95baaaf4962",
+      "snapshot_sha256": "3632925c2d12dde862dc13671a75b6947fa7f12be8b1e9c8b4b9a03cabf7cc15",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 27,
-        "bytes": 73754,
+        "baseline_primary_retained": 511,
+        "bytes": 3081282,
         "current_primary_excluded": 0,
-        "current_primary_retained": 27,
-        "files": 27,
-        "formal_source_files": 27,
+        "current_primary_retained": 511,
+        "files": 511,
+        "formal_source_files": 511,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-1cd1a0f40e34"
@@ -127,7 +207,7 @@
         "root_count": 11,
         "value": "LeanBridge/LMFDB/ModularForms/@files/all"
       },
-      "snapshot_sha256": "571d40d09609288d6f93972f05ab386e7ec5c069fa9c9a083b90a236829a4d11",
+      "snapshot_sha256": "60a1c3881318855ad5bdf215031e4b771d8b405067e51706b3ee2091e768482f",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 11,
