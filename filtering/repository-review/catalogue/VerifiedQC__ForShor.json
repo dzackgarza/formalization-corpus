@@ -4,41 +4,141 @@
   "proof_assistant": "lean",
   "repository": "VerifiedQC__ForShor",
   "schema_version": 1,
-  "source_revision": "183ae1cec4b2fc27a1a115dcbf8b2b74638e8cc2",
-  "source_snapshot_sha256": "53b68180579d04efb2a36fde10c5467b1f2423a60b562cfc5429dfbf192605ec",
+  "source_revision": "4dc78f0ae02ab033011f5787414784e083004a52",
+  "source_snapshot_sha256": "6c3546d897afcc37136b09fb1f205fa3c1656adb8da4167930a89be9e1051460",
   "sync_group": "bulk",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 1696,
-    "bytes": 24604733,
+    "baseline_primary_retained": 2071,
+    "bytes": 28310670,
     "current_primary_excluded": 2,
-    "current_primary_retained": 1696,
-    "files": 1704,
-    "formal_source_files": 1696,
+    "current_primary_retained": 2071,
+    "files": 2079,
+    "formal_source_files": 2071,
     "unindexed_nonformal": 5
   },
   "transport": "git",
   "url": "https://github.com/VerifiedQC/ForShor",
   "work_units": [
     {
-      "files_manifest": "filtering/repository-review/files/VerifiedQC__ForShor/RRU-bdd0a1acb57b.jsonl",
+      "files_manifest": "filtering/repository-review/files/VerifiedQC__ForShor/RRU-5b357e78bd43.jsonl",
       "scope": {
-        "kind": "repository",
-        "root_count": 0,
-        "value": "."
+        "kind": "file-bucket",
+        "root_count": 10,
+        "value": "./@files/all"
       },
-      "snapshot_sha256": "53b68180579d04efb2a36fde10c5467b1f2423a60b562cfc5429dfbf192605ec",
+      "snapshot_sha256": "bdb5b097b64c1b1f225d0220d439d3b2e21f79fed986193316569defd7d9db8e",
       "stats": {
         "auxiliary_only": 1,
-        "baseline_primary_retained": 1696,
-        "bytes": 24604733,
+        "baseline_primary_retained": 2,
+        "bytes": 296642,
         "current_primary_excluded": 2,
-        "current_primary_retained": 1696,
-        "files": 1704,
-        "formal_source_files": 1696,
+        "current_primary_retained": 2,
+        "files": 10,
+        "formal_source_files": 2,
         "unindexed_nonformal": 5
       },
-      "unit_id": "RRU-bdd0a1acb57b"
+      "unit_id": "RRU-5b357e78bd43"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/VerifiedQC__ForShor/RRU-e5c5d39d7960.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/0"
+      },
+      "snapshot_sha256": "7aed8bfc5a9dd922d3fea6f82ff14e2afcc8c2747c86111b5bde7b2c92b1df65",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 221,
+        "bytes": 2895581,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 221,
+        "files": 221,
+        "formal_source_files": 221,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-e5c5d39d7960"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/VerifiedQC__ForShor/RRU-7fa49d70d2ce.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/3"
+      },
+      "snapshot_sha256": "47ede855a3b955a09a71365028ae668b38d8a9b1fb45039048a3fffd1c02efbd",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 259,
+        "bytes": 1792208,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 259,
+        "files": 259,
+        "formal_source_files": 259,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-7fa49d70d2ce"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/VerifiedQC__ForShor/RRU-9658c13d2914.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/8"
+      },
+      "snapshot_sha256": "7f4b699d5ed8944574465a73ac896300f97831babc6b64b73f3647600002f224",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 5,
+        "bytes": 51237,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 5,
+        "files": 5,
+        "formal_source_files": 5,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-9658c13d2914"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/VerifiedQC__ForShor/RRU-581fed6a4885.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/9"
+      },
+      "snapshot_sha256": "aacb1afceefe576d67ee367ce499c5ce7d982379c2571299fd23e0a9d96ddead",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 4,
+        "bytes": 2959,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 4,
+        "files": 4,
+        "formal_source_files": 4,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-581fed6a4885"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/VerifiedQC__ForShor/RRU-422485ce776d.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/d"
+      },
+      "snapshot_sha256": "6e76085f856780868c5a062617380875c171249fa61f2de86f78a8ef881b8f49",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1580,
+        "bytes": 23272043,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1580,
+        "files": 1580,
+        "formal_source_files": 1580,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-422485ce776d"
     }
   ]
 }
