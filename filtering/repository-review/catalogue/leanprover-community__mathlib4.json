@@ -4,18 +4,18 @@
   "proof_assistant": "lean",
   "repository": "leanprover-community__mathlib4",
   "schema_version": 1,
-  "source_revision": "8c2d28332cf6b2b1ce7a29ffcd89f5c878195765",
-  "source_snapshot_sha256": "70c1f43f1cd25fef5df604fabf55eda1c61e296ffb2f1c45716ee1281f583eba",
+  "source_revision": "a8e907f550fdd93255cecd4b171bfde554d8baf1",
+  "source_snapshot_sha256": "6ac78330552be24ded7fe0657e508a5dc4f51e18985c3834555a15065cfd48cf",
   "sync_group": "routine",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 9411,
-    "bytes": 105331201,
+    "baseline_primary_retained": 9438,
+    "bytes": 105352530,
     "current_primary_excluded": 2,
-    "current_primary_retained": 9411,
-    "files": 9422,
-    "formal_source_files": 9411,
-    "unindexed_nonformal": 8
+    "current_primary_retained": 9438,
+    "files": 9450,
+    "formal_source_files": 9438,
+    "unindexed_nonformal": 9
   },
   "transport": "git",
   "url": "https://github.com/leanprover-community/mathlib4",
@@ -24,19 +24,19 @@
       "files_manifest": "filtering/repository-review/files/leanprover-community__mathlib4/RRU-64280b03bb78.jsonl",
       "scope": {
         "kind": "file-bucket",
-        "root_count": 17,
+        "root_count": 18,
         "value": "./@files/all"
       },
-      "snapshot_sha256": "d3c0cd766deaa9e53d021a02f2d72d3debb17af9f22a23b43099936e61cb0a73",
+      "snapshot_sha256": "f7385d8ed50aa58fbf3965794f6d856f2aff57d61f62f9718eee752779da51b1",
       "stats": {
         "auxiliary_only": 1,
         "baseline_primary_retained": 6,
-        "bytes": 530076,
+        "bytes": 531941,
         "current_primary_excluded": 2,
         "current_primary_retained": 6,
-        "files": 17,
+        "files": 18,
         "formal_source_files": 6,
-        "unindexed_nonformal": 8
+        "unindexed_nonformal": 9
       },
       "unit_id": "RRU-64280b03bb78"
     },
@@ -47,15 +47,15 @@
         "root_count": 8,
         "value": "./@subtrees/all"
       },
-      "snapshot_sha256": "63d4b65867986fe116dadabf463307bc8f1c76d0281c74ea1e74ab505d80a93d",
+      "snapshot_sha256": "b5d8af556e3fa95cba224a1097b6e6f184d646ed10ae449af14086515db61a4f",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 618,
-        "bytes": 3125221,
+        "baseline_primary_retained": 621,
+        "bytes": 3163901,
         "current_primary_excluded": 0,
-        "current_primary_retained": 618,
-        "files": 618,
-        "formal_source_files": 618,
+        "current_primary_retained": 621,
+        "files": 621,
+        "formal_source_files": 621,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-59be611d3d2e"
@@ -67,11 +67,11 @@
         "root_count": 2,
         "value": "Mathlib/@files/all"
       },
-      "snapshot_sha256": "d6b2c4dea29878396ed5e5063b8b93389ac10e6dde54680721b812f7f8d03f8f",
+      "snapshot_sha256": "b9a87a54decf2ff4bd5c68471b98e560c169baa92bcaf744c1044b821ca0d8ff",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 2,
-        "bytes": 27637,
+        "bytes": 27823,
         "current_primary_excluded": 0,
         "current_primary_retained": 2,
         "files": 2,
@@ -87,15 +87,15 @@
         "root_count": 1,
         "value": "Mathlib/@subtrees/0"
       },
-      "snapshot_sha256": "7f437df14f236cbbbb4029e95c43481a7bc2657c9cdf8d864870584113c7706a",
+      "snapshot_sha256": "42d8e55e61f9e6a5fbb094b97d6ee0c267e96e21b6fc313b1e2100f2f92bf5c2",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1419,
-        "bytes": 13457993,
+        "baseline_primary_retained": 1420,
+        "bytes": 13410477,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1419,
-        "files": 1419,
-        "formal_source_files": 1419,
+        "current_primary_retained": 1420,
+        "files": 1420,
+        "formal_source_files": 1420,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-95fd5184b260"
@@ -107,11 +107,11 @@
         "root_count": 1,
         "value": "Mathlib/@subtrees/1"
       },
-      "snapshot_sha256": "42e757dfdaf70fa3fe4d5abbe0b417393db42ab34c473d9a5eedf77e238ad5ef",
+      "snapshot_sha256": "c63aca40a3571cd5140338f3ba78f3ee0783dd13639dd0b19b2191c5f3f470a8",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 193,
-        "bytes": 2627654,
+        "bytes": 2632720,
         "current_primary_excluded": 0,
         "current_primary_retained": 193,
         "files": 193,
@@ -127,15 +127,15 @@
         "root_count": 4,
         "value": "Mathlib/@subtrees/2"
       },
-      "snapshot_sha256": "cc0fe9de299e6c47fc4b2764cf15729b95c71b79a018bdf38068712cd06642b0",
+      "snapshot_sha256": "55dd13a93e9000561f18217f35ff044468f701ee07d0381a08715593073861af",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 575,
-        "bytes": 9767457,
+        "baseline_primary_retained": 578,
+        "bytes": 9763837,
         "current_primary_excluded": 0,
-        "current_primary_retained": 575,
-        "files": 575,
-        "formal_source_files": 575,
+        "current_primary_retained": 578,
+        "files": 578,
+        "formal_source_files": 578,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-773c77ab6116"
@@ -147,15 +147,15 @@
         "root_count": 3,
         "value": "Mathlib/@subtrees/3"
       },
-      "snapshot_sha256": "a6db129cbb36358755b52d7a6a3be45982b48b0d24b5276f92a411c8b3609098",
+      "snapshot_sha256": "0e05edf7711541ceac4352a2d6acf99b39b047807a28f8102ab4599c8bfb7994",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 573,
-        "bytes": 6500984,
+        "baseline_primary_retained": 576,
+        "bytes": 6515797,
         "current_primary_excluded": 0,
-        "current_primary_retained": 573,
-        "files": 573,
-        "formal_source_files": 573,
+        "current_primary_retained": 576,
+        "files": 576,
+        "formal_source_files": 576,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-c565e15b23a2"
@@ -167,15 +167,15 @@
         "root_count": 2,
         "value": "Mathlib/@subtrees/4"
       },
-      "snapshot_sha256": "da637b2373d9f8f3986b0fbbbf18ccfcb531dc5a7152eff259474117caa367a8",
+      "snapshot_sha256": "d579cfa11abe7ced08669bda989eece8df584f23800fb8368ef3abdf5869adb4",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 182,
-        "bytes": 2404842,
+        "baseline_primary_retained": 183,
+        "bytes": 2401038,
         "current_primary_excluded": 0,
-        "current_primary_retained": 182,
-        "files": 182,
-        "formal_source_files": 182,
+        "current_primary_retained": 183,
+        "files": 183,
+        "formal_source_files": 183,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-812717aeb88c"
@@ -187,15 +187,15 @@
         "root_count": 1,
         "value": "Mathlib/@subtrees/5"
       },
-      "snapshot_sha256": "8ed58c46176711a5649e834e9008afaa50a726484e31d3d193e6e772306b5802",
+      "snapshot_sha256": "158d3c2fe08d2ab11a349395d544d928bb2add32d961b2723c1a94a91d487445",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 657,
-        "bytes": 5431142,
+        "baseline_primary_retained": 647,
+        "bytes": 5403220,
         "current_primary_excluded": 0,
-        "current_primary_retained": 657,
-        "files": 657,
-        "formal_source_files": 657,
+        "current_primary_retained": 647,
+        "files": 647,
+        "formal_source_files": 647,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-4a9c34e4a856"
@@ -207,11 +207,11 @@
         "root_count": 1,
         "value": "Mathlib/@subtrees/6"
       },
-      "snapshot_sha256": "de7d4c7d8d53a3635a82026e0b45120536d7fb53c93f0a4ac14f6aa6ee75594c",
+      "snapshot_sha256": "3be9d3af49af413f62ebbae4390761ac3dc18657985746dc4248bd272d492ee2",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 38,
-        "bytes": 389538,
+        "bytes": 387787,
         "current_primary_excluded": 0,
         "current_primary_retained": 38,
         "files": 38,
@@ -227,11 +227,11 @@
         "root_count": 3,
         "value": "Mathlib/@subtrees/7"
       },
-      "snapshot_sha256": "59e433525ad888648542af175bf4b3c31f254afbdc5da00ef43e484e2be57fbd",
+      "snapshot_sha256": "a080f3810c4b0b600e7f019098a5fd3c28f72641271ee65bf38d0c2a3810e23d",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 137,
-        "bytes": 1567457,
+        "bytes": 1600605,
         "current_primary_excluded": 0,
         "current_primary_retained": 137,
         "files": 137,
@@ -247,11 +247,11 @@
         "root_count": 2,
         "value": "Mathlib/@subtrees/8"
       },
-      "snapshot_sha256": "6815bcb82420cc8dacc7eabef1e510e9792828d85736e47dd205de78f0c9b54b",
+      "snapshot_sha256": "64ab68f98352f0a5d16b027847749daa42f200b2b12383b156fa17ed3e688069",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 996,
-        "bytes": 12081586,
+        "bytes": 12079699,
         "current_primary_excluded": 0,
         "current_primary_retained": 996,
         "files": 996,
@@ -267,11 +267,11 @@
         "root_count": 3,
         "value": "Mathlib/@subtrees/9"
       },
-      "snapshot_sha256": "9efe77095f5abff4afadbf03a448991b1b14b90a6371bfd57c52917922c691ef",
+      "snapshot_sha256": "dee78425cc49d27d72ac05c557b907c7bc3884eea9b9ba983ecc5418531f4f0c",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 220,
-        "bytes": 2707039,
+        "bytes": 2691854,
         "current_primary_excluded": 0,
         "current_primary_retained": 220,
         "files": 220,
@@ -287,15 +287,15 @@
         "root_count": 1,
         "value": "Mathlib/@subtrees/a"
       },
-      "snapshot_sha256": "a4d73deece5a829987396650588bc0c75ee0e96c12f85c3a1085961b0d497861",
+      "snapshot_sha256": "4f6297e6850bfd5bb52563fb9cbf18a6503af72af88cac0f5fc19b0eaae0207d",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 141,
-        "bytes": 2300106,
+        "baseline_primary_retained": 142,
+        "bytes": 2302024,
         "current_primary_excluded": 0,
-        "current_primary_retained": 141,
-        "files": 141,
-        "formal_source_files": 141,
+        "current_primary_retained": 142,
+        "files": 142,
+        "formal_source_files": 142,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-c218859c9c8b"
@@ -307,15 +307,15 @@
         "root_count": 2,
         "value": "Mathlib/@subtrees/b"
       },
-      "snapshot_sha256": "65d586398eb4892722110f24e51da8304a6d4eeb40aa8a8b02ad3a41e2b94b00",
+      "snapshot_sha256": "c26e3e1f2bc60fb8ce446080008d6eb1a011719128595136ad708eaf0cad898c",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1053,
-        "bytes": 12949293,
+        "baseline_primary_retained": 1056,
+        "bytes": 12928933,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1053,
-        "files": 1053,
-        "formal_source_files": 1053,
+        "current_primary_retained": 1056,
+        "files": 1056,
+        "formal_source_files": 1056,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-4a2ed3c59c30"
@@ -327,15 +327,15 @@
         "root_count": 2,
         "value": "Mathlib/@subtrees/c"
       },
-      "snapshot_sha256": "ee4cd4b1c9fb94c896a5445ed85ab3c639cc2da83d08b37df1af99bfbe555b8b",
+      "snapshot_sha256": "656d0f3fd0a0f937767d97f8a31200b52890bece6a73b653204bea9a14e04fbd",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1228,
-        "bytes": 12523698,
+        "baseline_primary_retained": 1231,
+        "bytes": 12470112,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1228,
-        "files": 1228,
-        "formal_source_files": 1228,
+        "current_primary_retained": 1231,
+        "files": 1231,
+        "formal_source_files": 1231,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-e87368644d7b"
@@ -347,11 +347,11 @@
         "root_count": 1,
         "value": "Mathlib/@subtrees/d"
       },
-      "snapshot_sha256": "0c2cb353d87bf51c223ea345c46fd4026f17c2e55fa2f9c4aaf8d82d446d264f",
+      "snapshot_sha256": "9e85b9a415374bd789130ec8ece544f9821f0576548dab341f94316ac2170c1a",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 52,
-        "bytes": 550090,
+        "bytes": 551498,
         "current_primary_excluded": 0,
         "current_primary_retained": 52,
         "files": 52,
@@ -367,11 +367,11 @@
         "root_count": 1,
         "value": "Mathlib/@subtrees/e"
       },
-      "snapshot_sha256": "8c21e3c03f91794592bdb8917e394923eb575a1a54d41eefb15cfbb2d3b4b0e0",
+      "snapshot_sha256": "77bd5822a09542d0ce29aefa9d6260bf0ed25671fdc6158c24a39b2e1868225e",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 1,
-        "bytes": 411,
+        "bytes": 345,
         "current_primary_excluded": 0,
         "current_primary_retained": 1,
         "files": 1,
@@ -387,15 +387,15 @@
         "root_count": 4,
         "value": "Mathlib/@subtrees/f"
       },
-      "snapshot_sha256": "0a9630c5ac51be375856e60f2a48f43de2548f9f39cb066ac249210dffc9d89d",
+      "snapshot_sha256": "0c1cb42bd07f6a442be61fad68f35998f1ae00035deeffd85369e709338ef3a3",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1320,
-        "bytes": 16388977,
+        "baseline_primary_retained": 1339,
+        "bytes": 16488919,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1320,
-        "files": 1320,
-        "formal_source_files": 1320,
+        "current_primary_retained": 1339,
+        "files": 1339,
+        "formal_source_files": 1339,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-b7d3b182ef9a"
