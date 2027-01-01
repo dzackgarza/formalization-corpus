@@ -4,41 +4,121 @@
   "proof_assistant": "lean",
   "repository": "leanprover-community__physlib",
   "schema_version": 1,
-  "source_revision": "9e41c325e7102c87ca15c8f293f622672c34a3e3",
-  "source_snapshot_sha256": "2bc3c96b2080f5cdcd3db970504bad7b5b646c88e6d4b2b3ac1d1fd6c0d2d965",
+  "source_revision": "c791c6d9212001e896df1cc27697fc266762c8fc",
+  "source_snapshot_sha256": "18619a105181c0fe8223ac1831bdaca9c6888e5e54ed0df9ed7975e7e8a7db2a",
   "sync_group": "routine",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 1844,
-    "bytes": 21169472,
+    "baseline_primary_retained": 2026,
+    "bytes": 23607991,
     "current_primary_excluded": 4,
-    "current_primary_retained": 1844,
-    "files": 1858,
-    "formal_source_files": 1845,
+    "current_primary_retained": 2026,
+    "files": 2040,
+    "formal_source_files": 2027,
     "unindexed_nonformal": 9
   },
   "transport": "git",
   "url": "https://github.com/leanprover-community/physlib",
   "work_units": [
     {
-      "files_manifest": "filtering/repository-review/files/leanprover-community__physlib/RRU-6ecbcea38cf8.jsonl",
+      "files_manifest": "filtering/repository-review/files/leanprover-community__physlib/RRU-67ee6d797505.jsonl",
       "scope": {
-        "kind": "repository",
-        "root_count": 0,
-        "value": "."
+        "kind": "file-bucket",
+        "root_count": 17,
+        "value": "./@files/all"
       },
-      "snapshot_sha256": "2bc3c96b2080f5cdcd3db970504bad7b5b646c88e6d4b2b3ac1d1fd6c0d2d965",
+      "snapshot_sha256": "47c6b27d6c2f1d4f633efd75ad1efeab7ca95e3345e695d24494ef512f49ca17",
       "stats": {
         "auxiliary_only": 1,
-        "baseline_primary_retained": 1844,
-        "bytes": 21169472,
-        "current_primary_excluded": 4,
-        "current_primary_retained": 1844,
-        "files": 1858,
-        "formal_source_files": 1845,
+        "baseline_primary_retained": 4,
+        "bytes": 180773,
+        "current_primary_excluded": 3,
+        "current_primary_retained": 4,
+        "files": 17,
+        "formal_source_files": 4,
         "unindexed_nonformal": 9
       },
-      "unit_id": "RRU-6ecbcea38cf8"
+      "unit_id": "RRU-67ee6d797505"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover-community__physlib/RRU-2792caa82269.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/8"
+      },
+      "snapshot_sha256": "e8696ce784d0ecda51eaa7ae90664f7270711aafd60f7734b4fd66ed770c727b",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 34,
+        "bytes": 280136,
+        "current_primary_excluded": 1,
+        "current_primary_retained": 34,
+        "files": 35,
+        "formal_source_files": 35,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-2792caa82269"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover-community__physlib/RRU-3e2c7c748916.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/9"
+      },
+      "snapshot_sha256": "dd933e5f41d20b76ebb59c85f85c7cc070b2a76db41498be60de8ebbb74ad84d",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 1094,
+        "bytes": 13597765,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 1094,
+        "files": 1094,
+        "formal_source_files": 1094,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-3e2c7c748916"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover-community__physlib/RRU-51252045d2b9.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/a"
+      },
+      "snapshot_sha256": "bcc4128a1721cfe8fb0394889710602019dbc0be98c5bf7bcd4aa1f084621e30",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 81,
+        "bytes": 1964834,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 81,
+        "files": 81,
+        "formal_source_files": 81,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-51252045d2b9"
+    },
+    {
+      "files_manifest": "filtering/repository-review/files/leanprover-community__physlib/RRU-197afdb2b68d.jsonl",
+      "scope": {
+        "kind": "subtree-bucket",
+        "root_count": 1,
+        "value": "./@subtrees/d"
+      },
+      "snapshot_sha256": "3df5398c9cf0326729309f1560531a93572a05fc682e8d0135f84bf24111a50c",
+      "stats": {
+        "auxiliary_only": 0,
+        "baseline_primary_retained": 813,
+        "bytes": 7584483,
+        "current_primary_excluded": 0,
+        "current_primary_retained": 813,
+        "files": 813,
+        "formal_source_files": 813,
+        "unindexed_nonformal": 0
+      },
+      "unit_id": "RRU-197afdb2b68d"
     }
   ]
 }
