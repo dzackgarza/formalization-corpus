@@ -4,18 +4,18 @@
   "proof_assistant": "lean",
   "repository": "callitanything__lean-complex-geometry",
   "schema_version": 1,
-  "source_revision": "894b7b8b827e5ae4abeed1fa600b1f9496dc44c8",
-  "source_snapshot_sha256": "ee6a5a48e8311caa4c4e29891873360f2277170b2c23aaf50a849aabdaa9c9b0",
+  "source_revision": "3bdac905306eb879cdcee049d46c9d8707048408",
+  "source_snapshot_sha256": "caf043941d6f878f2a2ebd7c9daa1a04b02e42d40d94a08553515079c894dbac",
   "sync_group": "routine",
   "totals": {
     "auxiliary_only": 1,
-    "baseline_primary_retained": 13696,
-    "bytes": 86020086,
+    "baseline_primary_retained": 13870,
+    "bytes": 87487362,
     "current_primary_excluded": 3,
-    "current_primary_retained": 13696,
-    "files": 13708,
-    "formal_source_files": 13696,
-    "unindexed_nonformal": 8
+    "current_primary_retained": 13870,
+    "files": 13884,
+    "formal_source_files": 13870,
+    "unindexed_nonformal": 10
   },
   "transport": "git",
   "url": "https://github.com/callitanything/lean-complex-geometry",
@@ -24,19 +24,19 @@
       "files_manifest": "filtering/repository-review/files/callitanything__lean-complex-geometry/RRU-69c203ca3e0e.jsonl",
       "scope": {
         "kind": "file-bucket",
-        "root_count": 13,
+        "root_count": 15,
         "value": "./@files/all"
       },
-      "snapshot_sha256": "8727e4304a6b63aa3f63d57aab7a86b34c7c5274df6d4740df55344061d0574e",
+      "snapshot_sha256": "7a2715eceb205e3aae873c2e4256bf1370becc5c82a0dd26843e753bcaffa89a",
       "stats": {
         "auxiliary_only": 1,
         "baseline_primary_retained": 1,
-        "bytes": 752359,
+        "bytes": 517184,
         "current_primary_excluded": 3,
         "current_primary_retained": 1,
-        "files": 13,
+        "files": 15,
         "formal_source_files": 1,
-        "unindexed_nonformal": 8
+        "unindexed_nonformal": 10
       },
       "unit_id": "RRU-69c203ca3e0e"
     },
@@ -47,15 +47,15 @@
         "root_count": 2,
         "value": "./@subtrees/all"
       },
-      "snapshot_sha256": "bc844242ff47054bbcc9595efe97944206cf108c3931a7445448793572153aa7",
+      "snapshot_sha256": "bb98204a3be822b1510f52bfb184c22154214eaa8f71a81a55ecd4e24306af22",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 4,
-        "bytes": 2241752,
+        "baseline_primary_retained": 5,
+        "bytes": 2355261,
         "current_primary_excluded": 0,
-        "current_primary_retained": 4,
-        "files": 4,
-        "formal_source_files": 4,
+        "current_primary_retained": 5,
+        "files": 5,
+        "formal_source_files": 5,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-8a1859249f20"
@@ -67,15 +67,15 @@
         "root_count": 1,
         "value": "ComplexGeometry/@subtrees/0"
       },
-      "snapshot_sha256": "8ad6388b0eeeda611ede07b1e0f77b7349fdc67edb7cfb4345b6481c85f6dff8",
+      "snapshot_sha256": "a0e436bcb07e7ba4a9aea216d937861cfd58aa7fdf6eed82018fae32b967998b",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 408,
-        "bytes": 1314728,
+        "baseline_primary_retained": 440,
+        "bytes": 1584269,
         "current_primary_excluded": 0,
-        "current_primary_retained": 408,
-        "files": 408,
-        "formal_source_files": 408,
+        "current_primary_retained": 440,
+        "files": 440,
+        "formal_source_files": 440,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-d2fd35e1333f"
@@ -87,11 +87,11 @@
         "root_count": 1,
         "value": "ComplexGeometry/@subtrees/1"
       },
-      "snapshot_sha256": "91e728c2b7aaff31c62b249d1fc0a311d86e947224fa3e53beae5bb3dbe2e9fd",
+      "snapshot_sha256": "f6c087b9bbd2ac88149d378103e9428bfb954d913705bbf6a17a08ba7642aa4c",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 249,
-        "bytes": 894218,
+        "bytes": 893585,
         "current_primary_excluded": 0,
         "current_primary_retained": 249,
         "files": 249,
@@ -107,11 +107,11 @@
         "root_count": 1,
         "value": "ComplexGeometry/@subtrees/2"
       },
-      "snapshot_sha256": "e4280d9f47a443023eb94e0b609ac494e8ef370f4e1c4ebc808cc73fd113938b",
+      "snapshot_sha256": "408f4caa44a067fa8c228b50f0c8cf6497cdc84b786e26aaa5f6dc8d1cc18437",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 541,
-        "bytes": 1515974,
+        "bytes": 1527703,
         "current_primary_excluded": 0,
         "current_primary_retained": 541,
         "files": 541,
@@ -127,15 +127,15 @@
         "root_count": 1,
         "value": "ComplexGeometry/@subtrees/3"
       },
-      "snapshot_sha256": "849595bf1b77ef58011bed7f9b44ce405dbbec0ac0b0e807f8be6e11ab588d49",
+      "snapshot_sha256": "a596cb540191dffb5c2d6939de2a4bde3e76a50cb6a71d0b8fa3d667fb3df062",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 624,
-        "bytes": 1631892,
+        "baseline_primary_retained": 667,
+        "bytes": 1998039,
         "current_primary_excluded": 0,
-        "current_primary_retained": 624,
-        "files": 624,
-        "formal_source_files": 624,
+        "current_primary_retained": 667,
+        "files": 667,
+        "formal_source_files": 667,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-7e9287afe2e7"
@@ -147,15 +147,15 @@
         "root_count": 1,
         "value": "ComplexGeometry/@subtrees/5"
       },
-      "snapshot_sha256": "633321e124e1869329a95f962da802b10277d85c233f72b098d842c9b8cb7b83",
+      "snapshot_sha256": "9603d01e66d33a57a50e55ea7c92acf9972f0de4676934fd9ff1b4b47cba345e",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 1679,
-        "bytes": 4971632,
+        "baseline_primary_retained": 1688,
+        "bytes": 5063117,
         "current_primary_excluded": 0,
-        "current_primary_retained": 1679,
-        "files": 1679,
-        "formal_source_files": 1679,
+        "current_primary_retained": 1688,
+        "files": 1688,
+        "formal_source_files": 1688,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-7086c315e3d5"
@@ -167,15 +167,15 @@
         "root_count": 3,
         "value": "ComplexGeometry/@subtrees/6"
       },
-      "snapshot_sha256": "008e052b105ef8e629f6de2df64e0eacada833909823dd68da874a563c0a7cf6",
+      "snapshot_sha256": "4ef0c5bae29d4efe83b99bc41fb69d70a7f61f335cbd7b9a105bcfcd2361f8d6",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 756,
-        "bytes": 2114248,
+        "baseline_primary_retained": 780,
+        "bytes": 2340868,
         "current_primary_excluded": 0,
-        "current_primary_retained": 756,
-        "files": 756,
-        "formal_source_files": 756,
+        "current_primary_retained": 780,
+        "files": 780,
+        "formal_source_files": 780,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-bc9a24b6d96f"
@@ -187,15 +187,15 @@
         "root_count": 2,
         "value": "ComplexGeometry/@subtrees/7"
       },
-      "snapshot_sha256": "7b930f35c3dcc34469c9c3fc8fb91e6a32a1636d1302afa62fbf03531c59bd90",
+      "snapshot_sha256": "8df3f680770a2fe947f000734ffbd3db28206227c33e5ed07887775014f05848",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 259,
-        "bytes": 809960,
+        "baseline_primary_retained": 273,
+        "bytes": 920064,
         "current_primary_excluded": 0,
-        "current_primary_retained": 259,
-        "files": 259,
-        "formal_source_files": 259,
+        "current_primary_retained": 273,
+        "files": 273,
+        "formal_source_files": 273,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-7405c21ae50f"
@@ -207,15 +207,15 @@
         "root_count": 1,
         "value": "ComplexGeometry/@subtrees/b"
       },
-      "snapshot_sha256": "5594e9a0aef5ee04b38052ad529dbc3b8b0bb5de438630c4399440cc23e84775",
+      "snapshot_sha256": "23c34cc6bf1f306e62057b49cba13af48d4081cae92848231e22845024aeb03c",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 383,
-        "bytes": 1115164,
+        "baseline_primary_retained": 384,
+        "bytes": 1120509,
         "current_primary_excluded": 0,
-        "current_primary_retained": 383,
-        "files": 383,
-        "formal_source_files": 383,
+        "current_primary_retained": 384,
+        "files": 384,
+        "formal_source_files": 384,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-d7e3b76a30bc"
@@ -227,11 +227,11 @@
         "root_count": 1,
         "value": "ComplexGeometry/@subtrees/d"
       },
-      "snapshot_sha256": "4df38f51b32689258aca4c42b8fe8fcba502cf01b174f58b13bdbe18fa3ed7f1",
+      "snapshot_sha256": "673a0a8e8da5b999b339c3c51c65a529609fc494d2734715cbb639e6b27ea373",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 181,
-        "bytes": 492236,
+        "bytes": 491790,
         "current_primary_excluded": 0,
         "current_primary_retained": 181,
         "files": 181,
@@ -247,15 +247,15 @@
         "root_count": 2,
         "value": "hrr/@subtrees/all"
       },
-      "snapshot_sha256": "dcc7ff73894607e835e344d8dbff702f021c0786080a174e1538a2a1dbde8e12",
+      "snapshot_sha256": "1c92f2ff25ed929da841e65bd4417c37bd04708800057b8634b5b9f1946cc347",
       "stats": {
         "auxiliary_only": 0,
-        "baseline_primary_retained": 213,
-        "bytes": 657422,
+        "baseline_primary_retained": 263,
+        "bytes": 1164758,
         "current_primary_excluded": 0,
-        "current_primary_retained": 213,
-        "files": 213,
-        "formal_source_files": 213,
+        "current_primary_retained": 263,
+        "files": 263,
+        "formal_source_files": 263,
         "unindexed_nonformal": 0
       },
       "unit_id": "RRU-e9d80f09d573"
@@ -267,11 +267,11 @@
         "root_count": 1,
         "value": "hrr/ComplexGeometryHRR.lean"
       },
-      "snapshot_sha256": "80141ce9d0e8f94870bc28f52c9d69e2a07b4b65633358741b02417ba0b34066",
+      "snapshot_sha256": "028a26232fc7478700f3083a7bdf7093aeaf3ee254494fdba2ba12307a9d2c14",
       "stats": {
         "auxiliary_only": 0,
         "baseline_primary_retained": 1,
-        "bytes": 851,
+        "bytes": 2565,
         "current_primary_excluded": 0,
         "current_primary_retained": 1,
         "files": 1,
