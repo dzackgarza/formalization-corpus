@@ -1,6 +1,6 @@
 {
-  "corpus_git_commit": "ade47d98abcd8658cee1e0be327cfbd469e403ad",
-  "generated_at": "2027-01-01T14:49:07.674725+00:00",
+  "corpus_git_commit": "f4daf7b858226684175f0845f8d5c84564b7dd14",
+  "generated_at": "2027-01-01T14:50:09.403672+00:00",
   "groups": [
     {
       "canonical": {
@@ -6291,6 +6291,26 @@
       ],
       "sha256": "0a88bff03c932f057102143b59252a14e4ee2a485a1abc79c0d3bd22823b9903",
       "size_bytes": 1106
+    },
+    {
+      "canonical": {
+        "file": "reports/data/hexcoverings-specialize/harness/T-256.lean",
+        "repository": "kim-em__hex-dev"
+      },
+      "occurrences": [
+        {
+          "file": "reports/data/hexcoverings-specialize/harness/T-256.lean",
+          "proof_assistant": "lean",
+          "repository": "kim-em__hex-dev"
+        },
+        {
+          "file": "reports/data/hexcoverings-specialize/main-addAt/scaleT-SA-256.lean",
+          "proof_assistant": "lean",
+          "repository": "kim-em__hex-dev"
+        }
+      ],
+      "sha256": "0a8ccb8391501050dbbb43427bb02e2da9155afbd8c629ab4bdf1985feeb7984",
+      "size_bytes": 1260
     },
     {
       "canonical": {
@@ -26259,26 +26279,6 @@
     },
     {
       "canonical": {
-        "file": "HexLLL/Reduction.lean",
-        "repository": "kim-em__hex-dev"
-      },
-      "occurrences": [
-        {
-          "file": "HexLLL/Reduction.lean",
-          "proof_assistant": "lean",
-          "repository": "kim-em__hex-dev"
-        },
-        {
-          "file": "HexLLL/Reduction.lean",
-          "proof_assistant": "lean",
-          "repository": "leanprover__hex-lll"
-        }
-      ],
-      "sha256": "37f8788629ae04ba8f654bd07279a93aa630c8de49b5f39ba408c95e5a67bb7c",
-      "size_bytes": 5122
-    },
-    {
-      "canonical": {
         "file": "Library/Basic.lean",
         "repository": "hrmacbeth__math2001"
       },
@@ -36464,26 +36464,6 @@
     },
     {
       "canonical": {
-        "file": "HexLLL/Native.lean",
-        "repository": "kim-em__hex-dev"
-      },
-      "occurrences": [
-        {
-          "file": "HexLLL/Native.lean",
-          "proof_assistant": "lean",
-          "repository": "kim-em__hex-dev"
-        },
-        {
-          "file": "HexLLL/Native.lean",
-          "proof_assistant": "lean",
-          "repository": "leanprover__hex-lll"
-        }
-      ],
-      "sha256": "4ec3d53d1f86e1b912f2ef0e36ab0e32cbec8cd9c0bf8167518711dfbe3c94c7",
-      "size_bytes": 23858
-    },
-    {
-      "canonical": {
         "file": "MMP/AlgebraicGeometry/MMP/Fourfold/PreparedChain/BadBranchCount.lean",
         "repository": "AxiomMath__BCHM"
       },
@@ -36761,26 +36741,6 @@
       ],
       "sha256": "4f876b9f2a68e1bb4860f3d8d0311ce39c39ec05e6b7e0123f707a0d7aebfb40",
       "size_bytes": 1078
-    },
-    {
-      "canonical": {
-        "file": "HexGramSchmidt/Int.lean",
-        "repository": "kim-em__hex-dev"
-      },
-      "occurrences": [
-        {
-          "file": "HexGramSchmidt/Int.lean",
-          "proof_assistant": "lean",
-          "repository": "kim-em__hex-dev"
-        },
-        {
-          "file": "HexGramSchmidt/Int.lean",
-          "proof_assistant": "lean",
-          "repository": "leanprover__hex-gram-schmidt"
-        }
-      ],
-      "sha256": "4f94688dffddad1b1318fb18b1ad7ff49f3165359f7c2c69daba764208b82ea9",
-      "size_bytes": 907
     },
     {
       "canonical": {
@@ -38116,6 +38076,26 @@
       ],
       "sha256": "52a957ddffeb4971324ec905e019d0c2c94270d88b668fb44e64d48f9c4c08e6",
       "size_bytes": 1139
+    },
+    {
+      "canonical": {
+        "file": "reports/bench-results/hex-mv-poly-heap-division/nra/first/NraTiming.lean",
+        "repository": "kim-em__hex-dev"
+      },
+      "occurrences": [
+        {
+          "file": "reports/bench-results/hex-mv-poly-heap-division/nra/first/NraTiming.lean",
+          "proof_assistant": "lean",
+          "repository": "kim-em__hex-dev"
+        },
+        {
+          "file": "reports/bench-results/hex-mv-poly-heap-division/nra/rerun/NraTiming.lean",
+          "proof_assistant": "lean",
+          "repository": "kim-em__hex-dev"
+        }
+      ],
+      "sha256": "52b42a024966f742b1e89b131f58dabc574d7155bfa3087d230d56fcef79d152",
+      "size_bytes": 1514
     },
     {
       "canonical": {
@@ -44931,6 +44911,26 @@
       ],
       "sha256": "6202ab74dc8f863edbb1c21edbd32de34d86ef7a158c6035f0b71e20e88e9304",
       "size_bytes": 7698
+    },
+    {
+      "canonical": {
+        "file": "reports/bench-results/real-closure-metitarski-scaling-046419/sources/bench/HexRealClosure/Phase4.lean",
+        "repository": "kim-em__hex-dev"
+      },
+      "occurrences": [
+        {
+          "file": "reports/bench-results/real-closure-metitarski-scaling-046419/sources/bench/HexRealClosure/Phase4.lean",
+          "proof_assistant": "lean",
+          "repository": "kim-em__hex-dev"
+        },
+        {
+          "file": "reports/bench-results/real-closure-metitarski-scaling-10893c/sources/bench/HexRealClosure/Phase4.lean",
+          "proof_assistant": "lean",
+          "repository": "kim-em__hex-dev"
+        }
+      ],
+      "sha256": "6220f6b123b28e52f6b3952ffe9dcc6696ab0a4125eb923c572a3b937fb61d7a",
+      "size_bytes": 10718
     },
     {
       "canonical": {
@@ -60224,15 +60224,10 @@
     },
     {
       "canonical": {
-        "file": "conformance/HexRCF/RealCoefficientTactic.lean",
+        "file": "reports/data/rcf-cubic-examples/b46026b4c/20260929T122349Z/diagnostics/final-ambient-source/conformance/HexRCF/RealCoefficientTactic.lean",
         "repository": "kim-em__hex-dev"
       },
       "occurrences": [
-        {
-          "file": "conformance/HexRCF/RealCoefficientTactic.lean",
-          "proof_assistant": "lean",
-          "repository": "kim-em__hex-dev"
-        },
         {
           "file": "reports/data/rcf-cubic-examples/b46026b4c/20260929T122349Z/diagnostics/final-ambient-source/conformance/HexRCF/RealCoefficientTactic.lean",
           "proof_assistant": "lean",
@@ -68741,6 +68736,26 @@
       ],
       "sha256": "9960b3e6c0c3239bd9bc0a130039d19c1fa9543771bd5d1819bbe5c63385cb01",
       "size_bytes": 10773
+    },
+    {
+      "canonical": {
+        "file": "bench/HexRealClosure/Phase4.lean",
+        "repository": "kim-em__hex-dev"
+      },
+      "occurrences": [
+        {
+          "file": "bench/HexRealClosure/Phase4.lean",
+          "proof_assistant": "lean",
+          "repository": "kim-em__hex-dev"
+        },
+        {
+          "file": "reports/bench-results/real-closure-metitarski-dispatch-28a7b0/sources/bench/HexRealClosure/Phase4.lean",
+          "proof_assistant": "lean",
+          "repository": "kim-em__hex-dev"
+        }
+      ],
+      "sha256": "997f0c0ef3b5721273c8ae7cd71b51a02f07d0c2e141434324339767e0fe2930",
+      "size_bytes": 11166
     },
     {
       "canonical": {
@@ -109706,26 +109721,6 @@
       ],
       "sha256": "f56ed1e6456547c61daaeb151b9a58b4e0a3efe93c8907160b2f6a991d6c2236",
       "size_bytes": 168
-    },
-    {
-      "canonical": {
-        "file": "HexBasic/Sort.lean",
-        "repository": "kim-em__hex-dev"
-      },
-      "occurrences": [
-        {
-          "file": "HexBasic/Sort.lean",
-          "proof_assistant": "lean",
-          "repository": "kim-em__hex-dev"
-        },
-        {
-          "file": "HexBasic/Sort.lean",
-          "proof_assistant": "lean",
-          "repository": "leanprover__hex-basic"
-        }
-      ],
-      "sha256": "f572d565e4791b6810731c56b74ca3489b80bf64d7c7b139c7c815594e347709",
-      "size_bytes": 2645
     },
     {
       "canonical": {
